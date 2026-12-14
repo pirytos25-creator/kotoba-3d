@@ -1,0 +1,9 @@
+{
+  "mat_tatami": {
+    "folder": "tatami",
+    "baseColor": "Tatami001_1K-JPG_Color.jpg",
+    "normal": "Tatami001_1K-JPG_NormalGL.jpg",
+    "roughness": "Tatami001_1K-JPG_Roughness.jpg",
+    "metresPerTile": 0.9
+  }
+}

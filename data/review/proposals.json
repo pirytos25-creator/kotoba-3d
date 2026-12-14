@@ -1,0 +1,143 @@
+{
+  "status": "czeka na decyzję autora; import i aplikacja nie używają tego pliku",
+  "entries": [
+    {
+      "id": "t1-w0149",
+      "current": "tameshiru",
+      "proposed": "tamesu",
+      "reason": "czasownik 試す; zmienia się też grupa z G2 na G1"
+    },
+    {
+      "id": "t1-w0166",
+      "current": "teburu",
+      "proposed": "teeburu",
+      "reason": "テーブル"
+    },
+    {
+      "id": "t1-w0177",
+      "current": "houcho",
+      "proposed": "houchou",
+      "reason": "包丁"
+    },
+    {
+      "id": "t1-w0233",
+      "current": "menyu",
+      "proposed": "menyuu",
+      "reason": "メニュー; to samo w zdaniu t1-s0035"
+    },
+    {
+      "id": "t1-w0311",
+      "current": "konshu",
+      "proposed": "konshuu",
+      "reason": "今週"
+    },
+    {
+      "id": "t1-w0313",
+      "current": "senshu",
+      "proposed": "senshuu",
+      "reason": "先週; „senshu” znaczy zawodnik"
+    },
+    {
+      "id": "t1-w0374",
+      "current": "uchu",
+      "proposed": "uchuu",
+      "reason": "宇宙"
+    },
+    {
+      "id": "t1-w0464",
+      "current": "kuesto",
+      "proposed": "kuesuto",
+      "reason": "クエスト"
+    },
+    {
+      "id": "t1-w0582",
+      "current": "dozo yoroshiku",
+      "proposed": "douzo yoroshiku",
+      "reason": "どうぞ"
+    },
+    {
+      "id": "t1-w0602",
+      "current": "honto ni",
+      "proposed": "hontou ni",
+      "reason": "本当に; „honto” to potoczne skrócenie, może być celowe"
+    },
+    {
+      "id": "t1-w0603",
+      "current": "gambate kudasai",
+      "proposed": "ganbatte kudasai",
+      "reason": "頑張って, brak podwójnego t"
+    },
+    {
+      "id": "t1-w0604",
+      "current": "matta ne",
+      "proposed": "mata ne",
+      "reason": "またね"
+    },
+    {
+      "id": "t1-w0250",
+      "current": "kukki",
+      "proposed": "kukkii",
+      "reason": "クッキー; długie „i” na końcu"
+    }
+  ],
+  "grammar": [
+    {
+      "volume": 1,
+      "current": "Ikanakereeba",
+      "proposed": "Ikanakereba",
+      "reason": "wzór obok podaje -nakereba"
+    },
+    {
+      "volume": 1,
+      "current": "Ikagadeshouka",
+      "proposed": "Ikaga deshou ka",
+      "reason": "brak odstępów"
+    }
+  ],
+  "glosses": [
+    {
+      "id": "t1-w0132",
+      "current": "Oboer/Nauczyć",
+      "proposed": "Nauczyć się, przyswoić",
+      "reason": "literówka w polskim tłumaczeniu; romaji „mi ni tsukeru” jest poprawne"
+    },
+    {
+      "id": "t1-w0200",
+      "current": "Świetle",
+      "proposed": "Światło",
+      "reason": "literówka w polskim tłumaczeniu"
+    },
+    {
+      "id": "t1-w0496",
+      "current": "Klans",
+      "proposed": "Klan",
+      "reason": "literówka w polskim tłumaczeniu"
+    }
+  ],
+  "meanings": [
+    {
+      "id": "t1-w0444",
+      "current": "chigau = „Inny”, bez grupy czasownika",
+      "note": "chigau (違う) to czasownik grupy 1 („różnić się, być innym”); przed rzeczownikiem stoi jak czasownik: chigau hon. Forma grzeczna chigaimasu jest zwykłą odpowiedzią „nie, jest inaczej”. Propozycja: dopisać grupę G1.",
+      "source": "audyt językowy 14.12.2026"
+    },
+    {
+      "id": "t1-w0189",
+      "current": "denki = „Prąd”",
+      "note": "W domu denki to zwykle światło, lampa: denki wo tsukeru / kesu = zapalić / zgasić światło. W grze słowo nazywa lampę sufitową. Propozycja glosy: „Prąd; światło (lampa)”.",
+      "source": "audyt językowy 14.12.2026"
+    },
+    {
+      "id": "t1-w0199",
+      "current": "suidou = „Woda (inst.)”",
+      "note": "suidou to wodociąg, instalacja wodna; sam kran to jaguchi (nie ma go w tomie). W grze słowo nazywa kran w kuchni. Wody z kranu się nie „włącza” (tsukeru); mówi się mizu wo dasu / tomeru, a tych czasowników w Tomie I nie ma.",
+      "source": "audyt językowy 14.12.2026"
+    },
+    {
+      "id": "t1-w0169",
+      "current": "tansu = „Szafa”",
+      "note": "tansu to raczej komoda, szafka z szufladami; szafa wnękowa to oshiire, szafa na ubrania kurozetto albo yoofukudansu. Do decyzji, czy glosa ma zostać.",
+      "source": "audyt językowy 14.12.2026"
+    }
+  ]
+}

@@ -1,0 +1,1172 @@
+{
+  "checkedOn": "2026-12-13",
+  "assets": [
+    {
+      "id": "kt_furniture_chabudai_round",
+      "name": "furniture chabudai round",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 11400,
+      "purpose": "Niski stolik do pokoju dziennego",
+      "vocabulary": [
+        "t1-w0166"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_furniture_chabudai_round.glb"
+    },
+    {
+      "id": "kt_furniture_chabudai_square",
+      "name": "furniture chabudai square",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 6220,
+      "purpose": "Niski stolik do pokoju dziennego",
+      "vocabulary": [
+        "t1-w0166"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_furniture_chabudai_square.glb"
+    },
+    {
+      "id": "kt_furniture_zabuton_indigo",
+      "name": "furniture zabuton indigo",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 4792,
+      "purpose": "Poduszka do siedzenia na tatami",
+      "vocabulary": [
+        "t2-w0433"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_furniture_zabuton_indigo.glb"
+    },
+    {
+      "id": "kt_furniture_zabuton_madder",
+      "name": "furniture zabuton madder",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 4792,
+      "purpose": "Poduszka do siedzenia na tatami",
+      "vocabulary": [
+        "t2-w0433"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_furniture_zabuton_madder.glb"
+    },
+    {
+      "id": "kt_furniture_tansu",
+      "name": "furniture tansu",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 13820,
+      "purpose": "Komoda z otwieranymi szufladami",
+      "vocabulary": [
+        "t1-w0169",
+        "t2-w0404"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_furniture_tansu.glb"
+    },
+    {
+      "id": "kt_light_andon",
+      "name": "light andon",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 12432,
+      "purpose": "Lampa zapalana i gaszona zdaniem",
+      "vocabulary": [
+        "t1-w0189",
+        "t1-w0200",
+        "t1-w0165"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_light_andon.glb"
+    },
+    {
+      "id": "kt_floor_tatami",
+      "name": "floor tatami",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 601480,
+      "purpose": "Podłoga pokoju japońskiego, 0,5 × 1 ken",
+      "vocabulary": [
+        "t2-w0407"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_floor_tatami.glb"
+    },
+    {
+      "id": "kt_module_wall_plain",
+      "name": "module wall plain",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 7080,
+      "purpose": "Przęsło ściany 1 ken",
+      "vocabulary": [
+        "t1-w0161"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_module_wall_plain.glb"
+    },
+    {
+      "id": "kt_module_wall_window",
+      "name": "module wall window",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 14824,
+      "purpose": "Przęsło ściany 1 ken",
+      "vocabulary": [
+        "t1-w0158"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_module_wall_window.glb"
+    },
+    {
+      "id": "kt_module_wall_door",
+      "name": "module wall door",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 18580,
+      "purpose": "Przęsło ściany 1 ken",
+      "vocabulary": [
+        "t1-w0157"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_module_wall_door.glb"
+    },
+    {
+      "id": "kt_building_machiya_2x2",
+      "name": "building machiya 2x2",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 57156,
+      "purpose": "Dom machiya składany z modułów",
+      "vocabulary": [
+        "t1-w0058"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_building_machiya_2x2.glb"
+    },
+    {
+      "id": "kt_building_machiya_3x2_tall",
+      "name": "building machiya 3x2 tall",
+      "origin": "own",
+      "url": null,
+      "license": "własny",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "GLB"
+      ],
+      "bytes": 115888,
+      "purpose": "Dom machiya składany z modułów",
+      "vocabulary": [
+        "t1-w0058",
+        "t1-w0181"
+      ],
+      "status": "optimized",
+      "file": "public/assets/models/kt_building_machiya_3x2_tall.glb"
+    },
+    {
+      "id": "acg_tatami001",
+      "name": "Tatami001 (1K)",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/view?id=Tatami001",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG",
+        "WebP"
+      ],
+      "bytes": 3863254,
+      "purpose": "Materiał PBR mat tatami",
+      "vocabulary": [
+        "t2-w0407"
+      ],
+      "status": "optimized",
+      "file": "assets/textures/tatami"
+    },
+    {
+      "id": "acg_bamboo001a",
+      "name": "Bamboo001A (bambus, 1K)",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/view?id=Bamboo001A",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG"
+      ],
+      "bytes": 5292507,
+      "purpose": "Ogród, płoty",
+      "vocabulary": [
+        "t2-w1009"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "acg_paper006",
+      "name": "Paper006 (papier, 1K)",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/view?id=Paper006",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG"
+      ],
+      "bytes": 4754836,
+      "purpose": "Shōji, kartki",
+      "vocabulary": [
+        "t2-w0236"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "acg_plaster001",
+      "name": "Plaster001 (tynk, 1K)",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/view?id=Plaster001",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG"
+      ],
+      "bytes": 7414156,
+      "purpose": "Ściany mieszkań",
+      "vocabulary": [
+        "t1-w0161"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "acg_asphalt031",
+      "name": "Asphalt031 (asfalt, 1K)",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/view?id=Asphalt031",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG"
+      ],
+      "bytes": 8699189,
+      "purpose": "Ulice",
+      "vocabulary": [
+        "t1-w0077"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "acg_wicker004",
+      "name": "Wicker004 (wiklina, 1K)",
+      "origin": "ambientCG",
+      "url": "https://ambientcg.com/view?id=Wicker004",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG"
+      ],
+      "bytes": 8561284,
+      "purpose": "Kosze",
+      "vocabulary": [
+        "t2-w0204"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_wooden_bowl_02",
+      "name": "Drewniana miska (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_bowl_02",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 2511366,
+      "purpose": "Kuchnia",
+      "vocabulary": [
+        "t2-w0458"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_tea_set_01",
+      "name": "Zestaw do herbaty (angielski, tylko rekwizyt) (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/tea_set_01",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 2282591,
+      "purpose": "Kuchnia, herbata",
+      "vocabulary": [
+        "t1-w0225"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_electric_stove",
+      "name": "Kuchenka elektryczna (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/electric_stove",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 2045696,
+      "purpose": "Wyposażenie kuchni",
+      "vocabulary": [
+        "t1-w0152"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_vintage_electric_kettle",
+      "name": "Czajnik elektryczny (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/vintage_electric_kettle",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 2387109,
+      "purpose": "Wyposażenie kuchni",
+      "vocabulary": [
+        "t2-w0461"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_food_apple_01",
+      "name": "Jabłko (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 473812,
+      "purpose": "Jedzenie",
+      "vocabulary": [
+        "t1-w0214"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_food_pears_asian_01",
+      "name": "Gruszki azjatyckie (nashi) (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/food_pears_asian_01",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 1724117,
+      "purpose": "Jedzenie",
+      "vocabulary": [
+        "t2-w0557"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_wooden_lantern_01",
+      "name": "Drewniana latarnia (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_lantern_01",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 3768780,
+      "purpose": "Ulica nocą",
+      "vocabulary": [
+        "t1-w0200"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_street_lamp_01",
+      "name": "Latarnia uliczna (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/street_lamp_01",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 2166163,
+      "purpose": "Ulica",
+      "vocabulary": [
+        "t1-w0077"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_modular_electricity_poles",
+      "name": "Modułowe słupy elektryczne (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/modular_electricity_poles",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 12423631,
+      "purpose": "Sylwetka japońskiej ulicy; 200 tys. trójkątów, wymaga redukcji",
+      "vocabulary": [
+        "t1-w0077",
+        "t1-w0189"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_potted_plant_01",
+      "name": "Roślina w donicy (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/potted_plant_01",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 6325139,
+      "purpose": "Wystrój",
+      "vocabulary": [
+        "t1-w0095"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_wicker_basket_01",
+      "name": "Wiklinowy kosz (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/wicker_basket_01",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 2730151,
+      "purpose": "Zakupy, łazienka",
+      "vocabulary": [
+        "t2-w0204"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_television_02",
+      "name": "Telewizor kineskopowy (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/television_02",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model",
+      "formats": [
+        "glTF",
+        "blend"
+      ],
+      "bytes": 1239955,
+      "purpose": "Salon",
+      "vocabulary": [
+        "t1-w0172"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_ninomaru_teien",
+      "name": "Ogród Ninomaru (HDR 1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/ninomaru_teien",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "hdri",
+      "formats": [
+        "HDR",
+        "EXR"
+      ],
+      "bytes": 1892935,
+      "purpose": "Oświetlenie dzienne ogrodu i domu",
+      "vocabulary": [
+        "t1-w0163"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_nagoya_wall_path",
+      "name": "Ścieżka w Nagoi (HDR 1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/nagoya_wall_path",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "hdri",
+      "formats": [
+        "HDR",
+        "EXR"
+      ],
+      "bytes": 1889390,
+      "purpose": "Oświetlenie dzienne ulicy",
+      "vocabulary": [
+        "t1-w0077"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_kiara_interior",
+      "name": "Wnętrze z kuchnią (HDR 1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/kiara_interior",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "hdri",
+      "formats": [
+        "HDR",
+        "EXR"
+      ],
+      "bytes": 1716307,
+      "purpose": "Oświetlenie mieszkania",
+      "vocabulary": [
+        "t1-w0152"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_cobblestone_street_night",
+      "name": "Ulica nocą (HDR 1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/cobblestone_street_night",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "hdri",
+      "formats": [
+        "HDR",
+        "EXR"
+      ],
+      "bytes": 1760191,
+      "purpose": "Scena nocna",
+      "vocabulary": [
+        "t1-w0066"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_bathroom",
+      "name": "Łazienka (HDR 1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/bathroom",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "hdri",
+      "formats": [
+        "HDR",
+        "EXR"
+      ],
+      "bytes": 1621157,
+      "purpose": "Oświetlenie łazienki",
+      "vocabulary": [
+        "t1-w0153"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_japanese_cedar_planks",
+      "name": "Deski z japońskiego cedru (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/japanese_cedar_planks",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG",
+        "glTF"
+      ],
+      "bytes": 4513374,
+      "purpose": "Elewacje machiya",
+      "vocabulary": [
+        "t1-w0100"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_japanese_stone_wall",
+      "name": "Japoński mur kamienny (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/japanese_stone_wall",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG",
+        "glTF"
+      ],
+      "bytes": 5106729,
+      "purpose": "Mury ogrodów i zamku",
+      "vocabulary": [
+        "t1-w0370"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_grey_roof_tiles_02",
+      "name": "Szare dachówki (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/grey_roof_tiles_02",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG",
+        "glTF"
+      ],
+      "bytes": 3690367,
+      "purpose": "Dachy",
+      "vocabulary": [
+        "t2-w0409"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_bamboo_wall",
+      "name": "Ściana z bambusa (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/bamboo_wall",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG",
+        "glTF"
+      ],
+      "bytes": 4359070,
+      "purpose": "Płoty",
+      "vocabulary": [
+        "t2-w1009"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "ph_clean_asphalt",
+      "name": "Asfalt (1K)",
+      "origin": "Poly Haven",
+      "url": "https://polyhaven.com/a/clean_asphalt",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "texture",
+      "formats": [
+        "JPG",
+        "glTF"
+      ],
+      "bytes": 4607683,
+      "purpose": "Ulice",
+      "vocabulary": [
+        "t1-w0077"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_furniture_kit",
+      "name": "Furniture Kit (140 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ"
+      ],
+      "bytes": null,
+      "purpose": "Meble, kuchnia, łazienka, sprzęty",
+      "vocabulary": [
+        "t1-w0167",
+        "t1-w0168",
+        "t1-w0173",
+        "t1-w0172"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_food_kit",
+      "name": "Food Kit (200 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/food-kit",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ"
+      ],
+      "bytes": null,
+      "purpose": "Jedzenie i naczynia",
+      "vocabulary": [
+        "t1-w0209",
+        "t1-w0202",
+        "t1-w0211",
+        "t1-w0210"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_city_kit_suburban",
+      "name": "City Kit Suburban (40 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ"
+      ],
+      "bytes": null,
+      "purpose": "Tło osiedla; zachodni styl, ostrożnie",
+      "vocabulary": [
+        "t1-w0058",
+        "t1-w0075"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_city_kit_roads",
+      "name": "City Kit Roads (90 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ"
+      ],
+      "bytes": null,
+      "purpose": "Drogi, skrzyżowania, znaki",
+      "vocabulary": [
+        "t1-w0077",
+        "t2-w0156"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_car_kit",
+      "name": "Car Kit (45 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ"
+      ],
+      "bytes": null,
+      "purpose": "Samochody",
+      "vocabulary": [
+        "t1-w0078"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_train_kit",
+      "name": "Train Kit (100 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/train-kit",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ"
+      ],
+      "bytes": null,
+      "purpose": "Pociągi i tory",
+      "vocabulary": [
+        "t1-w0079",
+        "t1-w0080"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_nature_kit",
+      "name": "Nature Kit (330 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/nature-kit",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ"
+      ],
+      "bytes": null,
+      "purpose": "Drzewa, kamienie, kwiaty",
+      "vocabulary": [
+        "t1-w0100",
+        "t1-w0095",
+        "t1-w0370"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_mini_characters",
+      "name": "Mini Characters (40 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/mini-characters",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "OBJ"
+      ],
+      "bytes": null,
+      "purpose": "Postacie tła",
+      "vocabulary": [
+        "t1-w0051"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "kn_interface_sounds",
+      "name": "Interface Sounds (100 szt.)",
+      "origin": "Kenney",
+      "url": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "sound-pack",
+      "formats": [
+        "OGG"
+      ],
+      "bytes": null,
+      "purpose": "Dźwięki interfejsu",
+      "vocabulary": [],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "qt_universalbasecharacters",
+      "name": "Universal Base Characters (26)",
+      "origin": "Quaternius",
+      "url": "https://quaternius.com/packs/universalbasecharacters.html",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "glTF",
+        "FBX",
+        "OBJ",
+        "Blend"
+      ],
+      "bytes": null,
+      "purpose": "Postacie humanoidalne ze wspólnym szkieletem",
+      "vocabulary": [
+        "t1-w0051",
+        "t1-w0053",
+        "t1-w0052"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "qt_universalanimationlibrary",
+      "name": "Universal Animation Library (120+ animacji)",
+      "origin": "Quaternius",
+      "url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "animation-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "Blend"
+      ],
+      "bytes": null,
+      "purpose": "Chodzenie, siadanie, codzienne czynności",
+      "vocabulary": [
+        "t1-w0024",
+        "t1-w0021"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "qt_universalanimationlibrary2",
+      "name": "Universal Animation Library 2 (130+ animacji)",
+      "origin": "Quaternius",
+      "url": "https://quaternius.com/packs/universalanimationlibrary2.html",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "animation-pack",
+      "formats": [
+        "GLB",
+        "FBX",
+        "Blend"
+      ],
+      "bytes": null,
+      "purpose": "Uzupełnienie animacji codziennych",
+      "vocabulary": [
+        "t1-w0023",
+        "t1-w0007"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "qt_sushirestaurantkit",
+      "name": "Sushi Restaurant Kit (108)",
+      "origin": "Quaternius",
+      "url": "https://quaternius.com/packs/sushirestaurantkit.html",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "glTF",
+        "FBX",
+        "OBJ",
+        "Blend"
+      ],
+      "bytes": null,
+      "purpose": "Restauracja sushi, jedzenie",
+      "vocabulary": [
+        "t1-w0210",
+        "t1-w0232",
+        "t2-w0140"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "qt_ultimatefood",
+      "name": "Ultimate Food Pack (103)",
+      "origin": "Quaternius",
+      "url": "https://quaternius.com/packs/ultimatefood.html",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "FBX",
+        "OBJ",
+        "Blend"
+      ],
+      "bytes": null,
+      "purpose": "Jedzenie",
+      "vocabulary": [
+        "t1-w0214",
+        "t1-w0212",
+        "t1-w0213"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "qt_ultimatehomeinterior",
+      "name": "Ultimate House Interior Pack (123)",
+      "origin": "Quaternius",
+      "url": "https://quaternius.com/packs/ultimatehomeinterior.html",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "FBX",
+        "OBJ",
+        "Blend"
+      ],
+      "bytes": null,
+      "purpose": "Wnętrza, łazienka, kuchnia",
+      "vocabulary": [
+        "t1-w0154",
+        "t1-w0168",
+        "t1-w0183"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "qt_cars",
+      "name": "Cars Pack (8)",
+      "origin": "Quaternius",
+      "url": "https://quaternius.com/packs/cars.html",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "FBX",
+        "OBJ",
+        "Blend"
+      ],
+      "bytes": null,
+      "purpose": "Samochody",
+      "vocabulary": [
+        "t1-w0078"
+      ],
+      "status": "candidate",
+      "file": null
+    },
+    {
+      "id": "qt_stylizednaturemegakit",
+      "name": "Stylized Nature MegaKit (116)",
+      "origin": "Quaternius",
+      "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+      "license": "CC0-1.0",
+      "attribution": null,
+      "kind": "model-pack",
+      "formats": [
+        "glTF",
+        "FBX",
+        "OBJ",
+        "Blend"
+      ],
+      "bytes": null,
+      "purpose": "Przyroda w stylu malarskim",
+      "vocabulary": [
+        "t1-w0100",
+        "t1-w0095",
+        "t1-w0384"
+      ],
+      "status": "candidate",
+      "file": null
+    }
+  ]
+}

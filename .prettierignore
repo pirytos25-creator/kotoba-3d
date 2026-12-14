@@ -1,0 +1,12 @@
+dist
+.cache
+data/generated
+assets/registry.json
+assets/textures
+public
+reports
+sources
+docs/ASSET_REGISTER.md
+package-lock.json
+tools/extract
+docs/KONSTYTUCJA.md

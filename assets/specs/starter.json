@@ -1,0 +1,101 @@
+{
+  "unit": "metre",
+  "assets": [
+    {
+      "id": "kt_furniture_chabudai_round",
+      "generator": "chabudai",
+      "params": { "shape": "round", "width": 0.9 },
+      "size": [0.9, 0.9, 0.33],
+      "maxTriangles": 3000,
+      "vocabulary": ["t1-w0166"]
+    },
+    {
+      "id": "kt_furniture_chabudai_square",
+      "generator": "chabudai",
+      "params": { "shape": "square", "width": 0.75, "wood": "wood_light" },
+      "size": [0.75, 0.75, 0.33],
+      "maxTriangles": 3000,
+      "vocabulary": ["t1-w0166"]
+    },
+    {
+      "id": "kt_furniture_zabuton_indigo",
+      "generator": "zabuton",
+      "params": { "cloth": "cloth_indigo" },
+      "size": [0.6, 0.6, 0.09],
+      "maxTriangles": 2500,
+      "vocabulary": ["t2-w0433"]
+    },
+    {
+      "id": "kt_furniture_zabuton_madder",
+      "generator": "zabuton",
+      "params": { "cloth": "cloth_madder" },
+      "size": [0.6, 0.6, 0.09],
+      "maxTriangles": 2500,
+      "vocabulary": ["t2-w0433"]
+    },
+    {
+      "id": "kt_furniture_tansu",
+      "generator": "tansu",
+      "params": { "drawers": 3 },
+      "size": [0.95, 0.47, 0.82],
+      "maxTriangles": 4000,
+      "vocabulary": ["t1-w0169", "t2-w0404"]
+    },
+    {
+      "id": "kt_light_andon",
+      "generator": "andon",
+      "params": {},
+      "size": [0.32, 0.32, 0.62],
+      "maxTriangles": 3000,
+      "vocabulary": ["t1-w0189", "t1-w0200", "t1-w0165"]
+    },
+    {
+      "id": "kt_floor_tatami",
+      "generator": "tatami",
+      "params": {},
+      "size": [0.91, 1.82, 0.055],
+      "maxTriangles": 600,
+      "vocabulary": ["t2-w0407"]
+    },
+    {
+      "id": "kt_module_wall_plain",
+      "generator": "wall",
+      "params": { "kind": "plain" },
+      "size": [1.94, 0.12, 2.7],
+      "maxTriangles": 1500,
+      "vocabulary": ["t1-w0161"]
+    },
+    {
+      "id": "kt_module_wall_window",
+      "generator": "wall",
+      "params": { "kind": "window" },
+      "size": [1.94, 0.12, 2.7],
+      "maxTriangles": 4000,
+      "vocabulary": ["t1-w0158"]
+    },
+    {
+      "id": "kt_module_wall_door",
+      "generator": "wall",
+      "params": { "kind": "door" },
+      "size": [1.94, 0.12, 2.7],
+      "maxTriangles": 4000,
+      "vocabulary": ["t1-w0157"]
+    },
+    {
+      "id": "kt_building_machiya_2x2",
+      "generator": "building",
+      "params": { "bays": 2, "depth": 2, "floors": 1 },
+      "size": [5.0, 5.0, 4.4],
+      "maxTriangles": 30000,
+      "vocabulary": ["t1-w0058"]
+    },
+    {
+      "id": "kt_building_machiya_3x2_tall",
+      "generator": "building",
+      "params": { "bays": 3, "depth": 2, "floors": 2 },
+      "size": [6.9, 5.0, 7.1],
+      "maxTriangles": 60000,
+      "vocabulary": ["t1-w0058", "t1-w0181"]
+    }
+  ]
+}

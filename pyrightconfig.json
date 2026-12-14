@@ -1,0 +1,1 @@
+{ "include": ["tools/extract"], "exclude": ["**/.venv"], "venvPath": "tools/extract", "venv": ".venv" }

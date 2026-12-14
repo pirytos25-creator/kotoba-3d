@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.cache/
+.venv/
+__pycache__/
+.pytest_cache/
+playwright-report/
+test-results/
+*.blend1
+*.local.json
+.env*
+.playwright-mcp/

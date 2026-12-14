@@ -1,0 +1,1452 @@
+:root {
+  color-scheme: dark;
+  --ink: #fdf6e6;
+  --ink-soft: #e6dbc6;
+  --gold: #ffd9a0;
+  --done: #c9f0c0;
+  --problem: #ffc7b5;
+  --sky-top: #86bfe6;
+  --sky-bottom: #eaf2ee;
+  --night: 0;
+  --serif: 'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif JP', Georgia, serif;
+  --sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  /* Tekst leży na obrazie bez ramki: czytelność daje ciemna poświata. */
+  --halo: 0 1px 2px rgb(10 12 22 / 0.95), 0 0 10px rgb(10 12 22 / 0.75), 0 0 26px rgb(10 12 22 / 0.5);
+  font-family: var(--sans);
+  color: var(--ink);
+  background: #0d1220;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body,
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+body {
+  overflow: hidden;
+}
+
+.world {
+  position: fixed;
+  inset: 0;
+  /* clip, nie hidden: ukryty nadmiar dałby się przewinąć przez samo wejście w pole tekstowe na telefonie. */
+  overflow: clip;
+}
+.sky {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% 108%, rgb(255 244 220 / calc(0.5 - var(--night) * 0.42)), transparent 70%),
+    linear-gradient(var(--sky-top), var(--sky-bottom));
+  transition: background 1.2s linear;
+}
+/* Gwiazdy widać tylko nocą i tylko przy czystym niebie. */
+.sky::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: calc(var(--night) * (1 - var(--cloud, 0.3)) * 1.3);
+  background-image:
+    radial-gradient(1.2px 1.2px at 12% 18%, #fff, transparent 60%),
+    radial-gradient(1px 1px at 31% 9%, #fff, transparent 60%),
+    radial-gradient(1.4px 1.4px at 47% 27%, #ffeccc, transparent 60%),
+    radial-gradient(1px 1px at 63% 12%, #fff, transparent 60%),
+    radial-gradient(1.2px 1.2px at 78% 22%, #dfe9ff, transparent 60%),
+    radial-gradient(1px 1px at 90% 8%, #fff, transparent 60%),
+    radial-gradient(1px 1px at 22% 38%, #fff, transparent 60%),
+    radial-gradient(1.3px 1.3px at 70% 41%, #fff, transparent 60%),
+    radial-gradient(1px 1px at 5% 52%, #dfe9ff, transparent 60%),
+    radial-gradient(1px 1px at 55% 5%, #fff, transparent 60%);
+  background-size: 37rem 29rem;
+  animation: twinkle 7s ease-in-out infinite alternate;
+}
+/* Słońce i księżyc: krążki na niebie, przesuwane porą dnia. */
+.sun,
+.moon {
+  position: absolute;
+  left: var(--orb-x, 50%);
+  top: var(--orb-y, 20%);
+  translate: -50% -50%;
+  border-radius: 50%;
+  pointer-events: none;
+  transition:
+    opacity 1.2s linear,
+    left 1.2s ease,
+    top 1.2s ease;
+}
+.sun {
+  width: 6rem;
+  height: 6rem;
+  opacity: var(--sun-on, 0);
+  background: radial-gradient(circle, #fffbe8 0 30%, rgb(255 240 190 / 0.5) 38%, rgb(255 236 170 / 0) 70%);
+}
+.moon {
+  width: 3.2rem;
+  height: 3.2rem;
+  opacity: var(--moon-on, 0);
+  background: radial-gradient(circle at 38% 36%, #fdfcf2 0 52%, #e4e1cf 64%, #d6d3c2 100%);
+  box-shadow: 0 0 2.6rem 0.7rem rgb(220 228 255 / 0.22);
+}
+/* Chmury: dwa pasy miękkich plam, które płyną w różnym tempie. */
+.clouds,
+.clouds::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 70%;
+  pointer-events: none;
+  opacity: var(--cloud, 0.3);
+  filter: brightness(calc(1 - var(--night) * 0.78));
+  background-repeat: repeat-x;
+  background-size: 50% 100%;
+  background-image:
+    radial-gradient(ellipse 17% 9% at 14% 24%, rgb(255 255 255 / 0.9), transparent 70%),
+    radial-gradient(ellipse 12% 6% at 24% 30%, rgb(255 255 255 / 0.75), transparent 70%),
+    radial-gradient(ellipse 21% 10% at 58% 14%, rgb(255 255 255 / 0.85), transparent 70%),
+    radial-gradient(ellipse 13% 7% at 71% 21%, rgb(255 255 255 / 0.7), transparent 70%),
+    radial-gradient(ellipse 16% 8% at 91% 34%, rgb(255 255 255 / 0.8), transparent 70%);
+  animation: drift 240s linear infinite;
+}
+.clouds::after {
+  content: '';
+  top: 9%;
+  height: 100%;
+  opacity: 0.6;
+  filter: none;
+  background-position: 13% 0;
+  animation-duration: 150s;
+}
+@keyframes drift {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes twinkle {
+  to {
+    opacity: calc(var(--night) * (1 - var(--cloud, 0.3)) * 0.85);
+  }
+}
+.stage {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+}
+.stage canvas {
+  display: block;
+  cursor: grab;
+}
+.stage canvas:active {
+  cursor: grabbing;
+}
+/* Mgiełka przy krawędziach: napisy mają na czym leżeć, a kadr nie ma twardych brzegów. */
+.veil {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 46rem 15rem at 0% 100%, rgb(9 12 24 / 0.7) 10%, rgb(9 12 24 / 0.36) 48%, transparent 74%),
+    radial-gradient(ellipse 34rem 12rem at 0% 0%, rgb(9 12 24 / 0.5) 8%, rgb(9 12 24 / 0.22) 48%, transparent 74%),
+    radial-gradient(ellipse 22rem 7rem at 100% 0%, rgb(9 12 24 / 0.4), transparent 72%),
+    radial-gradient(ellipse 120% 120% at 50% 45%, transparent 62%, rgb(6 8 18 / 0.42));
+}
+
+.boot {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 2.4vw, 1.7rem);
+  text-align: center;
+  text-shadow: var(--halo);
+}
+
+button {
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-shadow: inherit;
+}
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ── gdzie jesteśmy ── */
+.place {
+  position: absolute;
+  top: clamp(0.9rem, 2.6vh, 1.8rem);
+  left: clamp(1rem, 3vw, 2.6rem);
+  max-width: min(46rem, 92vw);
+  text-shadow: var(--halo);
+  /* Nagłówek leży na świecie: klikalne są tylko przyciski, reszta przepuszcza kliknięcie do rzeczy pod spodem. */
+  pointer-events: none;
+}
+.place button {
+  pointer-events: auto;
+}
+.brand {
+  font-family: var(--serif);
+  font-size: 0.82rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.place h1 {
+  margin-top: 0.15rem;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 3vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+.place h1 span {
+  color: var(--ink-soft);
+}
+.skywords {
+  margin-top: 0.1rem;
+}
+.clock {
+  min-height: 1.9rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  border-bottom: 1px dotted rgb(255 217 160 / 0.55);
+}
+.clock:hover,
+.clock[aria-expanded='true'] {
+  color: var(--ink);
+}
+.clock-time {
+  font-variant-numeric: tabular-nums;
+}
+.sky-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-top: 0.15rem;
+  animation: rise 0.25s ease-out;
+}
+.sky-group button {
+  min-height: 2.2rem;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  border-bottom: 1px solid transparent;
+}
+.sky-group b {
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  font-weight: 400;
+}
+.sky-group span {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.sky-group button:hover,
+.sky-group button[aria-pressed='true'] {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.rooms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.1rem;
+  margin-top: 0.55rem;
+}
+.rooms button,
+.places button,
+.tools button {
+  min-height: 2.5rem;
+  font-size: 1rem;
+  color: var(--ink-soft);
+  border-bottom: 1px solid transparent;
+}
+.rooms button:hover,
+.places button:hover,
+.tools button:hover {
+  color: var(--ink);
+  border-bottom-color: var(--gold);
+}
+.rooms button[aria-current='true'],
+.places button[aria-current='true'],
+.tools button[aria-pressed='true'] {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.rooms .plain {
+  font-style: italic;
+}
+.places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.1rem;
+  margin-top: 0.1rem;
+}
+.places button {
+  min-height: 2.2rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.tools {
+  position: absolute;
+  top: clamp(0.9rem, 2.6vh, 1.8rem);
+  right: clamp(1rem, 3vw, 2.6rem);
+  display: flex;
+  gap: 1.3rem;
+  text-shadow: var(--halo);
+}
+
+/* ── obraz i dźwięk: lista pod paskiem narzędzi ── */
+.picture {
+  position: relative;
+}
+.picture-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 4;
+  width: max-content;
+  max-width: min(24rem, 86vw);
+  padding: 0.6rem 0 1.4rem 2.4rem;
+  text-align: right;
+  animation: rise 0.22s ease-out;
+}
+/* Zagęszczenie mroku pod listą, bez krawędzi. */
+.picture-menu::before {
+  content: '';
+  position: absolute;
+  inset: -1rem -3rem -2rem -4rem;
+  z-index: -1;
+  background: radial-gradient(closest-side, rgb(9 12 24 / 0.78), rgb(9 12 24 / 0.5) 62%, transparent);
+  pointer-events: none;
+}
+.picture-menu p {
+  margin-top: 0.55rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.picture-menu .picture-note {
+  max-width: 20rem;
+  margin-left: auto;
+  font-size: 0.8rem;
+  letter-spacing: 0;
+  text-transform: none;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+.picture-menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0 0.95rem;
+}
+.tools .picture-menu button {
+  min-height: 2.1rem;
+  font-size: 0.95rem;
+}
+
+/* ── świat bez obrazu 3D ── */
+.textworld {
+  position: absolute;
+  inset: clamp(12rem, 30vh, 15rem) 26rem 17rem clamp(1.1rem, 3.6vw, 3.25rem);
+  overflow-y: auto;
+  padding-bottom: 2rem;
+  /* Lista gaśnie u dołu, zamiast kończyć się krawędzią nad polem zdania. */
+  mask-image: linear-gradient(to bottom, black calc(100% - 2.6rem), transparent);
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 217 160 / 0.4) transparent;
+  text-shadow: var(--halo);
+}
+.textworld-note {
+  max-width: 44rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+.textworld-room {
+  margin-top: 1.1rem;
+}
+.textworld-room h3 {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: var(--gold);
+}
+.textworld-room h3 span {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+.textworld-room ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.3rem;
+  margin-top: 0.15rem;
+}
+.textworld-room button {
+  min-height: 2.3rem;
+  text-align: left;
+  color: var(--ink-soft);
+  border-bottom: 1px solid transparent;
+}
+.textworld-room button b {
+  font-weight: 400;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+.textworld-room button i {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+.textworld-room button:hover,
+.textworld-room button[aria-pressed='true'] {
+  border-bottom-color: var(--gold);
+}
+.textworld-room button[aria-pressed='true'] b {
+  color: var(--gold);
+}
+.textworld-room button.marked {
+  border-bottom: 1px dotted var(--gold);
+}
+.textworld-room button.marked b::before {
+  content: '→ ';
+  color: var(--gold);
+}
+/* Bez sceny karta słowa nie ma się do czego przypiąć: stoi nad polem zdania. */
+[data-view='text'] .anchor {
+  position: fixed;
+  top: auto;
+  right: clamp(1rem, 3vw, 2.6rem);
+  bottom: 13rem;
+  left: auto;
+  visibility: visible;
+  transform: none;
+}
+[data-view='text'] .word {
+  transform: none;
+}
+/* Przy otwartej lekcji prawy brzeg należy do niej: lista się zwęża, a karta słowa staje pośrodku. */
+[data-view='text'] .world:has(.lesson) .textworld {
+  right: 52rem;
+}
+[data-view='text'] .world:has(.lesson) .anchor {
+  right: 28rem;
+}
+[data-view='text'] .hint {
+  display: none;
+}
+
+/* ── napisy przy rzeczach ── */
+.labels {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.anchor,
+.name {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  will-change: transform;
+}
+.hint {
+  transform: translate(-50%, -135%);
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  white-space: nowrap;
+  text-shadow: var(--halo);
+}
+.name {
+  margin: -1.5rem 0 0;
+  translate: -50% 0;
+  min-height: 1.4rem;
+  padding: 0 0.3rem;
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  white-space: nowrap;
+  text-shadow: var(--halo);
+  pointer-events: auto;
+}
+.name:hover {
+  color: var(--gold);
+}
+.word {
+  width: max-content;
+  max-width: min(21rem, 80vw);
+  transform: translate(-50%, calc(-100% - 0.9rem));
+  text-align: center;
+  text-shadow: var(--halo);
+  pointer-events: none;
+  animation: rise 0.28s ease-out;
+}
+.word button {
+  pointer-events: auto;
+}
+/* Miękka plama cienia pod kartą słowa: bez krawędzi, tylko zagęszczenie mroku. */
+.word::before {
+  content: '';
+  position: absolute;
+  inset: -1.2rem -2.2rem;
+  z-index: -1;
+  background: radial-gradient(closest-side, rgb(9 12 24 / 0.5), rgb(9 12 24 / 0.26) 58%, transparent);
+  pointer-events: none;
+}
+.word-romaji {
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+  line-height: 1.1;
+}
+.listen {
+  border-bottom: 1px dotted rgb(255 217 160 / 0.7);
+}
+.listen:hover {
+  color: var(--gold);
+}
+.word-polish {
+  margin-top: 0.15rem;
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+.word-also {
+  font-size: 0.86rem;
+}
+.word-background {
+  font-style: italic;
+}
+.traits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 0.9rem;
+  margin-top: 0.3rem;
+}
+.traits button {
+  min-height: 1.9rem;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  border-bottom: 1px dotted rgb(255 217 160 / 0.45);
+}
+.traits b {
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--ink);
+}
+.traits span {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.verbs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.05rem 0.95rem;
+  margin-top: 0.5rem;
+}
+.verbs button {
+  min-height: 2.3rem;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  border-bottom: 1px solid transparent;
+}
+.verbs b {
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  font-weight: 400;
+  color: var(--gold);
+}
+.verbs span {
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+}
+.verbs button:hover {
+  border-bottom-color: var(--gold);
+}
+.verbs .more span {
+  font-style: italic;
+}
+.verbs button:hover span {
+  color: var(--ink);
+}
+
+/* ── zdanie ── */
+.forge {
+  position: absolute;
+  left: clamp(1rem, 3vw, 2.6rem);
+  bottom: clamp(1rem, 3.4vh, 2.2rem);
+  width: min(40rem, calc(100vw - 2rem));
+  display: grid;
+  gap: 0.7rem;
+  text-shadow: var(--halo);
+}
+.line {
+  min-height: 4.6rem;
+  display: flex;
+  align-items: flex-end;
+}
+.said {
+  animation: rise 0.32s ease-out;
+}
+.said-romaji {
+  font-family: var(--serif);
+  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+  line-height: 1.2;
+}
+.said-polish {
+  margin-top: 0.2rem;
+  font-size: 1.02rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+.said-done .said-polish {
+  color: var(--done);
+}
+.said-problem .said-polish {
+  color: var(--problem);
+}
+.tokens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  margin-top: 0.3rem;
+}
+.tok {
+  display: inline-grid;
+  justify-items: start;
+}
+.tok b {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+.tok i {
+  font-size: 0.78rem;
+  font-style: normal;
+  color: var(--ink-soft);
+}
+.tok-particle b {
+  color: #9fd4ff;
+}
+.tok-verb b,
+.tok-auxiliary b {
+  color: var(--gold);
+}
+.tok-adjective b {
+  color: #f5b8d0;
+}
+.tok-unknown b {
+  color: var(--problem);
+  text-decoration: underline wavy;
+}
+.tok-helper b {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--ink-soft);
+}
+.tokens-note {
+  margin-top: 0.15rem;
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+}
+.forge label {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.forge input {
+  width: 100%;
+  padding: 0.25rem 0 0.3rem;
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 2.6vw, 1.7rem);
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid rgb(255 217 160 / 0.75);
+  border-radius: 0;
+  text-shadow: var(--halo);
+}
+.forge input::placeholder {
+  color: rgb(230 219 198 / 0.55);
+}
+.forge input:focus {
+  outline: none;
+  border-bottom-color: var(--gold);
+  box-shadow: 0 1px 0 var(--gold);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 0.4rem;
+  }
+}
+:root[data-motion='reduced'] *,
+:root[data-motion='reduced'] *::before {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Telefon pionowo: narzędzia na samej górze, pod nimi miejsce, a dół zostaje dla zdania i odpowiedzi świata. */
+@media (max-width: 640px) {
+  .tools {
+    top: 0.3rem;
+    left: 1rem;
+    right: 1rem;
+    gap: 0 1rem;
+  }
+  .tools button {
+    min-height: 2.25rem;
+    font-size: 0.92rem;
+  }
+  .place {
+    top: 5.1rem;
+    max-width: calc(100vw - 2rem);
+  }
+  .brand {
+    display: none;
+  }
+  /* Części miejsca w jednym rzędzie, przesuwanym palcem. */
+  .rooms {
+    gap: 0 0.9rem;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    pointer-events: auto;
+    mask-image: linear-gradient(to right, black calc(100% - 2rem), transparent);
+    padding-right: 2rem;
+  }
+  .rooms li {
+    flex: none;
+  }
+  .line {
+    min-height: 3.6rem;
+  }
+  .textworld,
+  [data-view='text'] .world:has(.lesson) .textworld {
+    inset: 15rem 1rem 13rem 1rem;
+  }
+  [data-view='text'] .anchor,
+  [data-view='text'] .world:has(.lesson) .anchor {
+    right: 1rem;
+    bottom: 19rem;
+  }
+}
+
+/* Telefon poziomo: pasek narzędzi na górze, nazwa miejsca pod nim. */
+@media (max-height: 480px) and (min-width: 641px) {
+  .tools {
+    top: 0.3rem;
+    gap: 1.1rem;
+  }
+  .place {
+    top: 2.9rem;
+  }
+  .brand {
+    display: none;
+  }
+  .place h1 {
+    font-size: 1.35rem;
+  }
+  .place nav + .skywords,
+  .skywords {
+    margin-top: 0;
+  }
+  .forge {
+    bottom: 0.5rem;
+    gap: 0.2rem;
+  }
+  .line {
+    min-height: 0;
+  }
+  /* Świat listą: po lewej miejsce i zdanie, po prawej rzeczy na całą wysokość. */
+  [data-view='text'] .place,
+  [data-view='text'] .forge {
+    max-width: 46vw;
+  }
+  .textworld {
+    inset: 2.9rem 1rem 0.5rem 50%;
+  }
+}
+
+/* ── atlas słów ── */
+.atlas {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 22% 8%, rgb(56 62 112 / 0.55), transparent 60%),
+    radial-gradient(90% 70% at 84% 92%, rgb(86 52 96 / 0.4), transparent 62%), linear-gradient(#0b1026, #05060f);
+  text-shadow: var(--halo);
+  animation: atlas-in 0.5s ease both;
+}
+.atlas::before {
+  content: '';
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(40% 30% at 30% 40%, rgb(120 150 255 / 0.1), transparent 70%),
+    radial-gradient(35% 28% at 70% 60%, rgb(255 190 150 / 0.08), transparent 70%);
+  animation: atlas-drift 70s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+@keyframes atlas-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes atlas-drift {
+  to {
+    transform: translate3d(6%, -4%, 0) rotate(4deg);
+  }
+}
+.atlas canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.atlas-title,
+.atlas-hover {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.atlas-title {
+  white-space: normal;
+  text-align: center;
+  line-height: 1.25;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  color: rgb(230 219 198 / 0.72);
+}
+.atlas-hover {
+  transform: translate(-50%, -100%);
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.atlas-hover b {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--gold);
+}
+.atlas-head {
+  position: absolute;
+  top: clamp(0.9rem, 2.6vh, 1.8rem);
+  left: clamp(1rem, 3vw, 2.6rem);
+  width: min(34rem, 78vw);
+}
+.atlas-head h2 {
+  margin-top: 0.15rem;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 3vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+.atlas-count,
+.atlas-meta,
+.atlas-note {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.atlas-note {
+  margin-top: 0.4rem;
+  font-size: 0.76rem;
+  font-style: italic;
+}
+.atlas-head input {
+  width: min(22rem, 100%);
+  margin-top: 0.3rem;
+  min-height: 2.4rem;
+  font: inherit;
+  font-size: 1.05rem;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid rgb(255 217 160 / 0.55);
+  outline: none;
+}
+.atlas-head input:focus {
+  border-bottom-color: var(--gold);
+}
+.atlas-head input::placeholder {
+  color: rgb(230 219 198 / 0.5);
+}
+.atlas-found button,
+.atlas-links button,
+.atlas-portals button,
+.atlas-close {
+  min-height: 2.1rem;
+  text-align: left;
+  border-bottom: 1px solid transparent;
+}
+.atlas-found button:hover,
+.atlas-links button:hover,
+.atlas-portals button:hover,
+.atlas-close:hover {
+  border-bottom-color: var(--gold);
+}
+.atlas-found b,
+.atlas-links b {
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  font-weight: 400;
+  color: var(--gold);
+}
+.atlas-found span,
+.atlas-links span {
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+}
+.atlas-close {
+  position: absolute;
+  top: clamp(0.9rem, 2.6vh, 1.8rem);
+  right: clamp(1rem, 3vw, 2.6rem);
+  min-height: 2.5rem;
+  color: var(--ink-soft);
+}
+.atlas-word {
+  position: absolute;
+  right: clamp(1rem, 3vw, 2.6rem);
+  bottom: clamp(1rem, 3.4vh, 2.2rem);
+  width: min(23rem, 88vw);
+  text-align: right;
+}
+/* Miękkie zagęszczenie mroku pod kartą słowa, bez krawędzi. */
+.atlas-word::before {
+  content: '';
+  position: absolute;
+  inset: -2rem -3rem;
+  z-index: -1;
+  background: radial-gradient(closest-side, rgb(5 6 15 / 0.82), rgb(5 6 15 / 0));
+  pointer-events: none;
+}
+.atlas-word .atlas-links button,
+.atlas-word .atlas-portals button {
+  text-align: right;
+}
+.atlas-portals {
+  margin-top: 0.35rem;
+}
+.atlas-portals button {
+  color: var(--gold);
+  border-bottom: 1px dotted rgb(255 217 160 / 0.6);
+}
+.atlas-links {
+  margin-top: 0.4rem;
+}
+html[data-motion='reduced'] .atlas,
+html[data-motion='reduced'] .atlas::before {
+  animation: none;
+}
+@media (max-width: 640px) {
+  .atlas-title {
+    font-size: 0.62rem;
+  }
+  .atlas-word {
+    left: 1rem;
+    right: 1rem;
+    width: auto;
+  }
+}
+
+.memory-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0 0.8rem;
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.atlas-word .memory-line {
+  justify-content: flex-end;
+}
+.memory-line button {
+  min-height: 1.9rem;
+  color: var(--gold);
+  border-bottom: 1px dotted rgb(255 217 160 / 0.6);
+}
+.memory-line button:hover:not(:disabled) {
+  color: var(--ink);
+}
+.memory-line button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.place-quiet {
+  margin-top: 0.3rem;
+  font-size: 0.86rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+/* ── lekcja: tekst na prawym brzegu kadru ── */
+.lesson {
+  position: absolute;
+  top: clamp(4.4rem, 11vh, 6.4rem);
+  right: clamp(1rem, 3vw, 2.6rem);
+  width: min(24rem, calc(100vw - 2rem));
+  max-height: calc(100% - 7rem);
+  pointer-events: auto;
+  overflow-y: auto;
+  padding: 0.2rem 0.2rem 1rem 1rem;
+  display: grid;
+  gap: 0.55rem;
+  text-align: right;
+  text-shadow: var(--halo);
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 217 160 / 0.4) transparent;
+  animation: rise 0.3s ease-out;
+}
+/* Mgła pod tekstem lekcji: bez krawędzi, gęstnieje ku brzegowi kadru. */
+.lesson-mist {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: min(42rem, 100vw);
+  pointer-events: none;
+  animation: atlas-in 0.5s ease both;
+  background: radial-gradient(
+    ellipse 100% 78% at 100% 42%,
+    rgb(9 12 24 / 0.78) 18%,
+    rgb(9 12 24 / 0.4) 55%,
+    transparent 78%
+  );
+  pointer-events: none;
+}
+.lesson h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 2.3vw, 1.7rem);
+  font-weight: 400;
+  line-height: 1.2;
+}
+.lesson-kind {
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.lesson-meta,
+.lesson-support,
+.lesson-note {
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+.lesson-note {
+  color: var(--problem);
+}
+.lesson-prompt,
+.lesson-word {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.2;
+  color: var(--gold);
+  overflow-wrap: anywhere;
+}
+.lesson-prompt .listen {
+  font-family: var(--sans);
+  font-size: 1rem;
+  color: var(--ink);
+}
+.lesson-polish {
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+.lesson-pick {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0 0.95rem;
+}
+.lesson-pick legend {
+  float: right;
+  width: 100%;
+  padding: 0;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.lesson button {
+  min-height: 2.3rem;
+  border-bottom: 1px solid transparent;
+  color: var(--ink-soft);
+}
+.lesson button:hover:not(:disabled) {
+  color: var(--ink);
+  border-bottom-color: var(--gold);
+}
+.lesson button[aria-pressed='true'] {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.lesson button:disabled,
+.tools button:disabled,
+.forge input:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.lesson .primary {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: var(--gold);
+  border-bottom-color: rgb(255 217 160 / 0.6);
+}
+.lesson-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 0 1.3rem;
+  margin-top: 0.3rem;
+}
+.lesson-actions.quiet button {
+  font-size: 0.88rem;
+}
+.lesson-sections summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.lesson-sections summary button {
+  margin-left: 0.8rem;
+  min-height: 1.6rem;
+  font-size: 0.82rem;
+}
+.lesson-sections ul {
+  display: grid;
+  margin-top: 0.3rem;
+}
+.lesson-sections li button {
+  min-height: 1.9rem;
+  font-size: 0.9rem;
+  text-align: right;
+}
+.lesson-sections span {
+  font-size: 0.76rem;
+}
+.lesson-options {
+  display: grid;
+  justify-items: end;
+  gap: 0.1rem;
+}
+.lesson-options button {
+  min-height: 2.6rem;
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  color: var(--ink);
+  text-align: right;
+}
+.lesson-type {
+  display: grid;
+  justify-items: end;
+  gap: 0.3rem;
+}
+.lesson-type label,
+.lesson-clock label {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.lesson-type input {
+  width: 100%;
+  padding: 0.25rem 0 0.3rem;
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  text-align: right;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid rgb(255 217 160 / 0.75);
+  border-radius: 0;
+  text-shadow: var(--halo);
+}
+.lesson-type input:focus {
+  outline: none;
+  border-bottom-color: var(--gold);
+  box-shadow: 0 1px 0 var(--gold);
+}
+.lesson-assemble {
+  display: grid;
+  justify-items: end;
+  gap: 0.35rem;
+}
+.lesson-built,
+.lesson-tokens {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0 0.7rem;
+  min-height: 2.5rem;
+}
+.lesson-built {
+  width: 100%;
+  border-bottom: 1px solid rgb(255 217 160 / 0.5);
+}
+.lesson-built button,
+.lesson-tokens button {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  color: var(--ink);
+}
+.lesson-built button {
+  color: var(--gold);
+}
+.lesson-clock {
+  display: grid;
+  justify-items: end;
+  gap: 0.2rem;
+}
+.lesson-clock input {
+  width: 100%;
+  accent-color: #ffd9a0;
+}
+.lesson-clock output {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  color: var(--gold);
+}
+.lesson-hints {
+  display: grid;
+  gap: 0.2rem;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--ink);
+}
+.lesson-verdict {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+.lesson-verdict.good {
+  color: var(--done);
+}
+.lesson-verdict.bad {
+  color: var(--problem);
+}
+.lesson-targets {
+  display: grid;
+  gap: 0.1rem;
+}
+.lesson-targets .listen {
+  min-height: 1.9rem;
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  color: var(--gold);
+}
+.lesson-targets span {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+/* ── obserwatorium pamięci ── */
+.observatory {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 217 160 / 0.4) transparent;
+}
+.obs-body {
+  position: relative;
+  margin: clamp(8.5rem, 22vh, 11rem) clamp(1rem, 3vw, 2.6rem) 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+  gap: 2rem 3rem;
+  align-items: start;
+}
+.obs-empty {
+  grid-column: 1 / -1;
+  max-width: 44rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.obs-block h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.obs-meta {
+  margin-top: 0.45rem;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+.obs-status,
+.obs-skills,
+.obs-confusions {
+  display: grid;
+  gap: 0.2rem;
+}
+.obs-status b {
+  display: inline-block;
+  min-width: 3.2rem;
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--ink);
+}
+.obs-status span,
+.obs-skills span {
+  color: var(--ink-soft);
+}
+.obs-skills li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.obs-skills b,
+.obs-confusions b,
+.obs-sections b {
+  font-weight: 400;
+  color: var(--ink);
+}
+.obs-forecast {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  gap: 0.25rem;
+  height: 7.5rem;
+}
+.obs-forecast li {
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  justify-items: center;
+  align-items: end;
+  font-size: 0.7rem;
+  color: var(--ink-soft);
+}
+.obs-forecast i {
+  width: 100%;
+  min-height: 1px;
+  background: linear-gradient(rgb(255 217 160 / 0.95), rgb(255 217 160 / 0.25));
+}
+.obs-forecast b {
+  font-weight: 400;
+  color: var(--ink);
+}
+.obs-sections {
+  display: grid;
+  gap: 0.45rem;
+}
+.obs-sections li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.1rem 0.8rem;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.obs-sections i {
+  position: relative;
+  grid-column: 1 / -1;
+  grid-row: 2;
+  height: 3px;
+  background: rgb(230 219 198 / 0.16);
+}
+.obs-sections em,
+.obs-sections u {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: rgb(230 219 198 / 0.75);
+}
+.obs-sections u {
+  background: var(--gold);
+}
+.obs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.3rem;
+}
+.obs-actions button,
+.obs-confirm button {
+  min-height: 2.3rem;
+  color: var(--ink);
+  border-bottom: 1px solid rgb(255 217 160 / 0.5);
+}
+.obs-actions button:hover,
+.obs-confirm button:hover {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.obs-confirm {
+  margin-top: 0.5rem;
+  font-size: 0.92rem;
+  color: var(--problem);
+}
+.obs-confirm button {
+  margin-left: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .lesson {
+    top: 8.4rem;
+    max-height: 40vh;
+  }
+  /* Na telefonie mgiełka lekcji schodzi z góry, a nie z prawego brzegu. */
+  .lesson-mist {
+    inset: 0;
+    width: 100%;
+    background: linear-gradient(to bottom, rgb(9 12 24 / 0.82), rgb(9 12 24 / 0.6) 34%, transparent 56%);
+  }
+  .tools {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: calc(100vw - 2rem);
+  }
+  /* Narzędzia, które czekają na odpowiedź, nie zajmują miejsca na małym ekranie. */
+  .tools > button:disabled {
+    display: none;
+  }
+}

@@ -1,0 +1,383 @@
+# Duplikaty i homonimy
+
+Nic nie zostało usunięte ani scalone. Decyzja należy do autora materiału.
+
+- To samo romaji i to samo znaczenie: **13**
+- To samo romaji, inne polskie znaczenie (homonimy albo wiele znaczeń): **46**, w tym między tomami: **19**
+- To samo polskie hasło, inne romaji (synonimy): **61**
+
+## To samo romaji i znaczenie
+
+- **aisuru**
+  - t1-w0048 · aisuru — Kochać
+  - t1-w0101 · aisuru / aishiteru — Kochać
+- **honoo**
+  - t1-w0093 · hi / honoo — Ogień
+  - t1-w0491 · hi / honoo — Ogień
+- **ki**
+  - t1-w0100 · ki — Drzewo
+  - t1-w0400 · ki — Drzewo
+- **kokuhaku**
+  - t1-w0297 · kokuhaku — Wyznanie
+  - t1-w0526 · kokuhaku — Wyznanie (kokuh.)
+- **mahou tsukai**
+  - t1-w0280 · mahou tsukai — Mag
+  - t1-w0454 · mahou tsukai — Mag
+- **namae**
+  - t1-w0070 · namae — Imię
+  - t1-w0287 · namae — Imię
+- **oishii**
+  - t1-w0236 · oishii — Smaczny
+  - t1-w0425 · oishii — Smaczny
+- **ryuu**
+  - t1-w0279 · ryuu — Smok
+  - t1-w0458 · ryuu — Smok
+- **sakana**
+  - t1-w0209 · sakana — Ryba
+  - t1-w0399 · sakana — Ryba (zwierz.)
+- **taiyou**
+  - t1-w0090 · taiyou — Słońce
+  - t1-w0397 · taiyou — Słońce
+- **umi**
+  - t1-w0091 · umi — Morze
+  - t1-w0360 · umi — Morze
+- **yama**
+  - t1-w0092 · yama — Góra
+  - t1-w0363 · yama — Góra
+- **yuusha**
+  - t1-w0276 · yuusha — Bohater
+  - t1-w0452 · yuusha — Bohater
+
+## To samo romaji, inne znaczenie
+
+- **ageru** · kanji rozróżnia znaczenia
+  - t1-w0016 · ageru — Dać
+  - t2-w0655 · ageru (揚げる) — Smażyć w głębokim tłuszczu
+- **aishiteru**
+  - t1-w0101 · aisuru / aishiteru — Kochać
+  - t1-w0502 · aishiteru — Kocham cię
+- **ame** · kanji rozróżnia znaczenia
+  - t1-w0097 · ame — Deszcz
+  - t1-w0354 · ame — Deszcz
+  - t2-w0605 · ame (飴) — Cukierek
+- **atsui** · kanji rozróżnia znaczenia
+  - t1-w0240 · atsui — Gorący
+  - t1-w0416 · atsui — Gorący
+  - t2-w1061 · atsui (厚い) — Gruby (o przedmiocie)
+- **basu** · kanji rozróżnia znaczenia
+  - t1-w0188 · ofuro / basu — Wanna
+  - t2-w0113 · basu (乗り物) — Autobus
+- **chigau**
+  - t1-w0444 · chigau — Inny
+  - t1-w0601 · chigau — Nie! Nieprawda!
+- **chikara**
+  - t1-w0094 · chikara — Moc/Siła
+  - t1-w0460 · chikara — Siła
+- **furu** · kanji rozróżnia znaczenia
+  - t2-w0979 · furu (降る) — Pada (deszcz, śnieg)
+  - t2-w1236 · furu (振る) — Rzucić (kogoś)
+- **ha** · kanji rozróżnia znaczenia
+  - t1-w0385 · ha — Liść
+  - t2-w1407 · ha (歯) — Ząb
+- **hachi** · kanji rozróżnia znaczenia
+  - t1-w0333 · hachi — Osiem
+  - t2-w0921 · hachi (蜂) — Pszczoła
+- **hai** · kanji rozróżnia znaczenia
+  - t1-w0531 · hai / ee — Tak
+  - t2-w1445 · hai (肺) — Płuca
+- **hana** · kanji rozróżnia znaczenia
+  - t1-w0095 · hana — Kwiat
+  - t2-w1405 · hana (鼻) — Nos
+- **hi**
+  - t1-w0065 · hi — Dzień
+  - t1-w0093 · hi / honoo — Ogień
+  - t1-w0491 · hi / honoo — Ogień
+- **ima**
+  - t1-w0156 · ima — Salon
+  - t1-w0321 · ima — Teraz
+- **iru** · kanji rozróżnia znaczenia
+  - t1-w0002 · iru — Być (żywi)
+  - t2-w0050 · iru (要る) — Potrzebować
+- **itsuka** · kanji rozróżnia znaczenia
+  - t2-w0897 · itsuka (五日) — Piąty dzień
+  - t2-w0906 · itsuka (いつか) — Kiedyś (w przyszłości)
+- **jikan**
+  - t1-w0064 · jikan — Czas
+  - t1-w0303 · jikan — Godzina
+- **kaeru** · kanji rozróżnia znaczenia
+  - t1-w0025 · kaeru — Wrócić
+  - t2-w0070 · kaeru (変える) — Zmieniać (coś)
+  - t2-w0920 · kaeru (蛙) — Żaba
+- **kami** · kanji rozróżnia znaczenia
+  - t2-w0236 · kami (紙) — Papier
+  - t2-w1403 · kami (髪) — Włosy
+- **kara**
+  - t1-w0550 · kara — Od (kara)
+  - t1-w0558 · kara / node — Ponieważ
+- **kata** · kanji rozróżnia znaczenia
+  - t2-w0722 · kata (方) — Osoba (grzecznie)
+  - t2-w1408 · kata (肩) — Bark
+- **kau** · kanji rozróżnia znaczenia
+  - t1-w0018 · kau — Kupić
+  - t2-w0969 · kau (飼う) — Mieć (hodować) zwierzę
+- **kawaii**
+  - t1-w0418 · kawaii — Uroczy
+  - t1-w0593 · kawaii — uroczy/a!
+- **kaze** · kanji rozróżnia znaczenia
+  - t1-w0096 · kaze — Wiatr
+  - t2-w1453 · kaze (風邪) — Przeziębienie
+- **kedo**
+  - t1-w0557 · demo / kedo — Ale
+  - t1-w0560 · kedo — Chociaż
+- **ken** · kanji rozróżnia znaczenia
+  - t1-w0465 · ken — Miecz
+  - t2-w0172 · ken (県) — Prefektura
+- **kiku** · kanji rozróżnia znaczenia
+  - t1-w0012 · kiku — Słuchać/Pytać
+  - t2-w1002 · kiku (菊) — Chryzantema
+- **kiru** · kanji rozróżnia znaczenia
+  - t2-w0019 · kiru (着る) — Ubrać (na górę ciała)
+  - t2-w0027 · kiru (切る) — Kroić / ciąć
+- **kishi** · kanji rozróżnia znaczenia
+  - t1-w0457 · kishi — Rycerz
+  - t2-w1026 · kishi (岸) — Brzeg (rzeki, jeziora)
+- **koi** · kanji rozróżnia znaczenia
+  - t1-w0269 · ai / koi — Miłość
+  - t2-w0957 · koi (鯉) — Karp koi
+  - t2-w1075 · koi (濃い) — Intensywny / gęsty (smak, kolor)
+- **kumo** · kanji rozróżnia znaczenia
+  - t2-w0955 · kumo (蜘蛛) — Pająk
+  - t2-w0982 · kumo (雲) — Chmura
+- **matsu** · kanji rozróżnia znaczenia
+  - t1-w0042 · matsu — Poczekać
+  - t2-w1003 · matsu (松) — Sosna
+- **nani**
+  - t1-w0572 · nani — Co?
+  - t1-w0594 · nani — Co!?
+- **ne**
+  - t1-w0396 · ne — Korzeń
+  - t1-w0555 · ne — Prawda? (ne)
+- **ni**
+  - t1-w0327 · ni — Dwa
+  - t1-w0547 · ni — Miejsce/cel (ni)
+- **nori** · kanji rozróżnia znaczenia
+  - t2-w0438 · nori (糊) — Klej
+  - t2-w0594 · nori (海苔) — Wodorosty nori
+- **ofuro**
+  - t1-w0153 · ofuro — Łazienka
+  - t1-w0188 · ofuro / basu — Wanna
+- **oku** · kanji rozróżnia znaczenia
+  - t2-w0039 · oku (置く) — Kłaść / stawiać
+  - t2-w0852 · oku (億) — Sto milionów
+- **san** · kanji rozróżnia znaczenia
+  - t1-w0328 · san — Trzy
+  - t2-w0733 · san (〜さん) — Pan / pani (przyrostek -san)
+- **seki** · kanji rozróżnia znaczenia
+  - t2-w0682 · seki (席) — Miejsce (siedzące)
+  - t2-w1459 · seki (咳) — Kaszel
+- **shika** · kanji rozróżnia znaczenia
+  - t2-w0934 · shika (鹿) — Jeleń
+  - t2-w1283 · shika (〜しか) — Tylko (z przeczeniem, shika)
+- **su** · kanji rozróżnia znaczenia
+  - t2-w0656 · su (酢) — Ocet
+  - t2-w0963 · su (巣) — Gniazdo
+- **tori**
+  - t1-w0206 · tori — Kurczak
+  - t1-w0378 · tori — Ptak
+- **tsukuru**
+  - t1-w0110 · tsukuru — Budować
+  - t1-w0140 · tsukuru — Stworzyć
+- **yasashii** · kanji rozróżnia znaczenia
+  - t1-w0424 · yasashii — Łatwy
+  - t2-w1084 · yasashii (優しい) — Miły / łagodny (o osobie)
+- **yoru**
+  - t1-w0066 · yoru — Noc
+  - t1-w0306 · yoru — Wieczór
+
+## To samo polskie hasło
+
+- **babcia**
+  - t1-w0260 · sobo — Babcia
+  - t2-w0705 · obaasan — Babcia (czyjaś)
+- **bateria**
+  - t2-w0427 · denchi — Bateria (paluszek)
+  - t2-w0549 · batterii — Bateria (w telefonie)
+- **bilet**
+  - t2-w0117 · kippu — Bilet (na przejazd)
+  - t2-w1195 · chiketto — Bilet (wstęp)
+- **być**
+  - t1-w0001 · aru — Być (rzeczy)
+  - t1-w0002 · iru — Być (żywi)
+- **ciocia**
+  - t1-w0268 · oba — Ciocia
+  - t2-w0707 · obasan — Ciocia (czyjaś)
+- **co?**
+  - t1-w0572 · nani — Co?
+  - t2-w1302 · nan — Co? (przed desu, nan)
+- **cztery**
+  - t1-w0329 · yon — Cztery
+  - t2-w0848 · shi — Cztery (drugi odczyt)
+- **córka**
+  - t1-w0262 · musume — Córka
+  - t2-w0710 · musumesan — Córka (czyjaś)
+- **dlaczego?**
+  - t1-w0567 · naze — Dlaczego?
+  - t2-w1304 · doushite — Dlaczego? (potocznie)
+- **do**
+  - t1-w0551 · made — Do (made)
+  - t2-w1286 · made ni — Do (terminu, made ni)
+- **dobranoc**
+  - t1-w0540 · oyasumi — Dobranoc
+  - t2-w1360 · oyasuminasai — Dobranoc (grzecznie)
+- **dziadek**
+  - t1-w0259 · sofu — Dziadek
+  - t2-w0704 · ojiisan — Dziadek (czyjś)
+- **dziecko**
+  - t1-w0054 · kodomo — Dziecko
+  - t2-w0712 · okosan — Dziecko (czyjeś)
+- **dziewięć**
+  - t1-w0334 · kyuu — Dziewięć
+  - t2-w0850 · ku — Dziewięć (drugi odczyt)
+- **dzień dobry**
+  - t1-w0537 · konnichiwa — Dzień dobry
+  - t2-w1361 · ohayou gozaimasu — Dzień dobry (rano, grzecznie)
+- **gotować**
+  - t1-w0107 · ryouri suru — Gotować
+  - t2-w0673 · niru — Gotować (dusić, na wolnym ogniu)
+- **gruby**
+  - t2-w1061 · atsui (厚い) — Gruby (o przedmiocie)
+  - t2-w1096 · futotte iru — Gruby (o osobie)
+- **i**
+  - t1-w0552 · to — I (to)
+  - t2-w1280 · ya — I (wyliczanie niepełne, ya)
+- **ja**
+  - t2-w0724 · watashi — Ja (neutralnie)
+  - t2-w0725 · boku — Ja (chłopięce, łagodne)
+  - t2-w0726 · ore — Ja (męskie, potoczne)
+- **jak?**
+  - t1-w0568 · dou — Jak?
+  - t2-w1303 · ikaga — Jak? (grzecznie, ikaga)
+- **kierunek**
+  - t1-w0548 · e — Kierunek (e)
+  - t2-w0187 · houkou — Kierunek
+- **kochać**
+  - t1-w0048 · aisuru — Kochać
+  - t1-w0101 · aisuru / aishiteru — Kochać
+- **komputer**
+  - t1-w0082 · konpyuuta — Komputer
+  - t2-w0534 · pasokon — Komputer (PC)
+- **matka**
+  - t1-w0253 · haha — Matka (swoja)
+  - t2-w0699 · okaasan — Matka (czyjaś)
+- **miejsce**
+  - t1-w0068 · basho — Miejsce
+  - t2-w0682 · seki (席) — Miejsce (siedzące)
+- **mąż**
+  - t1-w0263 · otto — Mąż
+  - t2-w0711 · goshujin — Mąż (czyjś)
+- **niski**
+  - t1-w0406 · hikui — Niski
+  - t2-w1094 · se ga hikui — Niski (o osobie)
+- **ojciec**
+  - t1-w0252 · chichi — Ojciec (swój)
+  - t2-w0698 · otousan — Ojciec (czyjś)
+- **około**
+  - t2-w1284 · gurai — Około (ilość, gurai)
+  - t2-w1285 · goro — Około (czas, goro)
+- **pilot**
+  - t2-w0551 · rimokon — Pilot (do TV)
+  - t2-w0754 · pairotto — Pilot
+- **piękny**
+  - t1-w0417 · utsukushii — Piękny
+  - t1-w0450 · kirei na — Piękny (na)
+- **południe**
+  - t1-w0305 · hiru — Południe
+  - t2-w0175 · minami — Południe (strona świata)
+- **pożyczyć**
+  - t1-w0142 · kariru — Pożyczyć (wziąć)
+  - t1-w0143 · kasu — Pożyczyć (dać)
+- **pracować**
+  - t1-w0036 · hataraku — Pracować
+  - t2-w0345 · tsutomeru — Pracować (w firmie)
+- **proszę**
+  - t1-w0533 · kudasai — Proszę
+  - t2-w1345 · douzo — Proszę (podając coś, częstując)
+  - t2-w1346 · onegaishimasu — Proszę (o coś, uprzejmie)
+- **przepraszam**
+  - t1-w0535 · sumimasen — Przepraszam
+  - t1-w0536 · gomen nasai — Przepraszam (błąd)
+- **próbować**
+  - t1-w0149 · tameshiru — Próbować
+  - t2-w0676 · ajimi suru — Próbować (smak potrawy)
+- **ryż**
+  - t1-w0201 · gohan — Ryż (gotow.)
+  - t1-w0242 · kome — Ryż (surowy)
+- **rzucić**
+  - t1-w0119 · nageru — Rzucić
+  - t2-w1236 · furu (振る) — Rzucić (kogoś)
+- **siedem**
+  - t1-w0332 · nana — Siedem
+  - t2-w0849 · shichi — Siedem (drugi odczyt)
+- **spać**
+  - t1-w0019 · neru — Spać
+  - t2-w0332 · nemuru — Spać (pogrążać się we śnie)
+- **spóźnić się**
+  - t2-w0017 · okureru — Spóźnić się
+  - t2-w0331 · noriokureru — Spóźnić się (na pociąg, autobus)
+- **stary**
+  - t1-w0409 · furui — Stary
+  - t2-w1151 · mukashi no — Stary (dawny, minione czasy)
+- **syn**
+  - t1-w0261 · musuko — Syn
+  - t2-w0709 · musukosan — Syn (czyjś)
+- **tam**
+  - t2-w1296 · soko — Tam (przy tobie)
+  - t2-w1297 · asoko — Tam (daleko)
+- **ten**
+  - t2-w1292 · kono — Ten (+ rzeczownik)
+  - t2-w1293 · sono — Ten (przy tobie, + rzecz.)
+- **to**
+  - t2-w1289 · kore — To (przy mnie)
+  - t2-w1290 · sore — To (przy tobie)
+- **tylko**
+  - t2-w1282 · dake — Tylko (dake)
+  - t2-w1283 · shika (〜しか) — Tylko (z przeczeniem, shika)
+- **tłumaczyć**
+  - t2-w0304 · hon'yaku suru — Tłumaczyć (tekst)
+  - t2-w0311 · tsuuyaku suru — Tłumaczyć (ustnie)
+- **uczeń**
+  - t1-w0057 · gakusei — Uczeń
+  - t1-w0472 · deshi — Uczeń (deshi)
+- **widzieć**
+  - t1-w0006 · miru — Widzieć
+  - t2-w0095 · mieru — Widzieć (być widocznym)
+- **woda**
+  - t1-w0062 · mizu — Woda
+  - t1-w0199 · suidou — Woda (inst.)
+- **wolny**
+  - t2-w1115 · hima na — Wolny (mający czas)
+  - t2-w1145 · aite iru — Wolny (nie zajęty, o miejscu)
+- **wujek**
+  - t1-w0267 · oji — Wujek
+  - t2-w0706 · ojisan — Wujek (czyjś)
+- **wyjść**
+  - t1-w0027 · deru — Wyjść
+  - t2-w0005 · dekakeru — Wyjść (z domu, na miasto)
+- **zakochać się**
+  - t1-w0518 · koi ni ochiru — Zakochać się
+  - t2-w0287 · horeru — Zakochać się (w kimś)
+- **założyć**
+  - t2-w0020 · haku — Założyć (spodnie, buty)
+  - t2-w0021 · kaburu — Założyć (czapkę)
+- **zdrada**
+  - t1-w0485 · uragiri — Zdrada
+  - t2-w1256 · uwaki — Zdrada (w związku)
+- **ziemia**
+  - t1-w0369 · tsuchi — Ziemia
+  - t2-w1033 · chikyuu — Ziemia (planeta)
+- **zimny**
+  - t1-w0241 · tsumetai — Zimny
+  - t1-w0415 · samui — Zimny
+- **żona**
+  - t1-w0264 · tsuma — Żona
+  - t2-w0708 · okusan — Żona (czyjaś)

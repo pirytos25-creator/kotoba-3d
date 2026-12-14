@@ -1,0 +1,439 @@
+# Weryfikacja językowa (JMdict)
+
+Słownik: jmdict-simplified 3.6.2, stan z 2026-12-07. JMdict © Electronic Dictionary Research and Development Group, CC BY-SA 4.0, przez scriptin/jmdict-simplified.
+
+To podejrzenia do przejrzenia, nie wyroki. Materiał źródłowy nie został zmieniony. Zgodność ze słownikiem nie dowodzi poprawności wymowy ani naturalności zdań.
+
+| Wynik | Hasła |
+|---|---|
+| found | 1944 |
+| phrase | 137 |
+| not-found | 18 |
+| found-by-last-word | 13 |
+
+Kana z listy generatora niezgodna z romaji: 0
+
+## Do sprawdzenia (25)
+
+- t1-w0149 · tameshiru — Próbować: brak w JMdict
+- t1-w0166 · teburu — Stół: brak w JMdict; podobna pisownia: teeburu
+- t1-w0177 · houcho — Nóż: brak w JMdict; podobna pisownia: houchou
+- t1-w0180 · ohashi — Pałeczki: brak w JMdict
+- t1-w0233 · menyu — Menu: brak w JMdict; podobna pisownia: menyuu
+- t1-w0311 · konshu — Ten tydzień: brak w JMdict; podobna pisownia: konshuu
+- t1-w0374 · uchu — Wszechświat: brak w JMdict; podobna pisownia: uchuu
+- t1-w0441 · baka na — Głupi: brak w JMdict; podobna pisownia: bakaa na
+- t1-w0443 · niteiru — Podobny: brak w JMdict
+- t1-w0464 · kuesto — Quest: brak w JMdict
+- t1-w0502 · aishiteru — Kocham cię: brak w JMdict
+- t1-w0529 · hanasanaide — Nie puszczaj mnie: brak w JMdict
+- t1-w0543 · wakarimashita — Rozumiem: brak w JMdict
+- t1-w0544 · wakarimasen — Nie rozumiem: brak w JMdict
+- t1-w0582 · dozo yoroshiku — (na końcu poz.): brak w JMdict; podobna pisownia: douzo yoroshiku
+- t1-w0599 · wakatta — Rozumiem! Aha!: brak w JMdict
+- t1-w0604 · matta ne — Na razie!: brak w JMdict; podobna pisownia: mata ne
+- t2-w0113 · basu (乗り物) — Autobus: wskazówka „乗り物” nie jest zapisem słowa „basu” w JMdict
+- t2-w0733 · san (〜さん) — Pan / pani (przyrostek -san): wskazówka „〜さん” nie jest zapisem słowa „san” w JMdict
+- t2-w0882 · juugofun — Kwadrans: brak w JMdict
+- t2-w0906 · itsuka (いつか) — Kiedyś (w przyszłości): wskazówka „いつか” nie jest zapisem słowa „itsuka” w JMdict
+- t2-w1077 · nureta — Mokry: brak w JMdict
+- t2-w1263 · niatteru — Ładnie ci w tym: brak w JMdict
+- t2-w1283 · shika (〜しか) — Tylko (z przeczeniem, shika): wskazówka „〜しか” nie jest zapisem słowa „shika” w JMdict
+- t2-w1377 · shirimasen — Nie wiem: brak w JMdict
+
+## Homonimy bez wskazówki kanji (392)
+
+Samo romaji nie wystarcza tu do wyboru zapisu kanji ani akcentu dla syntezy mowy.
+
+- t1-w0001 · aru — Być (rzeczy): 有る = to be; 或る = a certain ...
+- t1-w0002 · iru — Być (żywi): 射る = to shoot (an arrow, bolt, dart, etc.); 炒る = to roast; 入る = to enter; 要る = to be needed; 居る = to be (of animate objects); 鋳る = to cast
+- t1-w0003 · suru — Robić: 為る = to do; 刷る = to print; 剃る = to shave; 擦る = to rub
+- t1-w0004 · iku — Iść: 幾 = some; 行く = to go
+- t1-w0005 · kuru — Przyjść: 繰る = to reel; 来る = to come (spatially or temporally)
+- t1-w0006 · miru — Widzieć: 看る = to look after (often medically); 見る = to see; 診る = to examine (medically)
+- t1-w0009 · iu — Mówić: 結う = to do up (hair); 言う = to say
+- t1-w0011 · shiru — Wiedzieć: 汁 = juice; 知る = to know
+- t1-w0012 · kiku — Słuchać/Pytać: 菊 = chrysanthemum (Chrysanthemum morifolium); 効く = to be effective; 聞く = to hear; 訊く = to ask
+- t1-w0013 · kaku — Pisać: 画 = stroke (of a kanji); 各 = each; 格 = status; 核 = stone (of a fruit); 角 = angle; 客 = guest
+- t1-w0014 · yomu — Czytać: 詠む = to compose (a Japanese poem); 読む = to read
+- t1-w0015 · motsu — Trzymać/Mieć: 持つ = to hold (in one's hand); 保つ = to keep
+- t1-w0018 · kau — Kupić: 飼う = to keep (a pet or other animal); 買う = to buy
+- t1-w0019 · neru — Spać: 寝る = to sleep (lying down); 練る = to knead
+- t1-w0022 · tatsu — Stać: 経つ = to pass (of time); 裁つ = to cut (cloth); 辰 = the Dragon (fifth sign of the Chinese zodiac); 断つ = to sever; 立つ = to stand (up); 建つ = to be erected
+- t1-w0025 · kaeru — Wrócić: 帰る = to return; 変える = to change; 返る = to return; 蛙 = frog; 替える = to replace
+- t1-w0027 · deru — Wyjść: 出る = to leave; てる = to be ...-ing
+- t1-w0029 · shimeru — Zamknąć: 絞める = to strangle; 湿る = to become damp; 占める = to account for; 締める = to tie; 閉める = to close
+- t1-w0030 · tsukeru — Włączyć: 漬ける = to soak (in); 付ける = to attach; 点ける = to turn on
+- t1-w0034 · narau — Uczyć się: 習う = to take lessons in; 倣う = to imitate
+- t1-w0042 · matsu — Poczekać: 松 = pine tree (Pinus spp.); 待つ = to wait; 末 = the end (of)
+- t1-w0046 · hanasu — Rozmawiać: 放す = to release; 離す = to separate; 話す = to talk
+- t1-w0051 · hito — Człowiek: 人 = person; 他人 = another person; 一 = one
+- t1-w0056 · sensei — Nauczyciel: 先制 = head start; 先生 = teacher; 宣誓 = oath; 専制 = despotism
+- t1-w0058 · ie / uchi — Dom: 家 = house; いいえ = no
+- t1-w0062 · mizu — Woda: ミズ = Ms; 水 = water (esp. cool or cold)
+- t1-w0064 · jikan — Czas: 時間 = time; 次官 = vice-minister
+- t1-w0065 · hi — Dzień: 火 = fire; 日 = day; 比 = ratio; 費 = cost; 非 = fault; 灯 = light
+- t1-w0066 · yoru — Noc: 依る = to be due to; 寄る = to approach; 夜 = night
+- t1-w0067 · toshi — Rok: 都市 = town; 年 = year
+- t1-w0069 · mono — Rzecz: モノ = mono; 者 = person; 物 = thing; もの = indicates reason or excuse
+- t1-w0074 · kuni — Kraj: 国 = country; 訓 = native Japanese reading of a Chinese character
+- t1-w0075 · machi — Miasto: 町 = town; 待ち = waiting
+- t1-w0077 · michi — Droga: 道 = road; 未知 = not yet known; 蜜 = nectar
+- t1-w0080 · eki — Stacja: 液 = liquid; 駅 = railway station; 益 = benefit
+- t1-w0085 · koe — Głos: 声 = voice; 肥 = manure
+- t1-w0086 · me — Oko: 芽 = sprout; 目 = eye
+- t1-w0087 · te — Ręka: 手 = hand; って = you said
+- t1-w0090 · taiyou — Słońce: 太陽 = Sun; 大洋 = ocean
+- t1-w0091 · umi — Morze: 海 = sea; 生み = birth
+- t1-w0093 · hi / honoo — Ogień: 火 = fire; 日 = day; 比 = ratio; 費 = cost; 非 = fault; 灯 = light
+- t1-w0095 · hana — Kwiat: 花 = flower; 鼻 = nose; 端 = end (e.g. of street)
+- t1-w0096 · kaze — Wiatr: 風 = wind; 風邪 = (common) cold
+- t1-w0097 · ame — Deszcz: 飴 = (hard) candy; 雨 = rain
+- t1-w0100 · ki — Drzewo: 気 = spirit; 鬼 = ogre; 木 = tree; 匹 = counter for small animals; 機 = chance
+- t1-w0103 · naku — Płakać: 泣く = to cry; 鳴く = to make sound (of an animal)
+- t1-w0105 · utau — Śpiewać: 歌う = to sing; 謳う = to extol
+- t1-w0108 · souji suru — Sprzątać: 精進 = concentration; 掃除 = cleaning; 相似 = resemblance
+- t1-w0115 · sukuu — Ratować: 掬う = to scoop; 救う = to rescue (someone)
+- t1-w0117 · ou — Gonić: 合う = to come together; 追う = to chase; 負う = to carry on one's back; 翁 = old man; 王 = king
+- t1-w0121 · sawaru — Dotknąć: 障る = to be harmful to; 触る = to touch
+- t1-w0123 · tomaru — Zatrzymać się: 止まる = to stop (moving); 泊まる = to stay at (e.g. hotel)
+- t1-w0126 · okuru — Wysłać: 送る = to send; 贈る = to give (as a gift)
+- t1-w0128 · tazuneru — Zapytać: 尋ねる = to ask; 訪ねる = to visit
+- t1-w0129 · kotaeru — Odpowiedzieć: 応える = to respond; 答える = to answer
+- t1-w0130 · sansei suru — Zgodzić się: 三省 = frequent reflection; 賛成 = approval; 酸性 = acidity
+- t1-w0144 · naosu — Naprawić: 直す = to repair; 治す = to cure
+- t1-w0151 · heya — Pokój: ヘア = hair (on the head); 部屋 = room
+- t1-w0156 · ima — Salon: 居間 = living room (Western style); 今 = now
+- t1-w0160 · tenjou — Sufit: 天井 = ceiling; 添乗 = accompanying (on a trip)
+- t1-w0162 · kaidan — Schody: 会談 = talks (i.e. formal discussions); 怪談 = ghost story; 階段 = stairs
+- t1-w0185 · sekken — Mydło: 石鹸 = soap; 接見 = (official) audience; 席巻 = sweeping (over, across)
+- t1-w0189 · denki — Prąd: 伝記 = biography; 電器 = electric (goods); 電機 = electrical machinery; 電気 = electricity
+- t1-w0191 · jou — Zamek: 上 = from the standpoint of; 嬢 = unmarried woman; 情 = feelings; 状 = form; 畳 = tatami mat (esp. as a measure of room size, either 1.82 sqm or 1.54 sqm); 錠 = lock
+- t1-w0197 · kai — Piętro: 下位 = low rank; 会 = meeting; 回 = counter for occurrences; 階 = storey; 貝 = shellfish; 粥 = thin rice porridge
+- t1-w0203 · men / udon — Makaron: 雌 = female (animal, plant); 綿 = cotton; 麺 = noodles; 面 = face
+- t1-w0206 · tori — Kurczak: 鶏 = chicken (Gallus gallus domesticus); 鳥 = bird; 酉 = the Rooster (tenth sign of the Chinese zodiac)
+- t1-w0219 · shio — Sól: 潮 = tide; 塩 = salt
+- t1-w0220 · koshou — Pieprz: 呼称 = name; 故障 = fault; 湖沼 = lake; 胡椒 = pepper
+- t1-w0239 · karai — Pikantny: 辛い = spicy; 塩辛い = salty (taste)
+- t1-w0240 · atsui — Gorący: 厚い = thick; 暑い = hot; 熱い = hot (to the touch)
+- t1-w0244 · abura — Olej: 脂 = fat; 油 = oil
+- t1-w0252 · chichi — Ojciec (swój): 乳 = milk; 父 = father; 遅々 = slow
+- t1-w0253 · haha — Matka (swoja): 義母 = mother-in-law; 母 = mother
+- t1-w0254 · ryoushin — Rodzice: 良心 = conscience; 両親 = parents
+- t1-w0255 · ani — St. brat (swój): 義兄 = brother-in-law (spouse's older brother or older sister's husband); 兄 = older brother
+- t1-w0256 · otouto — Mł. brat: 義弟 = brother-in-law (spouse's younger brother or younger sister's husband); 弟 = younger brother
+- t1-w0257 · ane — St. siostra: 義姉 = sister-in-law (spouse's older sister or older brother's wife); 姉 = older sister
+- t1-w0258 · imouto — Mł. siostra: 義妹 = sister-in-law (spouse's younger sister or younger brother's wife); 妹 = younger sister
+- t1-w0263 · otto — Mąż: 夫 = husband; おっと = uh-oh
+- t1-w0267 · oji — Wujek: 祖父 = grandfather; 叔父 = uncle
+- t1-w0268 · oba — Ciocia: 祖母 = grandmother; 叔母 = aunt
+- t1-w0269 · ai / koi — Miłość: 愛 = love; 藍 = dyer's knotweed (Persicaria tinctoria, used to produce indigo dye)
+- t1-w0275 · kouhai — Kohai: 後輩 = junior (at work, school, etc.); 荒廃 = ruin
+- t1-w0279 · ryuu — Smok: 流 = way; 粒 = grain; 竜 = dragon (esp. a Chinese dragon)
+- t1-w0285 · kekkon — Ślub: 結婚 = marriage; 血痕 = bloodstain
+- t1-w0297 · kokuhaku — Wyznanie: 告白 = confession (to a crime, wrongdoing, etc.); 黒白 = black and white
+- t1-w0300 · aishou — Kompatybilność: 愛称 = pet name; 相性 = affinity
+- t1-w0302 · fun — Minuta: 分 = minute (unit of time); ふん = hmm
+- t1-w0303 · jikan — Godzina: 時間 = time; 次官 = vice-minister
+- t1-w0304 · asa — Rano: 朝 = morning; 麻 = cannabis (Cannabis sativa)
+- t1-w0305 · hiru — Południe: 干る = to dry (up); 昼 = noon
+- t1-w0306 · yoru — Wieczór: 依る = to be due to; 寄る = to approach; 夜 = night
+- t1-w0307 · kyou — Dzisiaj: 京 = imperial capital (esp. Kyoto); 卿 = Lord; 境 = border; 興 = interest; 今日 = today; 経 = sutra
+- t1-w0309 · kinou — Wczoraj: 機能 = function; 昨日 = yesterday
+- t1-w0312 · raishuu — Przyszły tydz.: 来襲 = (incoming) attack; 来週 = next week
+- t1-w0313 · senshu — Zeszły tydz.: 先取 = earning the first (runs); 船主 = shipowner; 選手 = player (of a sport)
+- t1-w0321 · ima — Teraz: 居間 = living room (Western style); 今 = now
+- t1-w0326 · ichi — Jeden: 一 = one; 市 = market; 位置 = place
+- t1-w0327 · ni — Dwa: 荷 = load; 二 = two; に = at
+- t1-w0328 · san — Trzy: さん = Mr; 酸 = acid; 三 = three; 賛 = praise
+- t1-w0330 · go — Pięć: 五 = five; 御 = honorific/polite/humble prefix; 碁 = go (board game); 語 = word; 後 = after
+- t1-w0333 · hachi — Osiem: 鉢 = bowl; 蜂 = bee; 八 = eight
+- t1-w0334 · kyuu — Dziewięć: キュー = cue (billiards, pool); 急 = sudden; 球 = sphere; 旧 = old; 九 = nine; 級 = (school) grade
+- t1-w0335 · juu — Dziesięć: 住 = dwelling; 獣 = beast; 銃 = gun; 十 = ten; 中 = (all) through (e.g. the night)
+- t1-w0337 · sen — Tysiąc: 千 = thousand; 線 = line; 銭 = sen (hundredth of a yen); 栓 = stopper; 選 = selection
+- t1-w0338 · man — 10 tysięcy: マン = man; 万 = 10,000
+- t1-w0351 · tenki — Pogoda: 天気 = weather; 転機 = turning point
+- t1-w0354 · ame — Deszcz: 飴 = (hard) candy; 雨 = rain
+- t1-w0355 · yuki — Śnieg: 雪 = snow; 行き = the way there
+- t1-w0356 · arashi — Burza: 暴風 = storm; 暴風雨 = rainstorm; 嵐 = storm
+- t1-w0358 · niji — Tęcza: 二次 = second; 虹 = rainbow
+- t1-w0359 · kiri — Mgła: 桐 = paulownia (Paulownia tomentosa); 切り = end; 霧 = fog
+- t1-w0360 · umi — Morze: 海 = sea; 生み = birth
+- t1-w0361 · kawa — Rzeka: 川 = river; 皮 = skin; 革 = leather; 側 = side (of something, or taking someone's side)
+- t1-w0365 · mori — Las: 守り = babysitting; 森 = forest
+- t1-w0368 · shima — Wyspa: 縞 = stripe; 島 = island
+- t1-w0370 · ishi — Kamień: 意志 = will; 意思 = intention; 遺志 = wishes of a deceased person; 医師 = doctor; 石 = stone
+- t1-w0373 · tsuki — Księżyc: 机 = desk; 月 = Moon; 突き = thrust; 付き = furnished with
+- t1-w0376 · inu — Pies: 犬 = dog (Canis (lupus) familiaris); 戌 = the Dog (eleventh sign of the Chinese zodiac)
+- t1-w0378 · tori — Ptak: 鶏 = chicken (Gallus gallus domesticus); 鳥 = bird; 酉 = the Rooster (tenth sign of the Chinese zodiac)
+- t1-w0379 · uma — Koń: 午 = the Horse (seventh sign of the Chinese zodiac); 馬 = horse
+- t1-w0381 · tora — Tygrys: 虎 = tiger (Panthera tigris); 寅 = the Tiger (third sign of the Chinese zodiac)
+- t1-w0385 · ha — Liść: 羽 = feather; 歯 = tooth; 刃 = edge (of a knife or sword); 派 = group; 葉 = leaf; は = indicates sentence topic
+- t1-w0387 · haru — Wiosna: 春 = spring; 張る = to stick
+- t1-w0389 · aki — Jesień: 秋 = autumn; 空き = space; 飽き = weariness; 安芸 = Aki (former province located in the west of present-day Hiroshima Prefecture)
+- t1-w0391 · ondo — Temperatura: 温度 = temperature; 音頭 = lead (in a cheer, toast, song, etc.)
+- t1-w0396 · ne — Korzeń: 根 = root (of a plant); 子 = the Rat (first sign of the Chinese zodiac); 寝 = sleep; ね = right?; 音 = sound
+- t1-w0397 · taiyou — Słońce: 太陽 = Sun; 大洋 = ocean
+- t1-w0400 · ki — Drzewo: 気 = spirit; 鬼 = ogre; 木 = tree; 匹 = counter for small animals; 機 = chance
+- t1-w0403 · nagai — Długi: 長い = long (distance, length); 長居 = long visit
+- t1-w0407 · yasui — Tani: 安い = cheap; 易い = easy
+- t1-w0413 · yowai — Słaby: 弱い = weak; 齢 = (one's) age
+- t1-w0416 · atsui — Gorący: 厚い = thick; 暑い = hot; 熱い = hot (to the touch)
+- t1-w0424 · yasashii — Łatwy: 易しい = easy; 優しい = tender
+- t1-w0455 · senshi — Wojownik: 戦士 = soldier; 戦死 = death in battle
+- t1-w0457 · kishi — Rycerz: 岸 = bank; 棋士 = professional shogi player; 騎士 = (medieval) knight
+- t1-w0458 · ryuu — Smok: 流 = way; 粒 = grain; 竜 = dragon (esp. a Chinese dragon)
+- t1-w0465 · ken — Miecz: 件 = matter; 兼 = and (concurrently; e.g. chauffeur and secretary); 券 = ticket; 剣 = sword (esp. a large, double-edged one); 権 = right (to do something); 県 = prefecture (of Japan)
+- t1-w0466 · tate — Tarcza: 縦 = the vertical; 盾 = shield
+- t1-w0471 · shishou — Mistrz: 師匠 = master; 支障 = obstacle
+- t1-w0472 · deshi — Uczeń (deshi): デシ = deci-; 弟子 = pupil
+- t1-w0474 · tensei — Reinkarnacja: 天性 = nature; 転生 = reincarnation
+- t1-w0477 · teki — Wróg: テキ = beefsteak; 的 = -ical; 敵 = opponent
+- t1-w0478 · mikata — Sojusznik: 見方 = viewpoint; 味方 = friend
+- t1-w0483 · chi — Krew: ティー = tea; 血 = blood; 千 = thousand; 地 = earth; 乳 = milk
+- t1-w0488 · samurai — Samuraj: 侍 = warrior (esp. of military retainers of daimyos in the Edo period); 武士 = samurai
+- t1-w0491 · hi / honoo — Ogień: 火 = fire; 日 = day; 比 = ratio; 費 = cost; 非 = fault; 灯 = light
+- t1-w0493 · taikai — Turniej: 大会 = mass meeting; 大海 = ocean
+- t1-w0494 · shugyou — Trening: 執行 = execution; 修業 = pursuit of knowledge; 修行 = training
+- t1-w0495 · doumei — Sojusz: 同盟 = alliance; 同名 = same name
+- t1-w0496 · ikka — Klans: 一過 = passing (e.g. of a typhoon); 一家 = a family
+- t1-w0522 · kisu — Pocałunek: キス = kiss; 記す = to write down
+- t1-w0526 · kokuhaku — Wyznanie (kokuh.): 告白 = confession (to a crime, wrongdoing, etc.); 黒白 = black and white
+- t1-w0531 · hai / ee — Tak: はい = yes; ハイ = high (spirits); 灰 = ash; 肺 = lung
+- t1-w0545 · wa — Temat zdania (wa): 我 = I; 輪 = ring; 和 = sum; 羽 = counter for birds or rabbits; 把 = counter for bundles; わ = indicates emotion or admiration
+- t1-w0546 · wo — Dopełnienie (wo): 緒 = cord; 尾 = tail (of an animal); 麻 = cannabis (Cannabis sativa); を = indicates direct object of action; 御 = honorific/polite/humble prefix
+- t1-w0547 · ni — Miejsce/cel (ni): 荷 = load; 二 = two; に = at
+- t1-w0548 · e — Kierunek (e): 餌 = (animal) feed; 絵 = picture; 江 = inlet; 柄 = handle; え = eh?
+- t1-w0549 · de — Sposób (de): 出 = coming out; で = at
+- t1-w0550 · kara — Od (kara): から = from; 殻 = shell; 空 = emptiness
+- t1-w0552 · to — I (to): と = if; 外 = outside; 戸 = door (esp. Japanese-style); 斗 = to; 十 = ten; 途 = way
+- t1-w0553 · mo — Też (mo): 喪 = mourning; 藻 = algae; 面 = face; も = too
+- t1-w0554 · ka — Pytajnik (ka): 加 = addition; 可 = acceptable; 科 = department (of a university or hospital); 課 = lesson; 蚊 = mosquito; か = indicates a question
+- t1-w0555 · ne — Prawda? (ne): 根 = root (of a plant); 子 = the Rat (first sign of the Chinese zodiac); 寝 = sleep; ね = right?; 音 = sound
+- t1-w0556 · yo — Emfaza (yo): 夜 = night; 四 = four; 世 = world; よ = hey
+- t1-w0557 · demo / kedo — Ale: でも = but; デモ = demonstration
+- t1-w0558 · kara / node — Ponieważ: から = from; 殻 = shell; 空 = emptiness
+- t1-w0559 · nara / tara — Jeśli: なら = if; 奈良 = Nara (city, prefecture)
+- t1-w0568 · dou — Jak?: 如何 = how; 動 = motion; 同 = the same; 堂 = temple; 胴 = trunk; 銅 = copper (Cu)
+- t1-w0571 · dare — Kto?: 垂れ = sauce (esp. soy or mirin-based dipping sauce); 誰 = who
+- t1-w0574 · itsu — Kiedy?: 何時 = when; 五 = five
+- t1-w0576 · ikura — Ile kosztuje?: イクラ = salted salmon roe; 幾ら = how much
+- t1-w0580 · naka — Wewnątrz: 中 = inside; 仲 = relation
+- t1-w0605 · otaku — Otaku: お宅 = your house; オタク = otaku
+- t2-w0001 · au — Spotkać się (z kimś): 会う = to meet; 合う = to come together
+- t2-w0002 · noru — Jechać / wsiąść (do pojazdu): 乗る = to get on (train, plane, bus, ship, etc.); 載る = to be placed on
+- t2-w0004 · tsuku — Dotrzeć / przyjechać: 就く = to take (seat, position, course, office, etc.); 着く = to arrive at; 点く = to be lit (of a lamp, burner, etc.); 吐く = to breathe out; 突く = to prick; 付く = to be attached
+- t2-w0012 · tooru — Przejeżdżać / przechodzić przez: トール = toll; 通る = to go by
+- t2-w0013 · kayou — Dojeżdżać / uczęszczać: 歌謡 = song; 火曜 = Tuesday; 通う = to go to and from (a place)
+- t2-w0020 · haku — Założyć (spodnie, buty): 掃く = to sweep; 伯 = count; 百 = hundred; 博 = doctor; 履く = to put on (lower-body clothing, e.g. pants, skirt, footwear); 吐く = to vomit
+- t2-w0023 · kakeru — Założyć okulary / zadzwonić (denwa wo kakeru): 掛ける = to hang up (e.g. a coat, a picture on the wall); 駆ける = to run; 欠ける = to chip; 賭ける = to wager; 翔る = to soar
+- t2-w0028 · sentaku suru — Prać: 洗濯 = washing; 選択 = choice
+- t2-w0031 · sumu — Mieszkać: 済む = to finish; 住む = to live (of humans); 澄む = to become clear (water, air, etc.); 棲む = to live (of animals)
+- t2-w0034 · yaku — Piec / grillować: 焼く = to burn; 厄 = misfortune; 役 = role; 約 = approximately; 益 = benefit
+- t2-w0036 · okosu — Budzić (kogoś): 起こす = to raise; 興す = to vitalize (e.g. an industry)
+- t2-w0040 · toru — Brać / zdobywać: 撮る = to take (a photograph); 取る = to take; 捕る = to catch (a wild animal, fish, insect, baseball, etc.); 採る = to adopt (a method, proposal, etc.); 執る = to take (trouble); 摂る = to have (e.g. lunch)
+- t2-w0043 · uru — Sprzedawać: 得る = to be able to ...; 売る = to sell
+- t2-w0044 · aku — Otwierać się (samo): 悪 = evil; 開く = to open (e.g. doors)
+- t2-w0047 · osu — Pchać / naciskać: 押す = to push; 推す = to recommend; 雄 = male (animal, plant); お酢 = vinegar
+- t2-w0048 · nakusu — Zgubić / stracić: 無くす = to lose (something); 亡くす = to lose (through death; e.g. a wife, child)
+- t2-w0049 · kaesu — Zwracać / oddawać: 帰す = to send (someone) back; 返す = to return (something)
+- t2-w0051 · kakaru — Kosztować / zajmować (czas): 掛かる = to take (a resource, e.g. time or money); 罹る = to contract (a disease)
+- t2-w0071 · naru — Stawać się: 成る = to become; 鳴る = to sound; 生る = to bear fruit
+- t2-w0078 · kawaru — Zmieniać się: 変わる = to change; 替わる = to succeed
+- t2-w0082 · naoru — Wyzdrowieć / zostać naprawionym: 治る = to get better; 直る = to get mended
+- t2-w0083 · katsu — Wygrać: カツ = cutlet (usu. crumbed and fried); 且つ = and; 勝つ = to win
+- t2-w0090 · hiku — Grać (na instrumencie): 引く = to pull; 弾く = to play (a stringed or keyboard instrument); 轢く = to run over (with a vehicle)
+- t2-w0096 · ayamaru — Przepraszać: 誤る = to make a mistake (in); 謝る = to apologize (apologise)
+- t2-w0109 · kizuku — Zauważyć: 築く = to build; 気づく = to notice
+- t2-w0125 · hoomu — Peron: ホーム = platform; ホーム = home
+- t2-w0129 · kankou — Zwiedzanie: 刊行 = publication; 慣行 = customary practice; 敢行 = decisive action; 観光 = sightseeing; 完工 = completion of construction work
+- t2-w0134 · juutai — Korek uliczny: 渋滞 = (traffic) congestion; 重体 = serious condition
+- t2-w0140 · hashi — Most: 橋 = bridge; 箸 = chopsticks; 嘴 = beak; 端 = end (e.g. of street)
+- t2-w0141 · kado — Róg (ulicy): 過度 = excessive; 角 = corner
+- t2-w0144 · kouban — Budka policyjna (kōban): 交番 = police box; 鋼板 = steel sheet; 降板 = leaving the mound
+- t2-w0146 · kouen — Park: 後援 = support; 公園 = (public) park; 公演 = public performance; 講演 = lecture
+- t2-w0162 · kyoukai — Kościół: 協会 = association; 境界 = boundary; 教会 = church
+- t2-w0177 · nishi — Zachód: 西 = west; 二死 = two out
+- t2-w0180 · ue — Góra / na (czymś): 飢え = hunger; 上 = above
+- t2-w0181 · shita — Dół / pod: 下 = below; 舌 = tongue
+- t2-w0183 · chikaku — W pobliżu: 近く = near; 知覚 = perception; 地殻 = (Earth's) crust
+- t2-w0187 · houkou — Kierunek: 奉公 = live-in domestic service; 方向 = direction; 芳香 = perfume
+- t2-w0196 · genkin — Gotówka: 厳禁 = strict prohibition; 現金 = cash
+- t2-w0199 · en — Jen: 円 = yen (currency of Japan); 園 = garden
+- t2-w0202 · reji — Kasa (w sklepie): レジ = (cash) register; レディー = lady
+- t2-w0207 · shouhin — Produkt / towar: 商品 = commodity; 小品 = short piece (of music, writing); 賞品 = prize
+- t2-w0212 · muryou — Za darmo: 無料 = free (of charge); 無量 = immeasurable
+- t2-w0216 · kouka — Moneta: 効果 = effect; 工科 = engineering course; 校歌 = school song; 硬化 = hardening; 硬貨 = coin; 降下 = descent
+- t2-w0219 · yuuryou — Płatne: 優良 = superior; 有料 = fee-charging
+- t2-w0224 · kouza — Konto bankowe: 口座 = account (e.g. bank); 講座 = course (e.g. of lectures)
+- t2-w0242 · koukou — Liceum: 孝行 = filial piety; 航行 = cruise; 高校 = senior high school
+- t2-w0245 · shiken — Egzamin: 私見 = personal opinion; 試験 = examination
+- t2-w0253 · kaigi — Zebranie / spotkanie: 会議 = meeting; 懐疑 = doubt
+- t2-w0254 · kyuuryou — Pensja: 丘陵 = hill; 給料 = salary
+- t2-w0257 · meishi — Wizytówka: 名刺 = business card; 名詞 = noun
+- t2-w0260 · kamoku — Przedmiot (szkolny): 寡黙 = untalkative; 科目 = (school) subject
+- t2-w0269 · okoru — Złościć się: 起こる = to occur; 怒る = to get angry
+- t2-w0281 · koukai suru — Żałować: 後悔 = regret; 公海 = high seas; 公開 = opening to the public; 更改 = renewal; 航海 = (sea) voyage
+- t2-w0291 · shaberu — Gadać / paplać: シャベル = shovel; 喋る = to talk
+- t2-w0292 · kenka suru — Kłócić się: 喧嘩 = quarrel; 県下 = in the prefecture; 献花 = flower offering
+- t2-w0299 · shoukai suru — Przedstawić (kogoś): 商会 = firm; 照会 = inquiry; 紹介 = introduction
+- t2-w0307 · chuui suru — Ostrzegać / uważać: 中尉 = first lieutenant; 注意 = attention
+- t2-w0317 · kisou — Rywalizować: 起草 = drafting (e.g. a bill); 競う = to compete; 寄贈 = donation
+- t2-w0342 · shukkin suru — Iść do pracy: 出勤 = going to work; 出金 = withdrawal (of money)
+- t2-w0345 · tsutomeru — Pracować (w firmie): 努める = to endeavor (to do); 勤める = to work (for, at, in); 務める = to serve as
+- t2-w0347 · yameru — Rzucić (pracę) / przestać: 止める = to stop (an activity); 辞める = to resign
+- t2-w0351 · sanka suru — Uczestniczyć: 傘下 = affiliated with; 参加 = participation; 産科 = obstetrics; 賛歌 = song of praise; 酸化 = oxidation
+- t2-w0361 · koushin suru — Aktualizować: 交信 = telecommunications; 更新 = renewal; 行進 = march; 後進 = one's junior
+- t2-w0366 · toukou suru — Publikować (post): 登校 = attendance (at school); 投稿 = contribution (to a newspaper, magazine, etc.); 投降 = surrender; 陶工 = potter
+- t2-w0369 · yatou — Zatrudniać: 野党 = opposition party; 雇う = to employ
+- t2-w0372 · utsu — Uderzać / trafiać: 撃つ = to shoot (a gun, person, etc.); 打つ = to hit; 討つ = to attack; 鬱 = depression
+- t2-w0376 · oru — Łamać / zginać: 織る = to weave; 折る = to break; 居る = to be (animate)
+- t2-w0381 · tomeru — Zatrzymywać (coś): 止める = to stop; 泊める = to give shelter to
+- t2-w0384 · hakaru — Mierzyć: 諮る = to consult with; 計る = to measure; 図る = to plan
+- t2-w0387 · koukan suru — Wymieniać (się): 交換 = exchange; 公館 = official residence; 好感 = good feeling; 高官 = high official
+- t2-w0388 · kamu — Gryźć: カム = cam; 噛む = to bite; 擤む = to blow (one's nose)
+- t2-w0394 · tsugu — Nalewać: 継ぐ = to succeed (a person, to a position, etc.); 次ぐ = to follow; 注ぐ = to pour (into a vessel)
+- t2-w0395 · muku — Obierać (ze skórki): 向く = to turn toward; 剥く = to peel
+- t2-w0397 · hondana — Regał na książki: 本棚 = bookshelves; 本店 = head office
+- t2-w0400 · rouka — Korytarz: 廊下 = corridor; 老化 = ageing
+- t2-w0401 · mon — Brama: 者 = person; 物 = thing; 門 = gate; 問 = counter for questions; 紋 = (family) crest; もの = indicates reason or excuse
+- t2-w0419 · kasa — Parasol: 笠 = conical hat (East-Asian style); 傘 = umbrella
+- t2-w0421 · kabin — Wazon: 花瓶 = (flower) vase; 過敏 = nervousness
+- t2-w0456 · shoukaki — Gaśnica: 消火器 = fire extinguisher; 消化器 = digestive organ
+- t2-w0461 · yakan — Czajnik: 夜間 = night; 薬缶 = kettle
+- t2-w0477 · shokki — Naczynia: 織機 = loom; 食器 = tableware
+- t2-w0478 · fukin — Ścierka: 付近 = neighborhood; 布巾 = dish towel
+- t2-w0479 · senzai — Płyn do mycia / detergent: 洗剤 = detergent; 潜在 = potentiality
+- t2-w0484 · kushi — Grzebień: 駆使 = using freely; 櫛 = comb
+- t2-w0490 · kousui — Perfumy: 降水 = rainfall; 香水 = perfume
+- t2-w0494 · fuku — Ubranie / ubrania: 拭く = to wipe; 吹く = to blow (of the wind); 副 = assistant; 服 = clothes (esp. Western clothes); 福 = good fortune
+- t2-w0498 · kooto — Płaszcz: コート = coat; コート = court (e.g. tennis, basketball, volleyball)
+- t2-w0502 · boushi — Czapka / kapelusz: 帽子 = hat; 防止 = prevention
+- t2-w0521 · seifuku — Mundurek: 制服 = uniform; 征服 = conquest
+- t2-w0532 · keitai — Telefon komórkowy: 形態 = form; 携帯 = carrying (on one's person or in the hand)
+- t2-w0552 · ichigo — Truskawka: 一期 = one's whole life; 苺 = strawberry (esp. the garden strawberry, Fragaria x ananassa)
+- t2-w0555 · budou — Winogrona: 武道 = martial arts; 葡萄 = grape
+- t2-w0556 · momo — Brzoskwinia: 桃 = peach (Prunus persica); 腿 = thigh
+- t2-w0557 · nashi — Gruszka (japońska): 無し = without; 梨 = nashi (esp. Pyrus pyrifolia)
+- t2-w0563 · kaki — Persymona (kaki): 牡蠣 = oyster; 下記 = the following; 火器 = firearms; 垣 = fence; 柿 = kaki; 夏季 = summer season
+- t2-w0571 · nasu — Bakłażan: 成す = to form; 茄子 = eggplant (Solanum melongena); 為す = to do
+- t2-w0578 · mame — Fasola / groch: 豆 = legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses); 忠実 = diligent
+- t2-w0579 · shouga — Imbir: 唱歌 = singing; 生姜 = ginger (Zingiber officinale)
+- t2-w0590 · ebi — Krewetka: 葡萄 = grape; 海老 = prawn
+- t2-w0591 · ika — Kałamarnica: 以下 = not exceeding ...; 医科 = medical science; 烏賊 = cuttlefish
+- t2-w0592 · tako — Ośmiornica: 凧 = kite; 蛸 = octopus
+- t2-w0597 · soba — Makaron soba: 蕎麦 = buckwheat (Fagopyrum esculentum); 側 = (place) near by
+- t2-w0623 · mochi — Mochi: 餅 = mochi; 持ち = having
+- t2-w0633 · shiriaru — Płatki śniadaniowe: シリアル = serial; シリアル = cereal
+- t2-w0654 · tounyuu — Mleko sojowe: 投入 = throwing in; 豆乳 = soy milk
+- t2-w0660 · miso — Pasta miso: 味噌 = miso; 三十日 = last day of the month; ３０ = thirty
+- t2-w0664 · aji — Smak: 味 = flavor; 鯵 = horse mackerel (Carangidae spp., esp. the Japanese horse mackerel, Trachurus japonicus)
+- t2-w0673 · niru — Gotować (dusić, na wolnym ogniu): 似る = to resemble; 煮る = to boil
+- t2-w0674 · itameru — Smażyć (mieszając): 痛める = to hurt; 炒める = to fry
+- t2-w0683 · teishoku — Zestaw dnia (teishoku): 定食 = set meal; 抵触 = infringement (of a law, treaty, etc.)
+- t2-w0696 · youshoku — Kuchnia zachodnia: 洋食 = Western food; 養殖 = aquaculture; 要職 = important post
+- t2-w0713 · kyoudai — Rodzeństwo: 強大 = powerful; 鏡台 = dresser; 兄弟 = brothers and sisters; 弟妹 = younger brother and sister; 姉妹 = sisters
+- t2-w0714 · itoko — Kuzyn / kuzynka: 従兄弟 = cousin (male); 従姉妹 = cousin (female)
+- t2-w0718 · katei — Dom rodzinny / gospodarstwo domowe: 仮定 = assumption; 家庭 = home; 課程 = course; 過程 = process
+- t2-w0724 · watashi — Ja (neutralnie): 私 = I; 渡し = handing over
+- t2-w0727 · anata — Ty: 貴方 = you; 彼方 = beyond
+- t2-w0735 · kun — Przyrostek -kun (chłopak, młodszy): 君 = Mr; 訓 = native Japanese reading of a Chinese character
+- t2-w0774 · ryoushi — Rybak: 漁師 = fisherman; 両氏 = both persons; 猟師 = hunter
+- t2-w0779 · hisho — Sekretarka: 秘書 = (private) secretary; 避暑 = escaping the summer heat
+- t2-w0780 · kyouju — Profesor: 享受 = enjoyment (of freedom, beauty, etc.); 教授 = professor
+- t2-w0781 · kisha — Dziennikarz: 汽車 = steam locomotive; 記者 = reporter; 貴社 = your company
+- t2-w0818 · shuumatsu — Weekend: 終末 = end; 週末 = weekend
+- t2-w0826 · jidai — Epoka / czasy: 時代 = period; 次代 = the next era
+- t2-w0829 · seiki — Stulecie: 世紀 = century; 正規 = regular
+- t2-w0835 · nijuu — Dwadzieścia: ２０ = twenty; 二重 = double
+- t2-w0844 · juuman — Sto tysięcy: 充満 = being filled with; １０万 = 100,000
+- t2-w0847 · han — Pół (np. wpół do): 判 = seal; 半 = half; 反 = anti-; 版 = edition; 班 = group; 藩 = han (estate of a daimyo in the Edo and early Meiji periods)
+- t2-w0848 · shi — Cztery (drugi odczyt): 市 = city; 死 = death; 誌 = magazine; 巳 = the Snake (sixth sign of the Chinese zodiac); 四 = four; 詩 = poem
+- t2-w0849 · shichi — Siedem (drugi odczyt): シティ = city; 七 = seven
+- t2-w0850 · ku — Dziewięć (drugi odczyt): 句 = section (i.e. of text); 区 = ward; 九 = nine
+- t2-w0869 · ichidai — Jedna maszyna / pojazd (licznik -dai): 一代 = generation; 一台 = one machine; 一大 = one large ...
+- t2-w0872 · ippai — Jedna szklanka / miska (licznik -hai): 一敗 = one defeat; 一杯 = one cup (of)
+- t2-w0873 · ikkai — Jeden raz (licznik -kai): 一回 = once; 一階 = first floor
+- t2-w0874 · sai — Wiek: … lat (-sai): 差異 = difference; 債 = debt; 再 = re-; 歳 = ... years old; 際 = occasion; 才 = ability
+- t2-w0876 · ji — … godzina (o godz.): 字 = character (esp. kanji); 痔 = hemorrhoids; 時 = hour; デー = day (as in holiday)
+- t2-w0878 · ichiji — Pierwsza (godzina): 一字 = (one) letter; 一時 = one o'clock
+- t2-w0887 · ban — Wieczór / noc (pora): バン = bun (hairstyle); 判 = seal; 版 = edition; 晩 = evening; 盤 = board (in shogi, go, chess, etc.); 番 = number (in a series)
+- t2-w0891 · kon'ya — Dziś w nocy: 今夜 = this evening; 紺屋 = dyer
+- t2-w0905 · yoku — Często: 欲 = greed; 翼 = wing; 良く = nicely
+- t2-w0907 · saikin — Ostatnio: 最近 = recently; 細菌 = bacterium
+- t2-w0923 · ushi — Krowa: 丑 = the Ox (second sign of the Chinese zodiac); 牛 = cattle (Bos taurus)
+- t2-w0925 · hitsuji — Owca: 未 = the Sheep (eighth sign of the Chinese zodiac); 羊 = sheep (Ovis aries)
+- t2-w0930 · saru — Małpa: 猿 = monkey (esp. the Japanese macaque, Macaca fuscata); 去る = to leave; 申 = the Monkey (ninth sign of the Chinese zodiac)
+- t2-w0935 · zou — Słoń: 象 = elephant (Elephantidae spp.); 像 = image; 臓 = viscera
+- t2-w0954 · hae — Mucha: 蠅 = fly (any insect of infraorder Muscomorpha); 栄え = glory
+- t2-w0967 · washi — Orzeł: 和紙 = washi; 鷲 = eagle (Accipitridae family)
+- t2-w0970 · koudou — Zachowanie: 坑道 = tunnel; 行動 = action; 講堂 = auditorium
+- t2-w0973 · riido — Smycz: リート = lied (German song, usually for solo voice and piano); リード = lead
+- t2-w0977 · shiiku — Hodowla / opieka nad zwierzętami: シーク = seek; 飼育 = breeding
+- t2-w0980 · hareru — Przejaśniać się: 腫れる = to swell (from inflammation); 晴れる = to clear up
+- t2-w0984 · tsuyu — Pora deszczowa: 汁 = juice; 露 = dew; 梅雨 = (East Asian) rainy season (in Japan, usu. from early June to mid-July)
+- t2-w0986 · koori — Lód: 郡 = district; 氷 = ice
+- t2-w0989 · jishin — Trzęsienie ziemi: 自信 = self-confidence; 自身 = (one's) self; 地震 = earthquake
+- t2-w0991 · kaji — Pożar: 家事 = housework; 火事 = fire; 舵 = rudder
+- t2-w0993 · kage — Cień: 影 = shadow; 陰 = shade
+- t2-w1004 · saku — Kwitnąć: 裂く = to tear; 咲く = to bloom; 作 = work (e.g. of art); 柵 = fence; 策 = plan
+- t2-w1009 · take — Bambus: 岳 = (high) mountain; 丈 = height; 茸 = mushroom; 竹 = bamboo (any grass of subfamily Bambusoideae)
+- t2-w1011 · koke — Mech: 苔 = moss; 鱗 = scale (of fish, snake, etc.)
+- t2-w1014 · mi — Owoc (na roślinie): 実 = fruit; 身 = one's body; 巳 = the Snake (sixth sign of the Chinese zodiac); 三 = three; 未 = not yet
+- t2-w1015 · kouyou — Jesienne liście (kolorowe): 公用 = official business; 効用 = use; 高揚 = elevation (of spirits); 紅葉 = leaves turning red (in autumn)
+- t2-w1021 · taki — Wodospad: 丈 = height; 多岐 = diverse; 滝 = waterfall
+- t2-w1023 · oka — Wzgórze: 陸 = land; 丘 = hill
+- t2-w1024 · sabaku — Pustynia: 裁く = to judge; 砂漠 = desert
+- t2-w1027 · nami — Fala: 波 = wave; 並 = average
+- t2-w1043 · suisei — Kometa: 水星 = Mercury (planet); 彗星 = comet
+- t2-w1053 · kurai — Ciemny: 暗い = dark; 位 = approximately; 位 = throne
+- t2-w1060 · usui — Cienki / jasny (o smaku, kolorze): 薄い = thin (of an object); 雨水 = rain water
+- t2-w1064 · omoi — Ciężki: 重い = heavy; 思い = thought
+- t2-w1067 · chikai — Bliski: 近い = near; 誓い = oath
+- t2-w1070 · fukai — Głęboki: 深い = deep (hole, forest, snow, etc.); 不快 = displeasure
+- t2-w1073 · katai — Twardy: 硬い = hard; 難い = difficult
+- t2-w1083 · wakai — Młody: 若い = young; 和解 = reconciliation
+- t2-w1113 · itai — Bolesny / boli: 遺体 = (dead) body; 痛い = painful
+- t2-w1175 · jimu — Siłownia: ジム = gym; 事務 = office work
+- t2-w1190 · gakki — Instrument muzyczny: 学期 = school term; 楽器 = musical instrument
+- t2-w1192 · taiko — Bęben taiko: 太古 = ancient times; 太鼓 = drum
+- t2-w1193 · gekijou — Teatr: 劇場 = theatre; 激情 = violent emotion
+- t2-w1201 · igo — Go (gra planszowa): 以後 = after this; 囲碁 = go (board game)
+- t2-w1212 · kan — Tom (mangi): 勘 = perception; 缶 = can; 艦 = warship; 観 = look; 冠 = traditional cap worn by Shinto clergy and courtiers; 管 = pipe
+- t2-w1227 · youkai — Yōkai (nadprzyrodzona istota z folkloru): 妖怪 = ghost; 溶解 = dissolution
+- t2-w1228 · noroi — Klątwa: 呪い = curse; 鈍い = thickheaded
+- t2-w1239 · shisen — Spojrzenie: 視線 = one's line of sight; ４０００ = four thousand
+- t2-w1245 · wakareru — Rozstać się: 別れる = to part (usu. of people); 分かれる = to branch
+- t2-w1278 · ga — Podmiot (ga): 絵 = picture; が = indicates the subject of a sentence
+- t2-w1279 · no — Przynależność (no): 乃 = indicates possessive; 野 = field
+- t2-w1280 · ya — I (wyliczanie niepełne, ya): 矢 = arrow; 八 = eight; 嫌 = disliking; や = such things as ...
+- t2-w1282 · dake — Tylko (dake): 丈 = only; 岳 = (high) mountain
+- t2-w1291 · are — Tamto (daleko): 彼 = that; 我 = I; 荒れ = stormy weather
+- t2-w1292 · kono — Ten (+ rzeczownik): 九 = nine; 此の = this
+- t2-w1293 · sono — Ten (przy tobie, + rzecz.): 其の = that; 園 = garden
+- t2-w1294 · ano — Tamten (+ rzeczownik): 彼の = that; あの = say
+- t2-w1295 · koko — Tutaj: 此処 = here; 九 = nine; 個々 = individual
+- t2-w1296 · soko — Tam (przy tobie): 其処 = there (place relatively near listener); 底 = bottom
+- t2-w1300 · kou — W ten sposób: 斯う = in this way; 侯 = marquis; 幸 = good luck; 稿 = manuscript; 鋼 = steel; 甲 = carapace
+- t2-w1301 · sou — Tak / w ten sposób (jak mówisz): そう = appearing that; 沿う = to run along; 琴 = koto (13-stringed Japanese zither); 左右 = left and right; 姓 = surname; 僧 = monk
+- t2-w1302 · nan — Co? (przed desu, nan): 難 = difficulty; 何 = what
+- t2-w1306 · nankai — Ile razy?: 何回 = how many times; 南海 = southern sea; 難解 = difficult to understand
+- t2-w1316 · jaa — No to / w takim razie (potocznie): じゃ = then; ジャー = container for keeping food or drink warm
+- t2-w1318 · zenbu — Wszystko (całość): 前部 = front part; 全部 = all
+- t2-w1330 · kitto — Na pewno (z przekonaniem): 屹度 = surely; キット = kit
+- t2-w1362 · ryoukai — Przyjąłem / zrozumiałem (ok): 了解 = comprehension; 領海 = territorial waters
+- t2-w1373 · kanpai! — Na zdrowie! (toast): 完敗 = (suffering a) complete defeat; 乾杯 = cheers
+- t2-w1417 · mune — Klatka piersiowa / pierś: 胸 = chest; 旨 = principle; 棟 = ridge (of roof)
+- t2-w1419 · koshi — Biodra / lędźwie: 枯死 = withering; 腰 = lower back; 古紙 = used paper
+- t2-w1431 · ke — Włosy na ciele / sierść: 家 = house; 個 = counter for (small) things or pieces; 毛 = hair; が = indicates the subject of a sentence
+- t2-w1434 · iki — Oddech: 意気 = spirit; 粋 = chic; 生き = living; 息 = breath; 行き = the way there; 遺棄 = abandonment
+- t2-w1435 · shinchou — Wzrost (człowieka): 慎重 = careful; 身長 = height (of a person)
+- t2-w1446 · i — Żołądek: 胃 = stomach; 医 = medicine; 五 = five; 亥 = the Boar (twelfth sign of the Chinese zodiac); 寝 = sleep; ５０ = fifty
+- t2-w1447 · nou — Mózg: 能 = talent; 脳 = brain; 農 = farming; ノー = no
+- t2-w1451 · isha — Lekarz: 医者 = doctor; 慰謝 = consolation
+- t2-w1467 · chuusha — Zastrzyk: 注射 = injection; 駐車 = parking (a vehicle)
+- t2-w1471 · jiko — Wypadek: 事故 = accident; 自己 = self
+- t2-w1473 · haisha — Dentysta: 歯医者 = dentist; 敗者 = loser
+- t2-w1495 · shukketsu — Krwawienie: 出欠 = attendance; 出血 = bleeding
+- t2-w1496 · aza — Siniak: 字 = section of village; 痣 = birthmark
+- t2-w1500 · shoujou — Objaw: 症状 = symptoms; 賞状 = certificate of merit; 清浄 = pure; 招請 = invitation

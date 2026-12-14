@@ -1,0 +1,158 @@
+[
+  {
+    "id": "kt_furniture_chabudai_round",
+    "triangles": 936,
+    "size": [
+      0.899,
+      0.899,
+      0.33
+    ],
+    "parts": [],
+    "rawBytes": 56480,
+    "problems": []
+  },
+  {
+    "id": "kt_furniture_chabudai_square",
+    "triangles": 328,
+    "size": [
+      0.75,
+      0.75,
+      0.33
+    ],
+    "parts": [],
+    "rawBytes": 25504,
+    "problems": []
+  },
+  {
+    "id": "kt_furniture_zabuton_indigo",
+    "triangles": 336,
+    "size": [
+      0.6,
+      0.6,
+      0.09
+    ],
+    "parts": [],
+    "rawBytes": 12324,
+    "problems": []
+  },
+  {
+    "id": "kt_furniture_zabuton_madder",
+    "triangles": 336,
+    "size": [
+      0.6,
+      0.6,
+      0.09
+    ],
+    "parts": [],
+    "rawBytes": 12324,
+    "problems": []
+  },
+  {
+    "id": "kt_furniture_tansu",
+    "triangles": 824,
+    "size": [
+      0.95,
+      0.47,
+      0.82
+    ],
+    "parts": [
+      "part_drawer_1",
+      "part_drawer_2",
+      "part_drawer_3"
+    ],
+    "rawBytes": 66556,
+    "problems": []
+  },
+  {
+    "id": "kt_light_andon",
+    "triangles": 760,
+    "size": [
+      0.32,
+      0.32,
+      0.62
+    ],
+    "parts": [
+      "part_shade"
+    ],
+    "rawBytes": 59896,
+    "problems": []
+  },
+  {
+    "id": "kt_floor_tatami",
+    "triangles": 132,
+    "size": [
+      0.91,
+      1.82,
+      0.055
+    ],
+    "parts": [],
+    "rawBytes": 12224,
+    "problems": []
+  },
+  {
+    "id": "kt_module_wall_plain",
+    "triangles": 244,
+    "size": [
+      1.94,
+      0.12,
+      2.7
+    ],
+    "parts": [],
+    "rawBytes": 21528,
+    "problems": []
+  },
+  {
+    "id": "kt_module_wall_window",
+    "triangles": 872,
+    "size": [
+      1.94,
+      0.12,
+      2.7
+    ],
+    "parts": [],
+    "rawBytes": 69812,
+    "problems": []
+  },
+  {
+    "id": "kt_module_wall_door",
+    "triangles": 1048,
+    "size": [
+      1.94,
+      0.12,
+      2.7
+    ],
+    "parts": [
+      "part_door"
+    ],
+    "rawBytes": 82468,
+    "problems": []
+  },
+  {
+    "id": "kt_building_machiya_2x2",
+    "triangles": 4364,
+    "size": [
+      4.94,
+      4.938,
+      4.148
+    ],
+    "parts": [
+      "part_door_2"
+    ],
+    "rawBytes": 313092,
+    "problems": []
+  },
+  {
+    "id": "kt_building_machiya_3x2_tall",
+    "triangles": 9668,
+    "size": [
+      6.76,
+      5.145,
+      6.848
+    ],
+    "parts": [
+      "part_door_3"
+    ],
+    "rawBytes": 705136,
+    "problems": []
+  }
+]

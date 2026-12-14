@@ -1,0 +1,2281 @@
+{
+  "schemaVersion": 1,
+  "volume": 1,
+  "senses": [
+    { "id": "t1-w0001", "pos": "verb", "kind": "state", "tags": ["istnienie", "samoistne"] },
+    { "id": "t1-w0002", "pos": "verb", "kind": "state", "tags": ["istnienie"] },
+    { "id": "t1-w0003", "pos": "verb", "kind": "action", "tags": ["codziennosc"] },
+    { "id": "t1-w0004", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0005", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0006", "pos": "verb", "kind": "action", "tags": ["zmysly"] },
+    { "id": "t1-w0007", "pos": "verb", "kind": "action", "tags": ["jedzenie"] },
+    { "id": "t1-w0008", "pos": "verb", "kind": "action", "tags": ["jedzenie", "napoj"] },
+    { "id": "t1-w0009", "pos": "verb", "kind": "action", "tags": ["komunikacja"] },
+    { "id": "t1-w0010", "pos": "verb", "kind": "state", "tags": ["myslenie", "bez-moge"] },
+    { "id": "t1-w0011", "pos": "verb", "kind": "state", "tags": ["myslenie", "bez-moge"] },
+    { "id": "t1-w0012", "pos": "verb", "kind": "action", "tags": ["komunikacja", "zmysly"] },
+    { "id": "t1-w0013", "pos": "verb", "kind": "action", "tags": ["nauka", "komunikacja"] },
+    { "id": "t1-w0014", "pos": "verb", "kind": "action", "tags": ["nauka"] },
+    { "id": "t1-w0015", "pos": "verb", "kind": "state", "tags": ["posiadanie", "przedmioty"] },
+    { "id": "t1-w0016", "pos": "verb", "kind": "action", "tags": ["posiadanie"] },
+    { "id": "t1-w0017", "pos": "verb", "kind": "action", "tags": ["posiadanie"] },
+    { "id": "t1-w0018", "pos": "verb", "kind": "action", "tags": ["zakupy"] },
+    { "id": "t1-w0019", "pos": "verb", "kind": "state", "tags": ["sen", "codziennosc"] },
+    { "id": "t1-w0020", "pos": "verb", "kind": "action", "tags": ["sen", "codziennosc"] },
+    { "id": "t1-w0021", "pos": "verb", "kind": "state", "tags": ["postawa"] },
+    { "id": "t1-w0022", "pos": "verb", "kind": "state", "tags": ["postawa"] },
+    { "id": "t1-w0023", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0024", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0025", "pos": "verb", "kind": "action", "tags": ["ruch", "dom"] },
+    { "id": "t1-w0026", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0027", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0028", "pos": "verb", "kind": "action", "tags": ["dom", "przedmioty"] },
+    { "id": "t1-w0029", "pos": "verb", "kind": "action", "tags": ["dom", "przedmioty"] },
+    { "id": "t1-w0030", "pos": "verb", "kind": "action", "tags": ["dom", "sprzet"] },
+    { "id": "t1-w0031", "pos": "verb", "kind": "action", "tags": ["dom", "sprzet"] },
+    { "id": "t1-w0032", "pos": "verb", "kind": "action", "tags": ["myslenie"] },
+    { "id": "t1-w0033", "pos": "verb", "kind": "state", "tags": ["myslenie", "nauka"] },
+    { "id": "t1-w0034", "pos": "verb", "kind": "action", "tags": ["nauka"] },
+    { "id": "t1-w0035", "pos": "verb", "kind": "action", "tags": ["nauka", "szkola"] },
+    { "id": "t1-w0036", "pos": "verb", "kind": "action", "tags": ["praca"] },
+    { "id": "t1-w0037", "pos": "verb", "kind": "action", "tags": ["hobby"] },
+    { "id": "t1-w0038", "pos": "verb", "kind": "state", "tags": ["myslenie"] },
+    { "id": "t1-w0039", "pos": "verb", "kind": "action", "tags": ["myslenie"] },
+    { "id": "t1-w0040", "pos": "verb", "kind": "action", "tags": ["przedmioty"] },
+    { "id": "t1-w0041", "pos": "verb", "kind": "action", "tags": ["przedmioty"] },
+    { "id": "t1-w0042", "pos": "verb", "kind": "action", "tags": ["codziennosc", "czas"] },
+    { "id": "t1-w0043", "pos": "verb", "kind": "action", "tags": ["zmiana"] },
+    { "id": "t1-w0044", "pos": "verb", "kind": "action", "tags": ["zmiana"] },
+    { "id": "t1-w0045", "pos": "verb", "kind": "action", "tags": ["pomoc", "relacja"] },
+    { "id": "t1-w0046", "pos": "verb", "kind": "action", "tags": ["komunikacja"] },
+    { "id": "t1-w0047", "pos": "na-adjective", "kind": "inner", "tags": ["emocje"] },
+    { "id": "t1-w0048", "pos": "verb", "kind": "state", "tags": ["emocje", "romans"] },
+    { "id": "t1-w0049", "pos": "na-adjective", "kind": "inner", "tags": ["emocje"] },
+    { "id": "t1-w0050", "pos": "i-adjective", "kind": "inner", "tags": ["emocje"] },
+    { "id": "t1-w0051", "pos": "noun", "kind": "person", "tags": ["ludzie"] },
+    { "id": "t1-w0052", "pos": "noun", "kind": "person", "tags": ["ludzie"] },
+    { "id": "t1-w0053", "pos": "noun", "kind": "person", "tags": ["ludzie"] },
+    { "id": "t1-w0054", "pos": "noun", "kind": "person", "tags": ["ludzie", "rodzina"] },
+    { "id": "t1-w0055", "pos": "noun", "kind": "person", "tags": ["ludzie", "relacja"] },
+    { "id": "t1-w0056", "pos": "noun", "kind": "person", "tags": ["zawod", "szkola"] },
+    { "id": "t1-w0057", "pos": "noun", "kind": "person", "tags": ["szkola", "ludzie"] },
+    { "id": "t1-w0058", "pos": "noun", "kind": "place", "tags": ["dom"] },
+    { "id": "t1-w0059", "pos": "noun", "kind": "place", "tags": ["szkola", "budynek"] },
+    { "id": "t1-w0060", "pos": "noun", "kind": "abstract", "tags": ["praca"] },
+    { "id": "t1-w0061", "pos": "noun", "kind": "food", "tags": ["jedzenie"] },
+    { "id": "t1-w0062", "pos": "noun", "kind": "drink", "tags": ["napoj", "woda"] },
+    { "id": "t1-w0063", "pos": "noun", "kind": "object", "tags": ["pieniadze"] },
+    { "id": "t1-w0064", "pos": "noun", "kind": "time", "tags": ["czas"] },
+    { "id": "t1-w0065", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0066", "pos": "noun", "kind": "time", "tags": ["czas", "pora-dnia"] },
+    { "id": "t1-w0067", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0068", "pos": "noun", "kind": "place", "tags": ["polozenie"] },
+    { "id": "t1-w0069", "pos": "noun", "kind": "object", "tags": ["przedmioty"] },
+    { "id": "t1-w0070", "pos": "noun", "kind": "abstract", "tags": ["ludzie"] },
+    { "id": "t1-w0071", "pos": "noun", "kind": "abstract", "tags": ["jezyk"] },
+    { "id": "t1-w0072", "pos": "noun", "kind": "place", "tags": ["japonia", "geografia"] },
+    { "id": "t1-w0073", "pos": "noun", "kind": "abstract", "tags": ["jezyk", "japonia"] },
+    { "id": "t1-w0074", "pos": "noun", "kind": "place", "tags": ["geografia"] },
+    { "id": "t1-w0075", "pos": "noun", "kind": "place", "tags": ["miasto"] },
+    { "id": "t1-w0076", "pos": "noun", "kind": "place", "tags": ["zakupy", "miasto", "budynek"] },
+    { "id": "t1-w0077", "pos": "noun", "kind": "place", "tags": ["miasto", "transport"] },
+    { "id": "t1-w0078", "pos": "noun", "kind": "object", "tags": ["transport"] },
+    { "id": "t1-w0079", "pos": "noun", "kind": "object", "tags": ["transport"] },
+    { "id": "t1-w0080", "pos": "noun", "kind": "place", "tags": ["transport", "miasto"] },
+    { "id": "t1-w0081", "pos": "noun", "kind": "object", "tags": ["technologia", "komunikacja"] },
+    { "id": "t1-w0082", "pos": "noun", "kind": "object", "tags": ["technologia", "komputer"] },
+    { "id": "t1-w0083", "pos": "noun", "kind": "object", "tags": ["nauka"] },
+    { "id": "t1-w0084", "pos": "noun", "kind": "inner", "tags": ["emocje"] },
+    { "id": "t1-w0085", "pos": "noun", "kind": "abstract", "tags": ["dzwiek", "komunikacja"] },
+    { "id": "t1-w0086", "pos": "noun", "kind": "body", "tags": ["cialo"] },
+    { "id": "t1-w0087", "pos": "noun", "kind": "body", "tags": ["cialo"] },
+    { "id": "t1-w0088", "pos": "noun", "kind": "body", "tags": ["cialo"] },
+    { "id": "t1-w0089", "pos": "noun", "kind": "place", "tags": ["natura", "niebo"] },
+    { "id": "t1-w0090", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "niebo", "swiatlo"] },
+    { "id": "t1-w0091", "pos": "noun", "kind": "place", "tags": ["natura", "woda", "krajobraz"] },
+    { "id": "t1-w0092", "pos": "noun", "kind": "place", "tags": ["natura", "krajobraz"] },
+    { "id": "t1-w0093", "pos": "noun", "kind": "phenomenon", "tags": ["ogien", "natura"] },
+    { "id": "t1-w0094", "pos": "noun", "kind": "abstract", "tags": ["sila"] },
+    { "id": "t1-w0095", "pos": "noun", "kind": "living", "tags": ["roslina", "natura"] },
+    { "id": "t1-w0096", "pos": "noun", "kind": "phenomenon", "tags": ["pogoda", "natura"] },
+    { "id": "t1-w0097", "pos": "noun", "kind": "phenomenon", "tags": ["pogoda", "natura"] },
+    { "id": "t1-w0098", "pos": "noun", "kind": "object", "tags": ["media", "hobby"] },
+    { "id": "t1-w0099", "pos": "noun", "kind": "body", "tags": ["cialo"] },
+    { "id": "t1-w0100", "pos": "noun", "kind": "living", "tags": ["roslina", "natura"] },
+    { "id": "t1-w0101", "pos": "verb", "kind": "state", "tags": ["emocje", "romans"] },
+    { "id": "t1-w0102", "pos": "verb", "kind": "action", "tags": ["emocje"] },
+    { "id": "t1-w0103", "pos": "verb", "kind": "action", "tags": ["emocje"] },
+    { "id": "t1-w0104", "pos": "verb", "kind": "action", "tags": ["komunikacja", "dzwiek"] },
+    { "id": "t1-w0105", "pos": "verb", "kind": "action", "tags": ["muzyka", "hobby"] },
+    { "id": "t1-w0106", "pos": "verb", "kind": "action", "tags": ["muzyka", "hobby"] },
+    { "id": "t1-w0107", "pos": "verb", "kind": "action", "tags": ["kuchnia", "gotowanie"] },
+    { "id": "t1-w0108", "pos": "verb", "kind": "action", "tags": ["dom", "sprzatanie"] },
+    { "id": "t1-w0109", "pos": "verb", "kind": "action", "tags": ["higiena", "sprzatanie"] },
+    { "id": "t1-w0110", "pos": "verb", "kind": "action", "tags": ["tworzenie"] },
+    { "id": "t1-w0111", "pos": "verb", "kind": "action", "tags": ["walka", "przedmioty"] },
+    { "id": "t1-w0112", "pos": "verb", "kind": "action", "tags": ["walka"] },
+    { "id": "t1-w0113", "pos": "verb", "kind": "action", "tags": ["walka", "relacja"] },
+    { "id": "t1-w0114", "pos": "verb", "kind": "action", "tags": ["walka"] },
+    { "id": "t1-w0115", "pos": "verb", "kind": "action", "tags": ["walka", "pomoc"] },
+    { "id": "t1-w0116", "pos": "verb", "kind": "action", "tags": ["ruch", "walka"] },
+    { "id": "t1-w0117", "pos": "verb", "kind": "action", "tags": ["ruch", "walka"] },
+    { "id": "t1-w0118", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0119", "pos": "verb", "kind": "action", "tags": ["ruch", "przedmioty"] },
+    { "id": "t1-w0120", "pos": "verb", "kind": "action", "tags": ["przedmioty"] },
+    { "id": "t1-w0121", "pos": "verb", "kind": "action", "tags": ["zmysly"] },
+    { "id": "t1-w0122", "pos": "verb", "kind": "state", "tags": ["emocje", "zmysly"] },
+    { "id": "t1-w0123", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0124", "pos": "verb", "kind": "action", "tags": ["ruch"] },
+    { "id": "t1-w0125", "pos": "verb", "kind": "action", "tags": ["posiadanie"] },
+    { "id": "t1-w0126", "pos": "verb", "kind": "action", "tags": ["posiadanie", "poczta"] },
+    { "id": "t1-w0127", "pos": "verb", "kind": "action", "tags": ["komunikacja"] },
+    { "id": "t1-w0128", "pos": "verb", "kind": "action", "tags": ["komunikacja"] },
+    { "id": "t1-w0129", "pos": "verb", "kind": "action", "tags": ["komunikacja"] },
+    { "id": "t1-w0130", "pos": "verb", "kind": "action", "tags": ["komunikacja"] },
+    { "id": "t1-w0131", "pos": "verb", "kind": "action", "tags": ["komunikacja"] },
+    { "id": "t1-w0132", "pos": "verb", "kind": "action", "tags": ["nauka"] },
+    { "id": "t1-w0133", "pos": "verb", "kind": "action", "tags": ["nauka", "wysilek"] },
+    { "id": "t1-w0134", "pos": "verb", "kind": "action", "tags": ["codziennosc"] },
+    { "id": "t1-w0135", "pos": "verb", "kind": "action", "tags": ["myslenie", "praca"] },
+    { "id": "t1-w0136", "pos": "verb", "kind": "action", "tags": ["myslenie"] },
+    { "id": "t1-w0137", "pos": "verb", "kind": "state", "tags": ["myslenie", "emocje"] },
+    { "id": "t1-w0138", "pos": "verb", "kind": "state", "tags": ["emocje", "sen"] },
+    { "id": "t1-w0139", "pos": "verb", "kind": "action", "tags": ["nauka"] },
+    { "id": "t1-w0140", "pos": "verb", "kind": "action", "tags": ["tworzenie"] },
+    { "id": "t1-w0141", "pos": "verb", "kind": "action", "tags": ["nauka", "szkola", "komunikacja"] },
+    { "id": "t1-w0142", "pos": "verb", "kind": "action", "tags": ["posiadanie"] },
+    { "id": "t1-w0143", "pos": "verb", "kind": "action", "tags": ["posiadanie"] },
+    { "id": "t1-w0144", "pos": "verb", "kind": "action", "tags": ["przedmioty"] },
+    { "id": "t1-w0145", "pos": "verb", "kind": "action", "tags": ["myslenie", "praca"] },
+    { "id": "t1-w0146", "pos": "verb", "kind": "action", "tags": ["komunikacja"] },
+    { "id": "t1-w0147", "pos": "verb", "kind": "action", "tags": ["zycie"] },
+    { "id": "t1-w0148", "pos": "verb", "kind": "state", "tags": ["zycie"] },
+    { "id": "t1-w0149", "pos": "verb", "kind": "action", "tags": ["wysilek"] },
+    { "id": "t1-w0150", "pos": "verb", "kind": "action", "tags": ["wysilek"] },
+    { "id": "t1-w0151", "pos": "noun", "kind": "place", "tags": ["dom"] },
+    { "id": "t1-w0152", "pos": "noun", "kind": "place", "tags": ["dom", "kuchnia"] },
+    { "id": "t1-w0153", "pos": "noun", "kind": "place", "tags": ["dom", "lazienka"] },
+    { "id": "t1-w0154", "pos": "noun", "kind": "place", "tags": ["dom", "lazienka"] },
+    { "id": "t1-w0155", "pos": "noun", "kind": "place", "tags": ["dom", "sypialnia"] },
+    { "id": "t1-w0156", "pos": "noun", "kind": "place", "tags": ["dom", "salon"] },
+    { "id": "t1-w0157", "pos": "noun", "kind": "object", "tags": ["dom"] },
+    { "id": "t1-w0158", "pos": "noun", "kind": "object", "tags": ["dom"] },
+    { "id": "t1-w0159", "pos": "noun", "kind": "place", "tags": ["dom"] },
+    { "id": "t1-w0160", "pos": "noun", "kind": "place", "tags": ["dom"] },
+    { "id": "t1-w0161", "pos": "noun", "kind": "place", "tags": ["dom"] },
+    { "id": "t1-w0162", "pos": "noun", "kind": "place", "tags": ["dom", "budynek"] },
+    { "id": "t1-w0163", "pos": "noun", "kind": "place", "tags": ["dom", "natura"] },
+    { "id": "t1-w0164", "pos": "noun", "kind": "object", "tags": ["dom"] },
+    { "id": "t1-w0165", "pos": "noun", "kind": "object", "tags": ["dom", "swiatlo", "sprzet"] },
+    { "id": "t1-w0166", "pos": "noun", "kind": "object", "tags": ["dom", "meble"] },
+    { "id": "t1-w0167", "pos": "noun", "kind": "object", "tags": ["dom", "meble"] },
+    { "id": "t1-w0168", "pos": "noun", "kind": "object", "tags": ["dom", "meble", "sypialnia"] },
+    { "id": "t1-w0169", "pos": "noun", "kind": "object", "tags": ["dom", "meble", "sypialnia"] },
+    { "id": "t1-w0170", "pos": "noun", "kind": "object", "tags": ["dom", "sypialnia"] },
+    { "id": "t1-w0171", "pos": "noun", "kind": "object", "tags": ["dom", "sypialnia"] },
+    { "id": "t1-w0172", "pos": "noun", "kind": "object", "tags": ["dom", "sprzet", "salon", "media"] },
+    { "id": "t1-w0173", "pos": "noun", "kind": "object", "tags": ["dom", "sprzet", "kuchnia"] },
+    { "id": "t1-w0174", "pos": "noun", "kind": "object", "tags": ["dom", "sprzet", "kuchnia"] },
+    { "id": "t1-w0175", "pos": "noun", "kind": "object", "tags": ["dom", "kuchnia", "naczynia"] },
+    { "id": "t1-w0176", "pos": "noun", "kind": "object", "tags": ["dom", "kuchnia", "naczynia"] },
+    { "id": "t1-w0177", "pos": "noun", "kind": "object", "tags": ["dom", "kuchnia", "narzedzie"] },
+    { "id": "t1-w0178", "pos": "noun", "kind": "object", "tags": ["dom", "kuchnia", "naczynia"] },
+    { "id": "t1-w0179", "pos": "noun", "kind": "object", "tags": ["dom", "kuchnia", "naczynia"] },
+    { "id": "t1-w0180", "pos": "noun", "kind": "object", "tags": ["dom", "kuchnia", "naczynia", "japonia"] },
+    { "id": "t1-w0181", "pos": "noun", "kind": "place", "tags": ["budynek", "miasto"] },
+    { "id": "t1-w0182", "pos": "noun", "kind": "object", "tags": ["budynek", "sprzet"] },
+    { "id": "t1-w0183", "pos": "noun", "kind": "object", "tags": ["dom", "lazienka"] },
+    { "id": "t1-w0184", "pos": "noun", "kind": "object", "tags": ["dom", "lazienka", "higiena"] },
+    { "id": "t1-w0185", "pos": "noun", "kind": "object", "tags": ["dom", "lazienka", "higiena"] },
+    { "id": "t1-w0186", "pos": "noun", "kind": "object", "tags": ["dom", "lazienka", "higiena"] },
+    { "id": "t1-w0187", "pos": "noun", "kind": "object", "tags": ["dom", "lazienka", "higiena"] },
+    { "id": "t1-w0188", "pos": "noun", "kind": "object", "tags": ["dom", "lazienka", "higiena"] },
+    { "id": "t1-w0189", "pos": "noun", "kind": "phenomenon", "tags": ["dom", "instalacja", "swiatlo"] },
+    { "id": "t1-w0190", "pos": "noun", "kind": "object", "tags": ["dom", "sprzatanie"] },
+    { "id": "t1-w0191", "pos": "noun", "kind": "object", "tags": ["dom"] },
+    { "id": "t1-w0192", "pos": "noun", "kind": "person", "tags": ["ludzie", "dom"] },
+    { "id": "t1-w0193", "pos": "noun", "kind": "abstract", "tags": ["dom", "poczta"] },
+    { "id": "t1-w0194", "pos": "noun", "kind": "object", "tags": ["dom", "sprzet", "temperatura"] },
+    { "id": "t1-w0195", "pos": "noun", "kind": "object", "tags": ["dom", "sprzet", "temperatura"] },
+    { "id": "t1-w0196", "pos": "noun", "kind": "place", "tags": ["transport", "miasto"] },
+    { "id": "t1-w0197", "pos": "noun", "kind": "place", "tags": ["budynek"] },
+    { "id": "t1-w0198", "pos": "noun", "kind": "object", "tags": ["dom", "poczta"] },
+    { "id": "t1-w0199", "pos": "noun", "kind": "abstract", "tags": ["dom", "instalacja", "woda"] },
+    { "id": "t1-w0200", "pos": "noun", "kind": "phenomenon", "tags": ["dom", "swiatlo"] },
+    { "id": "t1-w0201", "pos": "noun", "kind": "food", "tags": ["jedzenie", "japonia"] },
+    { "id": "t1-w0202", "pos": "noun", "kind": "food", "tags": ["jedzenie"] },
+    { "id": "t1-w0203", "pos": "noun", "kind": "food", "tags": ["jedzenie", "danie"] },
+    { "id": "t1-w0204", "pos": "noun", "kind": "food", "tags": ["jedzenie", "danie"] },
+    { "id": "t1-w0205", "pos": "noun", "kind": "food", "tags": ["jedzenie", "danie", "japonia"] },
+    { "id": "t1-w0206", "pos": "noun", "kind": "food", "tags": ["jedzenie", "mieso"] },
+    { "id": "t1-w0207", "pos": "noun", "kind": "food", "tags": ["jedzenie", "mieso"] },
+    { "id": "t1-w0208", "pos": "noun", "kind": "food", "tags": ["jedzenie", "mieso"] },
+    { "id": "t1-w0209", "pos": "noun", "kind": "food", "tags": ["jedzenie", "ryba"] },
+    { "id": "t1-w0210", "pos": "noun", "kind": "food", "tags": ["jedzenie", "danie", "japonia", "ryba"] },
+    { "id": "t1-w0211", "pos": "noun", "kind": "food", "tags": ["jedzenie"] },
+    { "id": "t1-w0212", "pos": "noun", "kind": "food", "tags": ["jedzenie", "warzywo"] },
+    { "id": "t1-w0213", "pos": "noun", "kind": "food", "tags": ["jedzenie", "owoc"] },
+    { "id": "t1-w0214", "pos": "noun", "kind": "food", "tags": ["jedzenie", "owoc"] },
+    { "id": "t1-w0215", "pos": "noun", "kind": "food", "tags": ["jedzenie", "warzywo"] },
+    { "id": "t1-w0216", "pos": "noun", "kind": "food", "tags": ["jedzenie", "warzywo"] },
+    { "id": "t1-w0217", "pos": "noun", "kind": "food", "tags": ["jedzenie", "warzywo"] },
+    { "id": "t1-w0218", "pos": "noun", "kind": "food", "tags": ["jedzenie", "przyprawa"] },
+    { "id": "t1-w0219", "pos": "noun", "kind": "food", "tags": ["jedzenie", "przyprawa"] },
+    { "id": "t1-w0220", "pos": "noun", "kind": "food", "tags": ["jedzenie", "przyprawa"] },
+    { "id": "t1-w0221", "pos": "noun", "kind": "food", "tags": ["jedzenie", "przyprawa", "japonia"] },
+    { "id": "t1-w0222", "pos": "noun", "kind": "food", "tags": ["jedzenie", "nabial"] },
+    { "id": "t1-w0223", "pos": "noun", "kind": "drink", "tags": ["napoj", "nabial"] },
+    { "id": "t1-w0224", "pos": "noun", "kind": "food", "tags": ["jedzenie", "nabial"] },
+    { "id": "t1-w0225", "pos": "noun", "kind": "drink", "tags": ["napoj", "japonia"] },
+    { "id": "t1-w0226", "pos": "noun", "kind": "drink", "tags": ["napoj"] },
+    { "id": "t1-w0227", "pos": "noun", "kind": "drink", "tags": ["napoj"] },
+    { "id": "t1-w0228", "pos": "noun", "kind": "drink", "tags": ["napoj", "alkohol"] },
+    { "id": "t1-w0229", "pos": "noun", "kind": "food", "tags": ["jedzenie", "slodycze"] },
+    { "id": "t1-w0230", "pos": "noun", "kind": "food", "tags": ["jedzenie", "slodycze"] },
+    { "id": "t1-w0231", "pos": "noun", "kind": "food", "tags": ["jedzenie", "slodycze"] },
+    { "id": "t1-w0232", "pos": "noun", "kind": "place", "tags": ["jedzenie", "restauracja", "miasto"] },
+    { "id": "t1-w0233", "pos": "noun", "kind": "object", "tags": ["restauracja"] },
+    { "id": "t1-w0234", "pos": "noun", "kind": "social", "tags": ["restauracja", "zakupy"] },
+    { "id": "t1-w0235", "pos": "noun", "kind": "abstract", "tags": ["restauracja", "pieniadze"] },
+    { "id": "t1-w0236", "pos": "i-adjective", "kind": "property", "tags": ["jedzenie", "smak"] },
+    { "id": "t1-w0237", "pos": "i-adjective", "kind": "property", "tags": ["jedzenie", "smak"] },
+    { "id": "t1-w0238", "pos": "i-adjective", "kind": "property", "tags": ["jedzenie", "smak"] },
+    { "id": "t1-w0239", "pos": "i-adjective", "kind": "property", "tags": ["jedzenie", "smak"] },
+    { "id": "t1-w0240", "pos": "i-adjective", "kind": "property", "tags": ["jedzenie", "temperatura"] },
+    { "id": "t1-w0241", "pos": "i-adjective", "kind": "property", "tags": ["jedzenie", "temperatura"] },
+    { "id": "t1-w0242", "pos": "noun", "kind": "food", "tags": ["jedzenie", "gotowanie"] },
+    { "id": "t1-w0243", "pos": "noun", "kind": "food", "tags": ["jedzenie", "gotowanie"] },
+    { "id": "t1-w0244", "pos": "noun", "kind": "food", "tags": ["jedzenie", "gotowanie"] },
+    { "id": "t1-w0245", "pos": "noun", "kind": "food", "tags": ["jedzenie", "warzywo", "przyprawa"] },
+    { "id": "t1-w0246", "pos": "noun", "kind": "food", "tags": ["jedzenie", "owoc"] },
+    { "id": "t1-w0247", "pos": "noun", "kind": "food", "tags": ["jedzenie", "japonia"] },
+    { "id": "t1-w0248", "pos": "noun", "kind": "food", "tags": ["jedzenie", "restauracja"] },
+    { "id": "t1-w0249", "pos": "noun", "kind": "drink", "tags": ["napoj", "alkohol", "japonia"] },
+    { "id": "t1-w0250", "pos": "noun", "kind": "food", "tags": ["jedzenie", "slodycze"] },
+    { "id": "t1-w0251", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0252", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0253", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0254", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0255", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0256", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0257", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0258", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0259", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0260", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0261", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0262", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0263", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0264", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0265", "pos": "noun", "kind": "person", "tags": ["romans", "ludzie"] },
+    { "id": "t1-w0266", "pos": "noun", "kind": "person", "tags": ["romans", "ludzie"] },
+    { "id": "t1-w0267", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0268", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0269", "pos": "noun", "kind": "inner", "tags": ["emocje", "romans"] },
+    { "id": "t1-w0270", "pos": "noun", "kind": "inner", "tags": ["emocje", "relacja"] },
+    { "id": "t1-w0271", "pos": "noun", "kind": "social", "tags": ["relacja"] },
+    { "id": "t1-w0272", "pos": "noun", "kind": "social", "tags": ["romans"] },
+    { "id": "t1-w0273", "pos": "noun", "kind": "social", "tags": ["relacja"] },
+    { "id": "t1-w0274", "pos": "noun", "kind": "person", "tags": ["ludzie", "relacja", "szkola", "praca"] },
+    { "id": "t1-w0275", "pos": "noun", "kind": "person", "tags": ["ludzie", "relacja", "szkola", "praca"] },
+    { "id": "t1-w0276", "pos": "noun", "kind": "person", "tags": ["fantasy"] },
+    { "id": "t1-w0277", "pos": "noun", "kind": "living", "tags": ["fantasy"] },
+    { "id": "t1-w0278", "pos": "noun", "kind": "living", "tags": ["fantasy", "religia"] },
+    { "id": "t1-w0279", "pos": "noun", "kind": "living", "tags": ["fantasy"] },
+    { "id": "t1-w0280", "pos": "noun", "kind": "person", "tags": ["fantasy", "magia"] },
+    { "id": "t1-w0281", "pos": "noun", "kind": "person", "tags": ["rodzina", "ludzie", "zycie"] },
+    { "id": "t1-w0282", "pos": "noun", "kind": "person", "tags": ["ludzie"] },
+    { "id": "t1-w0283", "pos": "noun", "kind": "person", "tags": ["ludzie"] },
+    { "id": "t1-w0284", "pos": "noun", "kind": "person", "tags": ["ludzie", "zycie"] },
+    { "id": "t1-w0285", "pos": "noun", "kind": "social", "tags": ["rodzina", "romans", "zycie"] },
+    { "id": "t1-w0286", "pos": "noun", "kind": "time", "tags": ["zycie", "swieto", "kalendarz"] },
+    { "id": "t1-w0287", "pos": "noun", "kind": "abstract", "tags": ["ludzie"] },
+    { "id": "t1-w0288", "pos": "noun", "kind": "abstract", "tags": ["rodzina", "ludzie"] },
+    { "id": "t1-w0289", "pos": "noun", "kind": "abstract", "tags": ["ludzie", "zycie"] },
+    { "id": "t1-w0290", "pos": "noun", "kind": "person", "tags": ["rodzina"] },
+    { "id": "t1-w0291", "pos": "noun", "kind": "person", "tags": ["ludzie", "zycie"] },
+    { "id": "t1-w0292", "pos": "noun", "kind": "person", "tags": ["ludzie", "praca"] },
+    { "id": "t1-w0293", "pos": "noun", "kind": "person", "tags": ["ludzie", "praca"] },
+    { "id": "t1-w0294", "pos": "noun", "kind": "person", "tags": ["ludzie", "praca"] },
+    { "id": "t1-w0295", "pos": "noun", "kind": "abstract", "tags": ["romans", "zycie"] },
+    { "id": "t1-w0296", "pos": "noun", "kind": "inner", "tags": ["emocje", "sen"] },
+    { "id": "t1-w0297", "pos": "noun", "kind": "social", "tags": ["romans", "komunikacja"] },
+    { "id": "t1-w0298", "pos": "noun", "kind": "inner", "tags": ["romans", "emocje"] },
+    { "id": "t1-w0299", "pos": "noun", "kind": "person", "tags": ["romans", "relacja"] },
+    { "id": "t1-w0300", "pos": "noun", "kind": "abstract", "tags": ["romans", "relacja"] },
+    { "id": "t1-w0301", "pos": "noun", "kind": "time", "tags": ["czas", "zegar"] },
+    { "id": "t1-w0302", "pos": "noun", "kind": "time", "tags": ["czas", "zegar"] },
+    { "id": "t1-w0303", "pos": "noun", "kind": "time", "tags": ["czas", "zegar"] },
+    { "id": "t1-w0304", "pos": "noun", "kind": "time", "tags": ["czas", "pora-dnia"] },
+    { "id": "t1-w0305", "pos": "noun", "kind": "time", "tags": ["czas", "pora-dnia"] },
+    { "id": "t1-w0306", "pos": "noun", "kind": "time", "tags": ["czas", "pora-dnia"] },
+    { "id": "t1-w0307", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0308", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0309", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0310", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0311", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0312", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0313", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0314", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0315", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0316", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0317", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz"] },
+    { "id": "t1-w0318", "pos": "adverb", "kind": "time", "tags": ["czas", "czestotliwosc"] },
+    { "id": "t1-w0319", "pos": "adverb", "kind": "time", "tags": ["czas", "czestotliwosc"] },
+    { "id": "t1-w0320", "pos": "adverb", "kind": "time", "tags": ["czas", "czestotliwosc", "przeczenie"] },
+    { "id": "t1-w0321", "pos": "noun", "kind": "time", "tags": ["czas"] },
+    { "id": "t1-w0322", "pos": "adverb", "kind": "time", "tags": ["czas"] },
+    { "id": "t1-w0323", "pos": "adverb", "kind": "time", "tags": ["czas"] },
+    { "id": "t1-w0324", "pos": "adverb", "kind": "property", "tags": ["predkosc"] },
+    { "id": "t1-w0325", "pos": "adverb", "kind": "property", "tags": ["predkosc"] },
+    { "id": "t1-w0326", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0327", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0328", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0329", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0330", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0331", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0332", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0333", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0334", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0335", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0336", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0337", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0338", "pos": "numeral", "kind": "quantity", "tags": ["liczba"] },
+    { "id": "t1-w0339", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "dzien-tygodnia"] },
+    { "id": "t1-w0340", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "dzien-tygodnia"] },
+    { "id": "t1-w0341", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "dzien-tygodnia"] },
+    { "id": "t1-w0342", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "dzien-tygodnia"] },
+    { "id": "t1-w0343", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "dzien-tygodnia"] },
+    { "id": "t1-w0344", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "dzien-tygodnia"] },
+    { "id": "t1-w0345", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "dzien-tygodnia"] },
+    { "id": "t1-w0346", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "miesiac"] },
+    { "id": "t1-w0347", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "miesiac"] },
+    { "id": "t1-w0348", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "miesiac"] },
+    { "id": "t1-w0349", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "miesiac"] },
+    { "id": "t1-w0350", "pos": "noun", "kind": "time", "tags": ["czas", "kalendarz", "miesiac"] },
+    { "id": "t1-w0351", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0352", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0353", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0354", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0355", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0356", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0357", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0358", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda", "swiatlo"] },
+    { "id": "t1-w0359", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0360", "pos": "noun", "kind": "place", "tags": ["natura", "woda", "krajobraz"] },
+    { "id": "t1-w0361", "pos": "noun", "kind": "place", "tags": ["natura", "woda", "krajobraz"] },
+    { "id": "t1-w0362", "pos": "noun", "kind": "place", "tags": ["natura", "woda", "krajobraz"] },
+    { "id": "t1-w0363", "pos": "noun", "kind": "place", "tags": ["natura", "krajobraz"] },
+    { "id": "t1-w0364", "pos": "noun", "kind": "place", "tags": ["natura", "krajobraz"] },
+    { "id": "t1-w0365", "pos": "noun", "kind": "place", "tags": ["natura", "krajobraz", "roslina"] },
+    { "id": "t1-w0366", "pos": "noun", "kind": "place", "tags": ["natura", "krajobraz"] },
+    { "id": "t1-w0367", "pos": "noun", "kind": "place", "tags": ["natura", "krajobraz", "woda"] },
+    { "id": "t1-w0368", "pos": "noun", "kind": "place", "tags": ["natura", "krajobraz", "woda", "geografia"] },
+    { "id": "t1-w0369", "pos": "noun", "kind": "object", "tags": ["natura", "material"] },
+    { "id": "t1-w0370", "pos": "noun", "kind": "object", "tags": ["natura", "material"] },
+    { "id": "t1-w0371", "pos": "noun", "kind": "object", "tags": ["natura", "material"] },
+    { "id": "t1-w0372", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "niebo"] },
+    { "id": "t1-w0373", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "niebo"] },
+    { "id": "t1-w0374", "pos": "noun", "kind": "place", "tags": ["natura", "niebo"] },
+    { "id": "t1-w0375", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze"] },
+    { "id": "t1-w0376", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze"] },
+    { "id": "t1-w0377", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze"] },
+    { "id": "t1-w0378", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze", "ptak"] },
+    { "id": "t1-w0379", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze"] },
+    { "id": "t1-w0380", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze"] },
+    { "id": "t1-w0381", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze"] },
+    { "id": "t1-w0382", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze"] },
+    { "id": "t1-w0383", "pos": "noun", "kind": "living", "tags": ["natura", "roslina"] },
+    { "id": "t1-w0384", "pos": "noun", "kind": "living", "tags": ["natura", "roslina"] },
+    { "id": "t1-w0385", "pos": "noun", "kind": "living", "tags": ["natura", "roslina"] },
+    { "id": "t1-w0386", "pos": "noun", "kind": "object", "tags": ["natura", "roslina"] },
+    { "id": "t1-w0387", "pos": "noun", "kind": "time", "tags": ["natura", "pora-roku"] },
+    { "id": "t1-w0388", "pos": "noun", "kind": "time", "tags": ["natura", "pora-roku"] },
+    { "id": "t1-w0389", "pos": "noun", "kind": "time", "tags": ["natura", "pora-roku"] },
+    { "id": "t1-w0390", "pos": "noun", "kind": "time", "tags": ["natura", "pora-roku"] },
+    { "id": "t1-w0391", "pos": "noun", "kind": "quantity", "tags": ["natura", "pogoda", "temperatura"] },
+    { "id": "t1-w0392", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0393", "pos": "noun", "kind": "abstract", "tags": ["natura"] },
+    { "id": "t1-w0394", "pos": "noun", "kind": "place", "tags": ["natura", "niebo"] },
+    { "id": "t1-w0395", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze", "owad"] },
+    { "id": "t1-w0396", "pos": "noun", "kind": "living", "tags": ["natura", "roslina"] },
+    { "id": "t1-w0397", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "niebo", "swiatlo"] },
+    { "id": "t1-w0398", "pos": "noun", "kind": "phenomenon", "tags": ["natura", "pogoda"] },
+    { "id": "t1-w0399", "pos": "noun", "kind": "living", "tags": ["natura", "zwierze", "ryba", "woda"] },
+    { "id": "t1-w0400", "pos": "noun", "kind": "living", "tags": ["natura", "roslina"] },
+    { "id": "t1-w0401", "pos": "i-adjective", "kind": "property", "tags": ["rozmiar"] },
+    { "id": "t1-w0402", "pos": "i-adjective", "kind": "property", "tags": ["rozmiar"] },
+    { "id": "t1-w0403", "pos": "i-adjective", "kind": "property", "tags": ["rozmiar"] },
+    { "id": "t1-w0404", "pos": "i-adjective", "kind": "property", "tags": ["rozmiar"] },
+    { "id": "t1-w0405", "pos": "i-adjective", "kind": "property", "tags": ["rozmiar", "pieniadze"] },
+    { "id": "t1-w0406", "pos": "i-adjective", "kind": "property", "tags": ["rozmiar"] },
+    { "id": "t1-w0407", "pos": "i-adjective", "kind": "property", "tags": ["pieniadze", "zakupy"] },
+    { "id": "t1-w0408", "pos": "i-adjective", "kind": "property", "tags": ["stan"] },
+    { "id": "t1-w0409", "pos": "i-adjective", "kind": "property", "tags": ["stan"] },
+    { "id": "t1-w0410", "pos": "i-adjective", "kind": "property", "tags": ["predkosc"] },
+    { "id": "t1-w0411", "pos": "i-adjective", "kind": "property", "tags": ["predkosc"] },
+    { "id": "t1-w0412", "pos": "i-adjective", "kind": "property", "tags": ["sila"] },
+    { "id": "t1-w0413", "pos": "i-adjective", "kind": "property", "tags": ["sila"] },
+    { "id": "t1-w0414", "pos": "i-adjective", "kind": "property", "tags": ["temperatura", "pogoda"] },
+    { "id": "t1-w0415", "pos": "i-adjective", "kind": "property", "tags": ["temperatura", "pogoda"] },
+    { "id": "t1-w0416", "pos": "i-adjective", "kind": "property", "tags": ["temperatura", "pogoda"] },
+    { "id": "t1-w0417", "pos": "i-adjective", "kind": "property", "tags": ["wyglad", "ocena"] },
+    { "id": "t1-w0418", "pos": "i-adjective", "kind": "property", "tags": ["wyglad", "ocena"] },
+    { "id": "t1-w0419", "pos": "i-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0420", "pos": "i-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0421", "pos": "i-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0422", "pos": "i-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0423", "pos": "i-adjective", "kind": "property", "tags": ["ocena", "nauka"] },
+    { "id": "t1-w0424", "pos": "i-adjective", "kind": "property", "tags": ["ocena", "nauka"] },
+    { "id": "t1-w0425", "pos": "i-adjective", "kind": "property", "tags": ["smak", "jedzenie"] },
+    { "id": "t1-w0426", "pos": "i-adjective", "kind": "property", "tags": ["dzwiek"] },
+    { "id": "t1-w0427", "pos": "na-adjective", "kind": "property", "tags": ["dzwiek"] },
+    { "id": "t1-w0428", "pos": "i-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0429", "pos": "i-adjective", "kind": "property", "tags": ["emocje"] },
+    { "id": "t1-w0430", "pos": "i-adjective", "kind": "property", "tags": ["emocje"] },
+    { "id": "t1-w0431", "pos": "i-adjective", "kind": "property", "tags": ["charakter"] },
+    { "id": "t1-w0432", "pos": "na-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0433", "pos": "na-adjective", "kind": "property", "tags": ["bezpieczenstwo"] },
+    { "id": "t1-w0434", "pos": "na-adjective", "kind": "property", "tags": ["bezpieczenstwo"] },
+    { "id": "t1-w0435", "pos": "na-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0436", "pos": "na-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0437", "pos": "na-adjective", "kind": "property", "tags": ["ocena", "fantasy"] },
+    { "id": "t1-w0438", "pos": "na-adjective", "kind": "property", "tags": ["stan", "ilosc"] },
+    { "id": "t1-w0439", "pos": "na-adjective", "kind": "property", "tags": ["stan", "ilosc"] },
+    { "id": "t1-w0440", "pos": "na-adjective", "kind": "property", "tags": ["charakter"] },
+    { "id": "t1-w0441", "pos": "na-adjective", "kind": "property", "tags": ["charakter", "potoczne"] },
+    { "id": "t1-w0442", "pos": "na-adjective", "kind": "property", "tags": ["ocena"] },
+    { "id": "t1-w0443", "pos": "expression", "kind": "property", "tags": ["porownanie"] },
+    { "id": "t1-w0444", "pos": "verb", "kind": "state", "tags": ["porownanie"] },
+    { "id": "t1-w0445", "pos": "na-adjective", "kind": "property", "tags": ["porownanie"] },
+    { "id": "t1-w0446", "pos": "i-adjective", "kind": "property", "tags": ["emocje"] },
+    { "id": "t1-w0447", "pos": "i-adjective", "kind": "property", "tags": ["emocje"] },
+    { "id": "t1-w0448", "pos": "adverb", "kind": "inner", "tags": ["emocje"] },
+    { "id": "t1-w0449", "pos": "adverb", "kind": "inner", "tags": ["emocje"] },
+    { "id": "t1-w0450", "pos": "na-adjective", "kind": "property", "tags": ["wyglad", "ocena"] },
+    { "id": "t1-w0451", "pos": "noun", "kind": "place", "tags": ["fantasy", "anime"] },
+    { "id": "t1-w0452", "pos": "noun", "kind": "person", "tags": ["fantasy"] },
+    { "id": "t1-w0453", "pos": "noun", "kind": "living", "tags": ["fantasy"] },
+    { "id": "t1-w0454", "pos": "noun", "kind": "person", "tags": ["fantasy", "magia"] },
+    { "id": "t1-w0455", "pos": "noun", "kind": "person", "tags": ["fantasy", "walka"] },
+    { "id": "t1-w0456", "pos": "noun", "kind": "person", "tags": ["fantasy"] },
+    { "id": "t1-w0457", "pos": "noun", "kind": "person", "tags": ["fantasy", "walka"] },
+    { "id": "t1-w0458", "pos": "noun", "kind": "living", "tags": ["fantasy"] },
+    { "id": "t1-w0459", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "magia"] },
+    { "id": "t1-w0460", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "sila"] },
+    { "id": "t1-w0461", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "gra"] },
+    { "id": "t1-w0462", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "gra"] },
+    { "id": "t1-w0463", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "podroz"] },
+    { "id": "t1-w0464", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "gra"] },
+    { "id": "t1-w0465", "pos": "noun", "kind": "object", "tags": ["fantasy", "walka", "bron"] },
+    { "id": "t1-w0466", "pos": "noun", "kind": "object", "tags": ["fantasy", "walka", "bron"] },
+    { "id": "t1-w0467", "pos": "noun", "kind": "object", "tags": ["fantasy", "walka", "bron"] },
+    { "id": "t1-w0468", "pos": "noun", "kind": "living", "tags": ["fantasy"] },
+    { "id": "t1-w0469", "pos": "noun", "kind": "place", "tags": ["fantasy", "gra"] },
+    { "id": "t1-w0470", "pos": "noun", "kind": "living", "tags": ["fantasy", "gra", "walka"] },
+    { "id": "t1-w0471", "pos": "noun", "kind": "person", "tags": ["fantasy", "relacja", "nauka"] },
+    { "id": "t1-w0472", "pos": "noun", "kind": "person", "tags": ["fantasy", "relacja", "nauka"] },
+    { "id": "t1-w0473", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "magia"] },
+    { "id": "t1-w0474", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "anime"] },
+    { "id": "t1-w0475", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "anime"] },
+    { "id": "t1-w0476", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "walka", "anime"] },
+    { "id": "t1-w0477", "pos": "noun", "kind": "person", "tags": ["fantasy", "walka"] },
+    { "id": "t1-w0478", "pos": "noun", "kind": "person", "tags": ["fantasy", "walka", "relacja"] },
+    { "id": "t1-w0479", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "walka"] },
+    { "id": "t1-w0480", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "walka"] },
+    { "id": "t1-w0481", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "walka"] },
+    { "id": "t1-w0482", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "walka"] },
+    { "id": "t1-w0483", "pos": "noun", "kind": "body", "tags": ["cialo", "walka"] },
+    { "id": "t1-w0484", "pos": "noun", "kind": "body", "tags": ["cialo", "zdrowie", "walka"] },
+    { "id": "t1-w0485", "pos": "noun", "kind": "social", "tags": ["relacja"] },
+    { "id": "t1-w0486", "pos": "noun", "kind": "abstract", "tags": ["fantasy", "walka", "myslenie"] },
+    { "id": "t1-w0487", "pos": "noun", "kind": "person", "tags": ["japonia", "walka"] },
+    { "id": "t1-w0488", "pos": "noun", "kind": "person", "tags": ["japonia", "walka"] },
+    { "id": "t1-w0489", "pos": "noun", "kind": "object", "tags": ["japonia", "walka", "bron"] },
+    { "id": "t1-w0490", "pos": "noun", "kind": "phenomenon", "tags": ["walka", "ogien"] },
+    { "id": "t1-w0491", "pos": "noun", "kind": "phenomenon", "tags": ["fantasy", "ogien", "magia"] },
+    { "id": "t1-w0492", "pos": "noun", "kind": "phenomenon", "tags": ["fantasy", "swiatlo"] },
+    { "id": "t1-w0493", "pos": "noun", "kind": "social", "tags": ["walka", "sport"] },
+    { "id": "t1-w0494", "pos": "noun", "kind": "abstract", "tags": ["walka", "nauka", "wysilek"] },
+    { "id": "t1-w0495", "pos": "noun", "kind": "social", "tags": ["walka", "relacja"] },
+    { "id": "t1-w0496", "pos": "noun", "kind": "person", "tags": ["rodzina", "relacja"] },
+    { "id": "t1-w0497", "pos": "noun", "kind": "person", "tags": ["anime", "romans", "potoczne"] },
+    { "id": "t1-w0498", "pos": "noun", "kind": "person", "tags": ["anime", "charakter"] },
+    { "id": "t1-w0499", "pos": "noun", "kind": "person", "tags": ["anime", "charakter"] },
+    { "id": "t1-w0500", "pos": "noun", "kind": "person", "tags": ["anime", "charakter"] },
+    { "id": "t1-w0501", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0502", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0503", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0504", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0505", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0506", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0507", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0508", "pos": "expression", "kind": "state", "tags": ["romans", "zwrot", "emocje"] },
+    { "id": "t1-w0509", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0510", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0511", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0512", "pos": "i-adjective", "kind": "property", "tags": ["emocje", "romans"] },
+    { "id": "t1-w0513", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0514", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0515", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0516", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0517", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0518", "pos": "verb", "kind": "action", "tags": ["romans", "emocje"] },
+    { "id": "t1-w0519", "pos": "noun", "kind": "inner", "tags": ["romans", "emocje"] },
+    { "id": "t1-w0520", "pos": "noun", "kind": "social", "tags": ["romans"] },
+    { "id": "t1-w0521", "pos": "noun", "kind": "inner", "tags": ["romans", "emocje"] },
+    { "id": "t1-w0522", "pos": "noun", "kind": "social", "tags": ["romans"] },
+    { "id": "t1-w0523", "pos": "verb", "kind": "action", "tags": ["romans", "cialo"] },
+    { "id": "t1-w0524", "pos": "verb", "kind": "action", "tags": ["romans", "cialo"] },
+    { "id": "t1-w0525", "pos": "noun", "kind": "time", "tags": ["romans", "swieto", "kalendarz"] },
+    { "id": "t1-w0526", "pos": "noun", "kind": "social", "tags": ["romans", "komunikacja"] },
+    { "id": "t1-w0527", "pos": "expression", "kind": "state", "tags": ["romans", "zwrot", "emocje", "cialo"] },
+    { "id": "t1-w0528", "pos": "expression", "kind": "state", "tags": ["romans", "zwrot", "emocje"] },
+    { "id": "t1-w0529", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0530", "pos": "expression", "kind": "linguistic", "tags": ["romans", "zwrot"] },
+    { "id": "t1-w0531", "pos": "expression", "kind": "linguistic", "tags": ["zwrot"] },
+    { "id": "t1-w0532", "pos": "expression", "kind": "linguistic", "tags": ["zwrot"] },
+    { "id": "t1-w0533", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "prosba", "grzecznosc"] },
+    { "id": "t1-w0534", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "podziekowanie", "grzecznosc"] },
+    { "id": "t1-w0535", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "przeprosiny", "grzecznosc"] },
+    { "id": "t1-w0536", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "przeprosiny"] },
+    { "id": "t1-w0537", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "powitanie"] },
+    { "id": "t1-w0538", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "powitanie", "pora-dnia"] },
+    { "id": "t1-w0539", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "powitanie", "pora-dnia"] },
+    { "id": "t1-w0540", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "pozegnanie", "sen"] },
+    { "id": "t1-w0541", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "pozegnanie"] },
+    { "id": "t1-w0542", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "pozegnanie", "potoczne"] },
+    { "id": "t1-w0543", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "komunikacja"] },
+    { "id": "t1-w0544", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "komunikacja"] },
+    { "id": "t1-w0545", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0546", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0547", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0548", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0549", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0550", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0551", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0552", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0553", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0554", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0555", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0556", "pos": "particle", "kind": "linguistic", "tags": ["partykula"] },
+    { "id": "t1-w0557", "pos": "conjunction", "kind": "linguistic", "tags": ["spojnik"] },
+    { "id": "t1-w0558", "pos": "conjunction", "kind": "linguistic", "tags": ["spojnik"] },
+    { "id": "t1-w0559", "pos": "conjunction", "kind": "linguistic", "tags": ["spojnik"] },
+    { "id": "t1-w0560", "pos": "conjunction", "kind": "linguistic", "tags": ["spojnik"] },
+    { "id": "t1-w0561", "pos": "adverb", "kind": "time", "tags": ["czas"] },
+    { "id": "t1-w0562", "pos": "adverb", "kind": "time", "tags": ["czas"] },
+    { "id": "t1-w0563", "pos": "adverb", "kind": "quantity", "tags": ["ilosc"] },
+    { "id": "t1-w0564", "pos": "adverb", "kind": "quantity", "tags": ["stopien"] },
+    { "id": "t1-w0565", "pos": "adverb", "kind": "quantity", "tags": ["ilosc"] },
+    { "id": "t1-w0566", "pos": "adverb", "kind": "linguistic", "tags": ["stopien"] },
+    { "id": "t1-w0567", "pos": "question", "kind": "linguistic", "tags": ["pytanie"] },
+    { "id": "t1-w0568", "pos": "question", "kind": "linguistic", "tags": ["pytanie"] },
+    { "id": "t1-w0569", "pos": "question", "kind": "linguistic", "tags": ["pytanie"] },
+    { "id": "t1-w0570", "pos": "question", "kind": "linguistic", "tags": ["pytanie"] },
+    { "id": "t1-w0571", "pos": "question", "kind": "linguistic", "tags": ["pytanie", "ludzie"] },
+    { "id": "t1-w0572", "pos": "question", "kind": "linguistic", "tags": ["pytanie"] },
+    { "id": "t1-w0573", "pos": "question", "kind": "linguistic", "tags": ["pytanie", "polozenie"] },
+    { "id": "t1-w0574", "pos": "question", "kind": "linguistic", "tags": ["pytanie", "czas"] },
+    { "id": "t1-w0575", "pos": "question", "kind": "linguistic", "tags": ["pytanie", "ilosc"] },
+    { "id": "t1-w0576", "pos": "question", "kind": "linguistic", "tags": ["pytanie", "pieniadze", "zakupy"] },
+    { "id": "t1-w0577", "pos": "noun", "kind": "place", "tags": ["kierunek", "polozenie"] },
+    { "id": "t1-w0578", "pos": "noun", "kind": "place", "tags": ["kierunek", "polozenie"] },
+    { "id": "t1-w0579", "pos": "adverb", "kind": "place", "tags": ["kierunek"] },
+    { "id": "t1-w0580", "pos": "noun", "kind": "place", "tags": ["polozenie"] },
+    { "id": "t1-w0581", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "powitanie", "grzecznosc"] },
+    { "id": "t1-w0582", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "powitanie", "grzecznosc"] },
+    { "id": "t1-w0583", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "posilek", "grzecznosc"] },
+    { "id": "t1-w0584", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "posilek", "grzecznosc"] },
+    { "id": "t1-w0585", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "pozegnanie", "dom"] },
+    { "id": "t1-w0586", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "pozegnanie", "dom"] },
+    { "id": "t1-w0587", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "powitanie", "dom"] },
+    { "id": "t1-w0588", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "powitanie", "dom"] },
+    { "id": "t1-w0589", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "powitanie", "technologia"] },
+    { "id": "t1-w0590", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "wysilek", "potoczne"] },
+    { "id": "t1-w0591", "pos": "i-adjective", "kind": "property", "tags": ["zwrot", "ocena", "reakcja", "potoczne"] },
+    { "id": "t1-w0592", "pos": "i-adjective", "kind": "property", "tags": ["zwrot", "reakcja", "potoczne"] },
+    { "id": "t1-w0593", "pos": "i-adjective", "kind": "property", "tags": ["zwrot", "wyglad", "reakcja"] },
+    { "id": "t1-w0594", "pos": "question", "kind": "linguistic", "tags": ["zwrot", "pytanie", "reakcja"] },
+    { "id": "t1-w0595", "pos": "noun", "kind": "abstract", "tags": ["zwrot", "reakcja", "potoczne", "komunikacja"] },
+    { "id": "t1-w0596", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "reakcja"] },
+    { "id": "t1-w0597", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "pytanie", "pomoc"] },
+    { "id": "t1-w0598", "pos": "na-adjective", "kind": "inner", "tags": ["zwrot", "emocje", "reakcja"] },
+    { "id": "t1-w0599", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "komunikacja", "potoczne"] },
+    { "id": "t1-w0600", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "reakcja", "potoczne"] },
+    { "id": "t1-w0601", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "reakcja"] },
+    { "id": "t1-w0602", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "reakcja", "potoczne"] },
+    { "id": "t1-w0603", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "wysilek", "grzecznosc"] },
+    { "id": "t1-w0604", "pos": "expression", "kind": "linguistic", "tags": ["zwrot", "pozegnanie", "potoczne"] },
+    { "id": "t1-w0605", "pos": "noun", "kind": "person", "tags": ["anime", "hobby"] },
+    { "id": "t1-w0606", "pos": "noun", "kind": "abstract", "tags": ["anime", "media"] },
+    { "id": "t1-w0607", "pos": "noun", "kind": "object", "tags": ["anime", "media"] },
+    { "id": "t1-w0608", "pos": "noun", "kind": "abstract", "tags": ["anime", "hobby"] },
+    { "id": "t1-w0609", "pos": "noun", "kind": "person", "tags": ["anime", "muzyka", "zawod"] },
+    { "id": "t1-w0610", "pos": "noun", "kind": "person", "tags": ["anime", "zawod"] },
+    { "id": "t1-w0611", "pos": "noun", "kind": "abstract", "tags": ["anime", "muzyka"] },
+    { "id": "t1-w0612", "pos": "noun", "kind": "abstract", "tags": ["anime", "muzyka"] }
+  ],
+  "relations": [
+    {
+      "type": "antonym",
+      "from": "t1-w0401",
+      "to": "t1-w0402",
+      "why": "Duży (ookii) – mały (chiisai): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0403",
+      "to": "t1-w0404",
+      "why": "Długi (nagai) – krótki (mijikai): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0408",
+      "to": "t1-w0409",
+      "why": "Nowy (atarashii) – stary (furui): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0410",
+      "to": "t1-w0411",
+      "why": "Szybki (hayai) – powolny (osoi): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0412",
+      "to": "t1-w0413",
+      "why": "Silny (tsuyoi) – słaby (yowai): przeciwieństwa."
+    },
+    { "type": "antonym", "from": "t1-w0419", "to": "t1-w0420", "why": "Dobry (ii) – zły (warui): przeciwieństwa." },
+    {
+      "type": "antonym",
+      "from": "t1-w0421",
+      "to": "t1-w0422",
+      "why": "Ciekawy (omoshiroi) – nudny (tsumaranai): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0423",
+      "to": "t1-w0424",
+      "why": "Trudny (muzukashii) – łatwy (yasashii): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0236",
+      "to": "t1-w0237",
+      "why": "Smaczny (oishii) – niedobry (mazui): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0429",
+      "to": "t1-w0430",
+      "why": "Wesoły (tanoshii) – smutny (kanashii): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0426",
+      "to": "t1-w0427",
+      "why": "Głośny (urusai) – spokojny (shizuka na): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0433",
+      "to": "t1-w0434",
+      "why": "Bezpieczny (anzen na) – niebezpieczny (kiken na): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0438",
+      "to": "t1-w0439",
+      "why": "Pusty (karappo na) – pełny (ippai na): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0431",
+      "to": "t1-w0441",
+      "why": "Mądry (kashikoi) – głupi (baka na): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0435",
+      "to": "t1-w0442",
+      "why": "Dziwny (hen na) – normalny (futsuu no): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0436",
+      "to": "t1-w0442",
+      "why": "Specjalny (tokubetsu na) – normalny (futsuu no): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0405",
+      "to": "t1-w0406",
+      "why": "Wysoki (takai) – niski (hikui): przeciwieństwa."
+    },
+    { "type": "antonym", "from": "t1-w0405", "to": "t1-w0407", "why": "Drogi (takai) – tani (yasui): przeciwieństwa." },
+    {
+      "type": "antonym",
+      "from": "t1-w0240",
+      "to": "t1-w0415",
+      "why": "Gorący (atsui) – zimny (samui): przeciwieństwa, gdy mowa o pogodzie."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0240",
+      "to": "t1-w0241",
+      "why": "Gorący (atsui) – zimny w dotyku (tsumetai): przeciwieństwa, gdy mowa o rzeczach."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0238",
+      "to": "t1-w0239",
+      "why": "Słodki (amai) – pikantny (karai): w japońskim tradycyjna para przeciwnych smaków."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0444",
+      "to": "t1-w0445",
+      "why": "Inny (chigau) – taki sam (onaji): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0047",
+      "to": "t1-w0049",
+      "why": "Lubić (suki) – nie znosić (kirai): przeciwne uczucia."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0053",
+      "to": "t1-w0052",
+      "why": "Mężczyzna (otoko) – kobieta (onna): para według płci."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0282",
+      "to": "t1-w0283",
+      "why": "Chłopiec (otokonoko) – dziewczynka (onnanoko): para według płci."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0054",
+      "to": "t1-w0284",
+      "why": "Dziecko (kodomo) – dorosły (otona): przeciwieństwa wieku."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0252",
+      "to": "t1-w0253",
+      "why": "Ojciec (chichi) – matka (haha): para rodziców według płci."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0265",
+      "to": "t1-w0266",
+      "why": "Chłopak (kareshi) – dziewczyna (kanojo): para według płci."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0255",
+      "to": "t1-w0256",
+      "why": "Starszy brat (ani) – młodszy brat (otouto): przeciwieństwo starszeństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0257",
+      "to": "t1-w0258",
+      "why": "Starsza siostra (ane) – młodsza siostra (imouto): przeciwieństwo starszeństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0277",
+      "to": "t1-w0278",
+      "why": "Demon (akuma) – anioł (tenshi): przeciwne istoty."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0477",
+      "to": "t1-w0478",
+      "why": "Wróg (teki) – sojusznik (mikata): przeciwne strony."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0481",
+      "to": "t1-w0482",
+      "why": "Zwycięstwo (shouri) – porażka (haiboku): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0479",
+      "to": "t1-w0480",
+      "why": "Atak (kougeki) – obrona (bougyo): przeciwieństwa."
+    },
+    { "type": "antonym", "from": "t1-w0577", "to": "t1-w0578", "why": "Prawy (migi) – lewy (hidari): przeciwieństwa." },
+    { "type": "antonym", "from": "t1-w0531", "to": "t1-w0532", "why": "Tak (hai) – nie (iie): przeciwne odpowiedzi." },
+    { "type": "antonym", "from": "t1-w0148", "to": "t1-w0147", "why": "Żyć (ikiru) – umrzeć (shinu): przeciwieństwa." },
+    {
+      "type": "antonym",
+      "from": "t1-w0102",
+      "to": "t1-w0103",
+      "why": "Śmiać się (warau) – płakać (naku): przeciwne reakcje."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0032",
+      "to": "t1-w0033",
+      "why": "Zapomnieć (wasureru) – pamiętać (oboeru): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0130",
+      "to": "t1-w0131",
+      "why": "Zgodzić się (sansei suru) – odmówić (kotowaru): przeciwne odpowiedzi na propozycję."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0561",
+      "to": "t1-w0562",
+      "why": "Już (mou) – jeszcze (mada): przeciwne określenia stanu w czasie."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0563",
+      "to": "t1-w0565",
+      "why": "Trochę (sukoshi) – dużo (takusan): przeciwne ilości."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0318",
+      "to": "t1-w0320",
+      "why": "Zawsze (itsumo) – nigdy (kesshite): przeciwne krańce częstości."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0324",
+      "to": "t1-w0325",
+      "why": "Szybko (hayaku) – powoli (yukkuri): przeciwne tempo."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0322",
+      "to": "t1-w0323",
+      "why": "Potem (ato de) – wcześniej (mae ni): przeciwne kierunki w czasie."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0550",
+      "to": "t1-w0551",
+      "why": "Od (kara) – do (made): początek i koniec zakresu."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0537",
+      "to": "t1-w0541",
+      "why": "Dzień dobry (konnichiwa) – do widzenia (sayounara): powitanie i pożegnanie."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0543",
+      "to": "t1-w0544",
+      "why": "Rozumiem (wakarimashita) – nie rozumiem (wakarimasen): twierdzenie i przeczenie."
+    },
+    { "type": "antonym", "from": "t1-w0611", "to": "t1-w0612", "why": "Opening – ending: czołówka i tyłówka odcinka." },
+    {
+      "type": "antonym",
+      "from": "t1-w0519",
+      "to": "t1-w0520",
+      "why": "Miłość nieodwzajemniona (kataomoi) – wzajemna (soushi souai): przeciwieństwa."
+    },
+    {
+      "type": "antonym",
+      "from": "t1-w0092",
+      "to": "t1-w0364",
+      "why": "Góra (yama) – dolina (tani): przeciwne formy terenu."
+    },
+    { "type": "antonym", "from": "t1-w0093", "to": "t1-w0062", "why": "Ogień (hi) – woda (mizu): przeciwne żywioły." },
+    {
+      "type": "antonym",
+      "from": "t1-w0492",
+      "to": "t1-w0200",
+      "why": "Ciemność (yami) – światło (akari): przeciwieństwa."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0028",
+      "to": "t1-w0029",
+      "why": "Otworzyć (akeru) – zamknąć (shimeru): czynności odwrotne."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0030",
+      "to": "t1-w0031",
+      "why": "Włączyć (tsukeru) – wyłączyć (kesu): czynności odwrotne."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0016",
+      "to": "t1-w0017",
+      "why": "Dać (ageru) – dostać (morau): to samo przekazanie z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0143",
+      "to": "t1-w0142",
+      "why": "Pożyczyć komuś (kasu) – pożyczyć od kogoś (kariru): ta sama pożyczka z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0019",
+      "to": "t1-w0020",
+      "why": "Spać (neru) – wstać (okiru): czynności odwrotne."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0043",
+      "to": "t1-w0044",
+      "why": "Zacząć (hajimeru) – skończyć (owaru): początek i koniec tej samej czynności."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0026",
+      "to": "t1-w0027",
+      "why": "Wejść (hairu) – wyjść (deru): ruch w przeciwne strony."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0021",
+      "to": "t1-w0022",
+      "why": "Siedzieć (suwaru) – stać (tatsu): odwrotne pozycje ciała."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0004",
+      "to": "t1-w0005",
+      "why": "Iść (iku) – przyjść (kuru): ten sam ruch widziany z dwóch miejsc."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0004",
+      "to": "t1-w0025",
+      "why": "Iść (iku) – wrócić (kaeru): droga tam i z powrotem."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0123",
+      "to": "t1-w0124",
+      "why": "Zatrzymać się (tomaru) – ruszyć (ugoku): czynności odwrotne."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0126",
+      "to": "t1-w0125",
+      "why": "Wysłać (okuru) – otrzymać (ukeru): ta sama przesyłka z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0119",
+      "to": "t1-w0120",
+      "why": "Rzucić (nageru) – złapać (tsukamu): ten sam rzut z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0116",
+      "to": "t1-w0117",
+      "why": "Uciec (nigeru) – gonić (ou): ta sama pogoń z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0128",
+      "to": "t1-w0129",
+      "why": "Zapytać (tazuneru) – odpowiedzieć (kotaeru): dwie strony rozmowy."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0141",
+      "to": "t1-w0034",
+      "why": "Uczyć kogoś (oshieru) – uczyć się (narau): ta sama lekcja z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0110",
+      "to": "t1-w0111",
+      "why": "Budować (tsukuru) – niszczyć (kowasu): czynności odwrotne."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0263",
+      "to": "t1-w0264",
+      "why": "Mąż (otto) – żona (tsuma): to samo małżeństwo z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0274",
+      "to": "t1-w0275",
+      "why": "Senpai – kouhai: ta sama relacja starszeństwa z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0471",
+      "to": "t1-w0472",
+      "why": "Mistrz (shishou) – uczeń (deshi): ta sama relacja z dwóch stron."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0056",
+      "to": "t1-w0057",
+      "why": "Nauczyciel (sensei) – uczeń (gakusei): dwie strony lekcji."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0292",
+      "to": "t1-w0293",
+      "why": "Szef (joushi) – pracownik (shain): dwie strony tej samej podległości."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0585",
+      "to": "t1-w0586",
+      "why": "Wychodzący mówi ittekimasu, zostający odpowiada itterasshai."
+    },
+    {
+      "type": "converse",
+      "from": "t1-w0587",
+      "to": "t1-w0588",
+      "why": "Wracający mówi tadaima, domownik odpowiada okaerinasai."
+    },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0061", "why": "Je się (taberu) m.in.: jedzenie (tabemono)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0201", "why": "Je się (taberu) m.in.: ryż (gohan)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0202", "why": "Je się (taberu) m.in.: chleb (pan)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0203", "why": "Je się (taberu) m.in.: makaron (men)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0210", "why": "Je się (taberu) m.in.: sushi." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0211", "why": "Je się (taberu) m.in.: jajko (tamago)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0212", "why": "Je się (taberu) m.in.: warzywa (yasai)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0213", "why": "Je się (taberu) m.in.: owoce (kudamono)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0214", "why": "Je się (taberu) m.in.: jabłko (ringo)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0215", "why": "Je się (taberu) m.in.: pomidor (tomato)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0216", "why": "Je się (taberu) m.in.: marchew (ninjin)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0217", "why": "Je się (taberu) m.in.: cebula (tamanegi)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0246", "why": "Je się (taberu) m.in.: banan (banana)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0206", "why": "Je się (taberu) m.in.: kurczak (tori)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0207", "why": "Je się (taberu) m.in.: wołowina (gyuuniku)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0007",
+      "to": "t1-w0208",
+      "why": "Je się (taberu) m.in.: wieprzowina (butaniku)."
+    },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0209", "why": "Je się (taberu) m.in.: ryba (sakana)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0224", "why": "Je się (taberu) m.in.: ser (chiizu)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0229", "why": "Je się (taberu) m.in.: lody (aisukuriimu)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0230", "why": "Je się (taberu) m.in.: ciasto (keeki)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0007",
+      "to": "t1-w0231",
+      "why": "Je się (taberu) m.in.: czekolada (chokoreeto)."
+    },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0247", "why": "Je się (taberu) m.in.: tofu (toufu)." },
+    { "type": "acts-on", "from": "t1-w0007", "to": "t1-w0250", "why": "Je się (taberu) m.in.: ciasteczko (kukki)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0007",
+      "to": "t1-w0248",
+      "why": "Je się (taberu) m.in.: fastfood (faasutofuudo)."
+    },
+    { "type": "acts-on", "from": "t1-w0008", "to": "t1-w0062", "why": "Pije się (nomu) m.in.: woda (mizu)." },
+    { "type": "acts-on", "from": "t1-w0008", "to": "t1-w0223", "why": "Pije się (nomu) m.in.: mleko (gyuunyuu)." },
+    { "type": "acts-on", "from": "t1-w0008", "to": "t1-w0225", "why": "Pije się (nomu) m.in.: herbata (ocha)." },
+    { "type": "acts-on", "from": "t1-w0008", "to": "t1-w0226", "why": "Pije się (nomu) m.in.: kawa (koohii)." },
+    { "type": "acts-on", "from": "t1-w0008", "to": "t1-w0227", "why": "Pije się (nomu) m.in.: sok (juusu)." },
+    { "type": "acts-on", "from": "t1-w0008", "to": "t1-w0228", "why": "Pije się (nomu) m.in.: piwo (biiru)." },
+    { "type": "acts-on", "from": "t1-w0008", "to": "t1-w0249", "why": "Pije się (nomu) m.in.: sake (osake)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0008",
+      "to": "t1-w0204",
+      "why": "Po japońsku zupę się pije (nomu): zupa (suupu)."
+    },
+    {
+      "type": "acts-on",
+      "from": "t1-w0008",
+      "to": "t1-w0205",
+      "why": "Po japońsku zupę się pije (nomu): miso zupa (miso shiru)."
+    },
+    { "type": "acts-on", "from": "t1-w0014", "to": "t1-w0083", "why": "Czyta się (yomu) m.in.: książka (hon)." },
+    { "type": "acts-on", "from": "t1-w0014", "to": "t1-w0607", "why": "Czyta się (yomu) m.in.: manga." },
+    { "type": "acts-on", "from": "t1-w0013", "to": "t1-w0070", "why": "Pisze się (kaku) m.in.: imię (namae)." },
+    { "type": "acts-on", "from": "t1-w0013", "to": "t1-w0193", "why": "Pisze się (kaku) m.in.: adres (juusho)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0006",
+      "to": "t1-w0172",
+      "why": "Typowe dopełnienie miru (patrzeć, oglądać): telewizor (terebi)."
+    },
+    {
+      "type": "acts-on",
+      "from": "t1-w0006",
+      "to": "t1-w0606",
+      "why": "Typowe dopełnienie miru (patrzeć, oglądać): anime."
+    },
+    {
+      "type": "acts-on",
+      "from": "t1-w0006",
+      "to": "t1-w0098",
+      "why": "Typowe dopełnienie miru (patrzeć, oglądać): zdjęcie (shashin)."
+    },
+    {
+      "type": "acts-on",
+      "from": "t1-w0006",
+      "to": "t1-w0183",
+      "why": "Typowe dopełnienie miru (patrzeć, oglądać): lustro (kagami)."
+    },
+    {
+      "type": "acts-on",
+      "from": "t1-w0006",
+      "to": "t1-w0296",
+      "why": "Sen i marzenie po japońsku się „widzi”: yume wo miru."
+    },
+    { "type": "acts-on", "from": "t1-w0012", "to": "t1-w0085", "why": "Słyszy się (kiku) czyjś głos (koe)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0046",
+      "to": "t1-w0073",
+      "why": "Mówi się (hanasu) w jakimś języku, np. nihongo wo hanasu."
+    },
+    {
+      "type": "acts-on",
+      "from": "t1-w0035",
+      "to": "t1-w0073",
+      "why": "Uczy się (benkyou suru) np. japońskiego (nihongo)."
+    },
+    { "type": "acts-on", "from": "t1-w0028", "to": "t1-w0157", "why": "Otwiera się (akeru) m.in.: drzwi (doa)." },
+    { "type": "acts-on", "from": "t1-w0028", "to": "t1-w0158", "why": "Otwiera się (akeru) m.in.: okno (mado)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0028",
+      "to": "t1-w0173",
+      "why": "Otwiera się (akeru) m.in.: lodówka (reizouko)."
+    },
+    { "type": "acts-on", "from": "t1-w0028", "to": "t1-w0169", "why": "Otwiera się (akeru) m.in.: szafa (tansu)." },
+    { "type": "acts-on", "from": "t1-w0029", "to": "t1-w0157", "why": "Zamyka się (shimeru) m.in.: drzwi (doa)." },
+    { "type": "acts-on", "from": "t1-w0029", "to": "t1-w0158", "why": "Zamyka się (shimeru) m.in.: okno (mado)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0029",
+      "to": "t1-w0173",
+      "why": "Zamyka się (shimeru) m.in.: lodówka (reizouko)."
+    },
+    { "type": "acts-on", "from": "t1-w0029", "to": "t1-w0169", "why": "Zamyka się (shimeru) m.in.: szafa (tansu)." },
+    { "type": "acts-on", "from": "t1-w0030", "to": "t1-w0189", "why": "Włącza się (tsukeru) m.in.: prąd (denki)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0030",
+      "to": "t1-w0172",
+      "why": "Włącza się (tsukeru) m.in.: telewizor (terebi)."
+    },
+    { "type": "acts-on", "from": "t1-w0030", "to": "t1-w0165", "why": "Włącza się (tsukeru) m.in.: lampa (ranpu)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0030",
+      "to": "t1-w0194",
+      "why": "Włącza się (tsukeru) m.in.: klimatyzacja (eakon)."
+    },
+    {
+      "type": "acts-on",
+      "from": "t1-w0030",
+      "to": "t1-w0195",
+      "why": "Włącza się (tsukeru) m.in.: ogrzewanie (danbou)."
+    },
+    { "type": "acts-on", "from": "t1-w0030", "to": "t1-w0174", "why": "Włącza się (tsukeru) m.in.: kuchenka (konro)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0030",
+      "to": "t1-w0082",
+      "why": "Włącza się (tsukeru) m.in.: komputer (konpyuuta)."
+    },
+    { "type": "acts-on", "from": "t1-w0031", "to": "t1-w0189", "why": "Wyłącza się (kesu) m.in.: prąd (denki)." },
+    { "type": "acts-on", "from": "t1-w0031", "to": "t1-w0172", "why": "Wyłącza się (kesu) m.in.: telewizor (terebi)." },
+    { "type": "acts-on", "from": "t1-w0031", "to": "t1-w0165", "why": "Wyłącza się (kesu) m.in.: lampa (ranpu)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0031",
+      "to": "t1-w0194",
+      "why": "Wyłącza się (kesu) m.in.: klimatyzacja (eakon)."
+    },
+    {
+      "type": "acts-on",
+      "from": "t1-w0031",
+      "to": "t1-w0195",
+      "why": "Wyłącza się (kesu) m.in.: ogrzewanie (danbou)."
+    },
+    { "type": "acts-on", "from": "t1-w0031", "to": "t1-w0174", "why": "Wyłącza się (kesu) m.in.: kuchenka (konro)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0031",
+      "to": "t1-w0082",
+      "why": "Wyłącza się (kesu) m.in.: komputer (konpyuuta)."
+    },
+    { "type": "acts-on", "from": "t1-w0030", "to": "t1-w0200", "why": "Światło (akari) się zapala: akari wo tsukeru." },
+    { "type": "acts-on", "from": "t1-w0031", "to": "t1-w0200", "why": "Światło (akari) się gasi: akari wo kesu." },
+    { "type": "acts-on", "from": "t1-w0030", "to": "t1-w0093", "why": "Ogień (hi) się zapala: hi wo tsukeru." },
+    { "type": "acts-on", "from": "t1-w0031", "to": "t1-w0093", "why": "Ogień (hi) się gasi: hi wo kesu." },
+    { "type": "acts-on", "from": "t1-w0109", "to": "t1-w0087", "why": "Myje się (arau) m.in.: ręka (te)." },
+    { "type": "acts-on", "from": "t1-w0109", "to": "t1-w0099", "why": "Myje się (arau) m.in.: twarz (kao)." },
+    { "type": "acts-on", "from": "t1-w0109", "to": "t1-w0175", "why": "Myje się (arau) m.in.: talerz (osara)." },
+    { "type": "acts-on", "from": "t1-w0109", "to": "t1-w0176", "why": "Myje się (arau) m.in.: szklanka (koppu)." },
+    { "type": "acts-on", "from": "t1-w0021", "to": "t1-w0167", "why": "Siada się (suwaru) na krześle (isu)." },
+    { "type": "acts-on", "from": "t1-w0019", "to": "t1-w0168", "why": "Do spania (neru) służy: łóżko (beddo)." },
+    { "type": "acts-on", "from": "t1-w0019", "to": "t1-w0171", "why": "Do spania (neru) służy: kołdra (futon)." },
+    { "type": "acts-on", "from": "t1-w0026", "to": "t1-w0151", "why": "Wchodzi się (hairu) do pokoju (heya)." },
+    { "type": "acts-on", "from": "t1-w0027", "to": "t1-w0058", "why": "Wychodzi się (deru) z domu (ie)." },
+    { "type": "acts-on", "from": "t1-w0025", "to": "t1-w0058", "why": "Wraca się (kaeru) do domu (ie)." },
+    { "type": "acts-on", "from": "t1-w0003", "to": "t1-w0060", "why": "Pracę się „robi”: shigoto wo suru." },
+    { "type": "acts-on", "from": "t1-w0108", "to": "t1-w0151", "why": "Sprząta się (souji suru) pokój (heya)." },
+    { "type": "acts-on", "from": "t1-w0110", "to": "t1-w0058", "why": "Buduje się (tsukuru) m.in.: dom (ie)." },
+    {
+      "type": "acts-on",
+      "from": "t1-w0110",
+      "to": "t1-w0181",
+      "why": "Buduje się (tsukuru) m.in.: budynek (tatemono)."
+    },
+    { "type": "acts-on", "from": "t1-w0112", "to": "t1-w0477", "why": "Walczy się (tatakau) z wrogiem (teki)." },
+    { "type": "acts-on", "from": "t1-w0113", "to": "t1-w0271", "why": "Obietnicy się dotrzymuje: yakusoku wo mamoru." },
+    { "type": "category", "from": "t1-w0214", "to": "t1-w0213", "why": "Jabłko (ringo) – owoc." },
+    { "type": "category", "from": "t1-w0246", "to": "t1-w0213", "why": "Banan (banana) – owoc." },
+    { "type": "category", "from": "t1-w0215", "to": "t1-w0212", "why": "Pomidor (tomato) – warzywo." },
+    { "type": "category", "from": "t1-w0216", "to": "t1-w0212", "why": "Marchew (ninjin) – warzywo." },
+    { "type": "category", "from": "t1-w0217", "to": "t1-w0212", "why": "Cebula (tamanegi) – warzywo." },
+    { "type": "category", "from": "t1-w0245", "to": "t1-w0212", "why": "Czosnek (ninniku) – warzywo." },
+    { "type": "category", "from": "t1-w0201", "to": "t1-w0061", "why": "Ryż (gohan) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0202", "to": "t1-w0061", "why": "Chleb (pan) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0203", "to": "t1-w0061", "why": "Makaron (men) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0204", "to": "t1-w0061", "why": "Zupa (suupu) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0205", "to": "t1-w0061", "why": "Miso zupa (miso shiru) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0210", "to": "t1-w0061", "why": "Sushi – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0211", "to": "t1-w0061", "why": "Jajko (tamago) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0212", "to": "t1-w0061", "why": "Warzywa (yasai) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0213", "to": "t1-w0061", "why": "Owoce (kudamono) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0247", "to": "t1-w0061", "why": "Tofu (toufu) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0224", "to": "t1-w0061", "why": "Ser (chiizu) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0206", "to": "t1-w0061", "why": "Kurczak (tori) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0207", "to": "t1-w0061", "why": "Wołowina (gyuuniku) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0208", "to": "t1-w0061", "why": "Wieprzowina (butaniku) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0209", "to": "t1-w0061", "why": "Ryba (sakana) – rodzaj jedzenia." },
+    { "type": "category", "from": "t1-w0228", "to": "t1-w0249", "why": "Piwo (biiru) – napój alkoholowy." },
+    { "type": "category", "from": "t1-w0376", "to": "t1-w0375", "why": "Pies (inu) – zwierzę." },
+    { "type": "category", "from": "t1-w0377", "to": "t1-w0375", "why": "Kot (neko) – zwierzę." },
+    { "type": "category", "from": "t1-w0378", "to": "t1-w0375", "why": "Ptak (tori) – zwierzę." },
+    { "type": "category", "from": "t1-w0379", "to": "t1-w0375", "why": "Koń (uma) – zwierzę." },
+    { "type": "category", "from": "t1-w0380", "to": "t1-w0375", "why": "Niedźwiedź (kuma) – zwierzę." },
+    { "type": "category", "from": "t1-w0381", "to": "t1-w0375", "why": "Tygrys (tora) – zwierzę." },
+    { "type": "category", "from": "t1-w0382", "to": "t1-w0375", "why": "Wąż (hebi) – zwierzę." },
+    { "type": "category", "from": "t1-w0395", "to": "t1-w0375", "why": "Owad (konchuu) – zwierzę." },
+    { "type": "category", "from": "t1-w0399", "to": "t1-w0375", "why": "Ryba (sakana) – zwierzę." },
+    { "type": "category", "from": "t1-w0384", "to": "t1-w0383", "why": "Trawa (kusa) – roślina." },
+    { "type": "category", "from": "t1-w0095", "to": "t1-w0383", "why": "Kwiat (hana) – roślina." },
+    { "type": "category", "from": "t1-w0100", "to": "t1-w0383", "why": "Drzewo (ki) – roślina." },
+    { "type": "category", "from": "t1-w0352", "to": "t1-w0351", "why": "Słoneczna pogoda (hare) – rodzaj pogody." },
+    { "type": "category", "from": "t1-w0353", "to": "t1-w0351", "why": "Pochmurna pogoda (kumori) – rodzaj pogody." },
+    { "type": "category", "from": "t1-w0097", "to": "t1-w0351", "why": "Deszcz (ame) – rodzaj pogody." },
+    { "type": "category", "from": "t1-w0355", "to": "t1-w0351", "why": "Śnieg (yuki) – rodzaj pogody." },
+    { "type": "category", "from": "t1-w0356", "to": "t1-w0351", "why": "Burza (arashi) – rodzaj pogody." },
+    { "type": "category", "from": "t1-w0359", "to": "t1-w0351", "why": "Mgła (kiri) – rodzaj pogody." },
+    { "type": "category", "from": "t1-w0392", "to": "t1-w0351", "why": "Grad (arare) – rodzaj pogody." },
+    { "type": "category", "from": "t1-w0357", "to": "t1-w0351", "why": "Piorun (kaminari) – zjawisko pogodowe." },
+    { "type": "category", "from": "t1-w0096", "to": "t1-w0351", "why": "Wiatr (kaze) – zjawisko pogodowe." },
+    { "type": "category", "from": "t1-w0398", "to": "t1-w0096", "why": "Silny wiatr (boufuu) – rodzaj wiatru." },
+    { "type": "category", "from": "t1-w0267", "to": "t1-w0290", "why": "Wujek (oji) – krewny." },
+    { "type": "category", "from": "t1-w0268", "to": "t1-w0290", "why": "Ciocia (oba) – krewny." },
+    { "type": "category", "from": "t1-w0053", "to": "t1-w0051", "why": "Mężczyzna (otoko) – człowiek." },
+    { "type": "category", "from": "t1-w0052", "to": "t1-w0051", "why": "Kobieta (onna) – człowiek." },
+    { "type": "category", "from": "t1-w0054", "to": "t1-w0051", "why": "Dziecko (kodomo) – człowiek." },
+    { "type": "category", "from": "t1-w0284", "to": "t1-w0051", "why": "Dorosły (otona) – człowiek." },
+    { "type": "category", "from": "t1-w0282", "to": "t1-w0054", "why": "Chłopiec (otokonoko) – dziecko." },
+    { "type": "category", "from": "t1-w0283", "to": "t1-w0054", "why": "Dziewczynka (onnanoko) – dziecko." },
+    { "type": "category", "from": "t1-w0281", "to": "t1-w0054", "why": "Niemowlę (akachan) – dziecko." },
+    { "type": "category", "from": "t1-w0058", "to": "t1-w0181", "why": "Dom (ie) – rodzaj budynku." },
+    { "type": "category", "from": "t1-w0059", "to": "t1-w0181", "why": "Szkoła (gakkou) – rodzaj budynku." },
+    { "type": "category", "from": "t1-w0076", "to": "t1-w0181", "why": "Sklep (mise) – rodzaj budynku." },
+    { "type": "category", "from": "t1-w0073", "to": "t1-w0071", "why": "Japoński (nihongo) – jeden z języków." },
+    { "type": "category", "from": "t1-w0072", "to": "t1-w0074", "why": "Japonia (nihon) – kraj." },
+    { "type": "category", "from": "t1-w0455", "to": "t1-w0462", "why": "Wojownik (senshi) – klasa postaci." },
+    { "type": "category", "from": "t1-w0457", "to": "t1-w0462", "why": "Rycerz (kishi) – klasa postaci." },
+    { "type": "category", "from": "t1-w0280", "to": "t1-w0462", "why": "Mag (mahou tsukai) – klasa postaci." },
+    { "type": "category", "from": "t1-w0276", "to": "t1-w0462", "why": "Bohater (yuusha) – klasa postaci." },
+    { "type": "category", "from": "t1-w0487", "to": "t1-w0462", "why": "Ninja – klasa postaci." },
+    { "type": "category", "from": "t1-w0488", "to": "t1-w0462", "why": "Samuraj (samurai) – klasa postaci." },
+    { "type": "category", "from": "t1-w0279", "to": "t1-w0468", "why": "Smok (ryuu) – rodzaj potwora." },
+    { "type": "category", "from": "t1-w0453", "to": "t1-w0277", "why": "Król demonów (maou) – demon." },
+    { "type": "category", "from": "t1-w0489", "to": "t1-w0465", "why": "Katana – rodzaj miecza." },
+    {
+      "type": "category",
+      "from": "t1-w0476",
+      "to": "t1-w0479",
+      "why": "Ostateczna technika (hissatsu waza) – rodzaj ataku."
+    },
+    { "type": "category", "from": "t1-w0298", "to": "t1-w0269", "why": "Pierwsza miłość (hatsukoi) – rodzaj miłości." },
+    {
+      "type": "category",
+      "from": "t1-w0519",
+      "to": "t1-w0269",
+      "why": "Miłość nieodwzajemniona (kataomoi) – rodzaj miłości."
+    },
+    {
+      "type": "category",
+      "from": "t1-w0520",
+      "to": "t1-w0269",
+      "why": "Wzajemna miłość (soushi souai) – rodzaj miłości."
+    },
+    { "type": "part-of", "from": "t1-w0252", "to": "t1-w0254", "why": "Ojciec (chichi) – jedno z rodziców." },
+    { "type": "part-of", "from": "t1-w0253", "to": "t1-w0254", "why": "Matka (haha) – jedno z rodziców." },
+    { "type": "part-of", "from": "t1-w0252", "to": "t1-w0251", "why": "Ojciec (chichi) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0253", "to": "t1-w0251", "why": "Matka (haha) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0255", "to": "t1-w0251", "why": "Starszy brat (ani) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0256", "to": "t1-w0251", "why": "Młodszy brat (otouto) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0257", "to": "t1-w0251", "why": "Starsza siostra (ane) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0258", "to": "t1-w0251", "why": "Młodsza siostra (imouto) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0259", "to": "t1-w0251", "why": "Dziadek (sofu) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0260", "to": "t1-w0251", "why": "Babcia (sobo) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0261", "to": "t1-w0251", "why": "Syn (musuko) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0262", "to": "t1-w0251", "why": "Córka (musume) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0263", "to": "t1-w0251", "why": "Mąż (otto) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0264", "to": "t1-w0251", "why": "Żona (tsuma) – członek rodziny." },
+    { "type": "part-of", "from": "t1-w0265", "to": "t1-w0299", "why": "Chłopak (kareshi) – połowa pary." },
+    { "type": "part-of", "from": "t1-w0266", "to": "t1-w0299", "why": "Dziewczyna (kanojo) – połowa pary." },
+    { "type": "part-of", "from": "t1-w0151", "to": "t1-w0058", "why": "Pokój (heya) – część domu." },
+    { "type": "part-of", "from": "t1-w0152", "to": "t1-w0058", "why": "Kuchnia (daidokoro) – część domu." },
+    { "type": "part-of", "from": "t1-w0153", "to": "t1-w0058", "why": "Łazienka (ofuro) – część domu." },
+    { "type": "part-of", "from": "t1-w0154", "to": "t1-w0058", "why": "Toaleta (toire) – część domu." },
+    { "type": "part-of", "from": "t1-w0155", "to": "t1-w0058", "why": "Sypialnia (shinshitsu) – część domu." },
+    { "type": "part-of", "from": "t1-w0156", "to": "t1-w0058", "why": "Salon (ima) – część domu." },
+    { "type": "part-of", "from": "t1-w0163", "to": "t1-w0058", "why": "Ogród (niwa) – część domu." },
+    { "type": "part-of", "from": "t1-w0157", "to": "t1-w0151", "why": "Drzwi (doa) – część pokoju." },
+    { "type": "part-of", "from": "t1-w0158", "to": "t1-w0151", "why": "Okno (mado) – część pokoju." },
+    { "type": "part-of", "from": "t1-w0159", "to": "t1-w0151", "why": "Podłoga (yuka) – część pokoju." },
+    { "type": "part-of", "from": "t1-w0160", "to": "t1-w0151", "why": "Sufit (tenjou) – część pokoju." },
+    { "type": "part-of", "from": "t1-w0161", "to": "t1-w0151", "why": "Ściana (kabe) – część pokoju." },
+    { "type": "part-of", "from": "t1-w0162", "to": "t1-w0181", "why": "Schody (kaidan) – część budynku." },
+    { "type": "part-of", "from": "t1-w0182", "to": "t1-w0181", "why": "Winda (erebeetaa) – część budynku." },
+    { "type": "part-of", "from": "t1-w0197", "to": "t1-w0181", "why": "Piętro (kai) – część budynku." },
+    { "type": "part-of", "from": "t1-w0191", "to": "t1-w0157", "why": "Zamek (jou) – część drzwi." },
+    { "type": "part-of", "from": "t1-w0086", "to": "t1-w0099", "why": "Oko (me) – część twarzy." },
+    { "type": "part-of", "from": "t1-w0099", "to": "t1-w0088", "why": "Twarz (kao) – część głowy." },
+    { "type": "part-of", "from": "t1-w0301", "to": "t1-w0302", "why": "Sekunda (byou) – część minuty." },
+    { "type": "part-of", "from": "t1-w0302", "to": "t1-w0303", "why": "Minuta (fun) – część godziny." },
+    { "type": "part-of", "from": "t1-w0303", "to": "t1-w0065", "why": "Godzina (jikan) – część dnia." },
+    { "type": "part-of", "from": "t1-w0385", "to": "t1-w0100", "why": "Liść (ha) – część drzewa." },
+    { "type": "part-of", "from": "t1-w0396", "to": "t1-w0100", "why": "Korzeń (ne) – część drzewa." },
+    {
+      "type": "part-of",
+      "from": "t1-w0386",
+      "to": "t1-w0383",
+      "why": "Nasienie (tane) – część rośliny, z której wyrasta nowa."
+    },
+    { "type": "part-of", "from": "t1-w0100", "to": "t1-w0365", "why": "Drzewa (ki) tworzą las (mori)." },
+    { "type": "part-of", "from": "t1-w0611", "to": "t1-w0606", "why": "Opening – część odcinka anime." },
+    { "type": "part-of", "from": "t1-w0612", "to": "t1-w0606", "why": "Ending – część odcinka anime." },
+    { "type": "part-of", "from": "t1-w0201", "to": "t1-w0210", "why": "Ryż (gohan) – składnik sushi." },
+    { "type": "part-of", "from": "t1-w0209", "to": "t1-w0210", "why": "Ryba (sakana) – składnik sushi." },
+    { "type": "part-of", "from": "t1-w0243", "to": "t1-w0202", "why": "Mąka (komugiko) – składnik chleba." },
+    { "type": "located-in", "from": "t1-w0173", "to": "t1-w0152", "why": "Lodówka (reizouko) – zwykle w kuchni." },
+    { "type": "located-in", "from": "t1-w0174", "to": "t1-w0152", "why": "Kuchenka (konro) – zwykle w kuchni." },
+    { "type": "located-in", "from": "t1-w0175", "to": "t1-w0152", "why": "Talerz (osara) – zwykle w kuchni." },
+    { "type": "located-in", "from": "t1-w0176", "to": "t1-w0152", "why": "Szklanka (koppu) – zwykle w kuchni." },
+    { "type": "located-in", "from": "t1-w0177", "to": "t1-w0152", "why": "Nóż (houcho) – zwykle w kuchni." },
+    { "type": "located-in", "from": "t1-w0178", "to": "t1-w0152", "why": "Łyżka (supuun) – zwykle w kuchni." },
+    { "type": "located-in", "from": "t1-w0179", "to": "t1-w0152", "why": "Widelec (fooku) – zwykle w kuchni." },
+    { "type": "located-in", "from": "t1-w0180", "to": "t1-w0152", "why": "Pałeczki (ohashi) – zwykle w kuchni." },
+    { "type": "located-in", "from": "t1-w0168", "to": "t1-w0155", "why": "Łóżko (beddo) – zwykle w sypialni." },
+    { "type": "located-in", "from": "t1-w0170", "to": "t1-w0155", "why": "Poduszka (makura) – zwykle w sypialni." },
+    { "type": "located-in", "from": "t1-w0171", "to": "t1-w0155", "why": "Kołdra (futon) – zwykle w sypialni." },
+    { "type": "located-in", "from": "t1-w0169", "to": "t1-w0155", "why": "Szafa (tansu) – zwykle w sypialni." },
+    { "type": "located-in", "from": "t1-w0172", "to": "t1-w0156", "why": "Telewizor (terebi) – zwykle w salonie." },
+    { "type": "located-in", "from": "t1-w0183", "to": "t1-w0153", "why": "Lustro (kagami) – zwykle w łazience." },
+    { "type": "located-in", "from": "t1-w0184", "to": "t1-w0153", "why": "Ręcznik (taoru) – zwykle w łazience." },
+    { "type": "located-in", "from": "t1-w0185", "to": "t1-w0153", "why": "Mydło (sekken) – zwykle w łazience." },
+    {
+      "type": "located-in",
+      "from": "t1-w0186",
+      "to": "t1-w0153",
+      "why": "Szczoteczka (haburashi) – zwykle w łazience."
+    },
+    { "type": "located-in", "from": "t1-w0187", "to": "t1-w0153", "why": "Prysznic (shawaa) – zwykle w łazience." },
+    { "type": "located-in", "from": "t1-w0223", "to": "t1-w0173", "why": "Mleko (gyuunyuu) – trzyma się w lodówce." },
+    { "type": "located-in", "from": "t1-w0211", "to": "t1-w0173", "why": "Jajko (tamago) – trzyma się w lodówce." },
+    { "type": "located-in", "from": "t1-w0222", "to": "t1-w0173", "why": "Masło (bataa) – trzyma się w lodówce." },
+    { "type": "located-in", "from": "t1-w0078", "to": "t1-w0196", "why": "Samochód (kuruma) stoi na parkingu." },
+    { "type": "located-in", "from": "t1-w0079", "to": "t1-w0080", "why": "Pociąg (densha) zatrzymuje się na stacji." },
+    { "type": "located-in", "from": "t1-w0056", "to": "t1-w0059", "why": "Nauczyciel (sensei) – zwykle w szkole." },
+    { "type": "located-in", "from": "t1-w0057", "to": "t1-w0059", "why": "Uczeń (gakusei) – zwykle w szkole." },
+    { "type": "located-in", "from": "t1-w0399", "to": "t1-w0091", "why": "Ryba (sakana) żyje w wodzie: morze (umi)." },
+    { "type": "located-in", "from": "t1-w0399", "to": "t1-w0361", "why": "Ryba (sakana) żyje w wodzie: rzeka (kawa)." },
+    { "type": "located-in", "from": "t1-w0380", "to": "t1-w0365", "why": "Niedźwiedź (kuma) żyje w lesie." },
+    { "type": "located-in", "from": "t1-w0378", "to": "t1-w0089", "why": "Ptak (tori) – widać na niebie." },
+    { "type": "located-in", "from": "t1-w0372", "to": "t1-w0089", "why": "Gwiazda (hoshi) – widać na niebie." },
+    { "type": "located-in", "from": "t1-w0373", "to": "t1-w0089", "why": "Księżyc (tsuki) – widać na niebie." },
+    { "type": "located-in", "from": "t1-w0090", "to": "t1-w0089", "why": "Słońce (taiyou) – widać na niebie." },
+    { "type": "located-in", "from": "t1-w0394", "to": "t1-w0374", "why": "Planeta (wakusei) – we wszechświecie." },
+    { "type": "located-in", "from": "t1-w0384", "to": "t1-w0366", "why": "Trawa (kusa) rośnie na polu." },
+    { "type": "located-in", "from": "t1-w0371", "to": "t1-w0367", "why": "Piasek (suna) leży na plaży." },
+    { "type": "located-in", "from": "t1-w0368", "to": "t1-w0091", "why": "Wyspa (shima) leży na morzu." },
+    { "type": "located-in", "from": "t1-w0468", "to": "t1-w0469", "why": "Potwór (monsutaa) – czeka w lochu." },
+    { "type": "located-in", "from": "t1-w0470", "to": "t1-w0469", "why": "Boss (bosu) – czeka w lochu." },
+    { "type": "located-in", "from": "t1-w0233", "to": "t1-w0232", "why": "Menu (menyu) dostaje się w restauracji." },
+    { "type": "sequence", "from": "t1-w0326", "to": "t1-w0327", "why": "Kolejne liczby: po ichi następuje ni." },
+    { "type": "sequence", "from": "t1-w0327", "to": "t1-w0328", "why": "Kolejne liczby: po ni następuje san." },
+    { "type": "sequence", "from": "t1-w0328", "to": "t1-w0329", "why": "Kolejne liczby: po san następuje yon." },
+    { "type": "sequence", "from": "t1-w0329", "to": "t1-w0330", "why": "Kolejne liczby: po yon następuje go." },
+    { "type": "sequence", "from": "t1-w0330", "to": "t1-w0331", "why": "Kolejne liczby: po go następuje roku." },
+    { "type": "sequence", "from": "t1-w0331", "to": "t1-w0332", "why": "Kolejne liczby: po roku następuje nana." },
+    { "type": "sequence", "from": "t1-w0332", "to": "t1-w0333", "why": "Kolejne liczby: po nana następuje hachi." },
+    { "type": "sequence", "from": "t1-w0333", "to": "t1-w0334", "why": "Kolejne liczby: po hachi następuje kyuu." },
+    { "type": "sequence", "from": "t1-w0334", "to": "t1-w0335", "why": "Kolejne liczby: po kyuu następuje juu." },
+    {
+      "type": "sequence",
+      "from": "t1-w0335",
+      "to": "t1-w0336",
+      "why": "Kolejne rzędy wielkości: po juu następuje hyaku."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0336",
+      "to": "t1-w0337",
+      "why": "Kolejne rzędy wielkości: po hyaku następuje sen."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0337",
+      "to": "t1-w0338",
+      "why": "Kolejne rzędy wielkości: po sen następuje man."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0339",
+      "to": "t1-w0340",
+      "why": "Kolejne dni tygodnia: po getsu youbi następuje ka youbi."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0340",
+      "to": "t1-w0341",
+      "why": "Kolejne dni tygodnia: po ka youbi następuje sui youbi."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0341",
+      "to": "t1-w0342",
+      "why": "Kolejne dni tygodnia: po sui youbi następuje moku youbi."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0342",
+      "to": "t1-w0343",
+      "why": "Kolejne dni tygodnia: po moku youbi następuje kin youbi."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0343",
+      "to": "t1-w0344",
+      "why": "Kolejne dni tygodnia: po kin youbi następuje do youbi."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0344",
+      "to": "t1-w0345",
+      "why": "Kolejne dni tygodnia: po do youbi następuje nichi youbi."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0346",
+      "to": "t1-w0347",
+      "why": "Kolejne miesiące: po ichigatsu następuje nigatsu."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0347",
+      "to": "t1-w0348",
+      "why": "Kolejne miesiące: po nigatsu następuje sangatsu."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0348",
+      "to": "t1-w0349",
+      "why": "Kolejne miesiące: po sangatsu następuje shigatsu."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0349",
+      "to": "t1-w0350",
+      "why": "Kolejne miesiące: po shigatsu następuje gogatsu."
+    },
+    { "type": "sequence", "from": "t1-w0387", "to": "t1-w0388", "why": "Kolejne pory roku: po haru następuje natsu." },
+    { "type": "sequence", "from": "t1-w0388", "to": "t1-w0389", "why": "Kolejne pory roku: po natsu następuje aki." },
+    { "type": "sequence", "from": "t1-w0389", "to": "t1-w0390", "why": "Kolejne pory roku: po aki następuje fuyu." },
+    { "type": "sequence", "from": "t1-w0304", "to": "t1-w0305", "why": "Kolejne pory dnia: po asa następuje hiru." },
+    { "type": "sequence", "from": "t1-w0305", "to": "t1-w0306", "why": "Kolejne pory dnia: po hiru następuje yoru." },
+    { "type": "sequence", "from": "t1-w0309", "to": "t1-w0307", "why": "Kolejne dni: po kinou następuje kyou." },
+    { "type": "sequence", "from": "t1-w0307", "to": "t1-w0308", "why": "Kolejne dni: po kyou następuje ashita." },
+    { "type": "sequence", "from": "t1-w0308", "to": "t1-w0310", "why": "Kolejne dni: po ashita następuje asatte." },
+    {
+      "type": "sequence",
+      "from": "t1-w0313",
+      "to": "t1-w0311",
+      "why": "Kolejne tygodnie: po senshu następuje konshu."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0311",
+      "to": "t1-w0312",
+      "why": "Kolejne tygodnie: po konshu następuje raishuu."
+    },
+    { "type": "sequence", "from": "t1-w0317", "to": "t1-w0315", "why": "Kolejne lata: po kyonen następuje kotoshi." },
+    { "type": "sequence", "from": "t1-w0315", "to": "t1-w0316", "why": "Kolejne lata: po kotoshi następuje rainen." },
+    {
+      "type": "sequence",
+      "from": "t1-w0538",
+      "to": "t1-w0537",
+      "why": "Powitania według pory dnia: po ohayou przychodzi czas na konnichiwa."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0537",
+      "to": "t1-w0539",
+      "why": "Powitania według pory dnia: po konnichiwa przychodzi czas na konbanwa."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0539",
+      "to": "t1-w0540",
+      "why": "Powitania według pory dnia: po konbanwa przychodzi czas na oyasumi."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0281",
+      "to": "t1-w0054",
+      "why": "Kolejne etapy życia: po akachan następuje kodomo."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0054",
+      "to": "t1-w0291",
+      "why": "Kolejne etapy życia: po kodomo następuje wakamono."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0291",
+      "to": "t1-w0284",
+      "why": "Kolejne etapy życia: po wakamono następuje otona."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0583",
+      "to": "t1-w0584",
+      "why": "Itadakimasu mówi się przed jedzeniem, gochisousama po nim."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0585",
+      "to": "t1-w0587",
+      "why": "Ittekimasu mówi się przy wyjściu, tadaima po powrocie."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0581",
+      "to": "t1-w0582",
+      "why": "Przedstawianie się zaczyna hajimemashite, a kończy (douzo) yoroshiku."
+    },
+    {
+      "type": "sequence",
+      "from": "t1-w0234",
+      "to": "t1-w0235",
+      "why": "W restauracji najpierw zamówienie (chuumon), na końcu rachunek (okaikei)."
+    },
+    { "type": "describes", "from": "t1-w0236", "to": "t1-w0061", "why": "Smaczny (oishii) mówi się o jedzeniu." },
+    { "type": "describes", "from": "t1-w0237", "to": "t1-w0061", "why": "Niedobry (mazui) mówi się o jedzeniu." },
+    {
+      "type": "describes",
+      "from": "t1-w0238",
+      "to": "t1-w0231",
+      "why": "Słodki (amai) często opisuje: czekolada (chokoreeto)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0238",
+      "to": "t1-w0230",
+      "why": "Słodki (amai) często opisuje: ciasto (keeki)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0238",
+      "to": "t1-w0218",
+      "why": "Słodki (amai) często opisuje: cukier (satou)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0239",
+      "to": "t1-w0220",
+      "why": "Pikantny (karai) często opisuje pieprz (koshou)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0240",
+      "to": "t1-w0204",
+      "why": "Gorący (atsui) często opisuje: zupa (suupu)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0240",
+      "to": "t1-w0225",
+      "why": "Gorący (atsui) często opisuje: herbata (ocha)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0240",
+      "to": "t1-w0388",
+      "why": "Gorący (atsui) często opisuje: lato (natsu)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0241",
+      "to": "t1-w0062",
+      "why": "Zimny w dotyku (tsumetai) często opisuje: woda (mizu)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0241",
+      "to": "t1-w0229",
+      "why": "Zimny w dotyku (tsumetai) często opisuje: lody (aisukuriimu)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0241",
+      "to": "t1-w0228",
+      "why": "Zimny w dotyku (tsumetai) często opisuje: piwo (biiru)."
+    },
+    { "type": "describes", "from": "t1-w0415", "to": "t1-w0390", "why": "Zimny (samui) często opisuje zimę (fuyu)." },
+    {
+      "type": "describes",
+      "from": "t1-w0414",
+      "to": "t1-w0387",
+      "why": "Ciepły (atatakai) często opisuje wiosnę (haru)."
+    },
+    { "type": "describes", "from": "t1-w0405", "to": "t1-w0092", "why": "Wysoki (takai) często opisuje: góra (yama)." },
+    {
+      "type": "describes",
+      "from": "t1-w0405",
+      "to": "t1-w0181",
+      "why": "Wysoki (takai) często opisuje: budynek (tatemono)."
+    },
+    { "type": "describes", "from": "t1-w0403", "to": "t1-w0361", "why": "Długi (nagai) często opisuje rzekę (kawa)." },
+    {
+      "type": "describes",
+      "from": "t1-w0401",
+      "to": "t1-w0380",
+      "why": "Duży (ookii) często opisuje niedźwiedzia (kuma)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0402",
+      "to": "t1-w0281",
+      "why": "Mały (chiisai) często opisuje: niemowlę (akachan)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0402",
+      "to": "t1-w0395",
+      "why": "Mały (chiisai) często opisuje: owad (konchuu)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0410",
+      "to": "t1-w0079",
+      "why": "Szybki (hayai) często opisuje: pociąg (densha)."
+    },
+    { "type": "describes", "from": "t1-w0410", "to": "t1-w0379", "why": "Szybki (hayai) często opisuje: koń (uma)." },
+    {
+      "type": "describes",
+      "from": "t1-w0412",
+      "to": "t1-w0096",
+      "why": "Silny (tsuyoi) często opisuje: wiatr (kaze)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0412",
+      "to": "t1-w0455",
+      "why": "Silny (tsuyoi) często opisuje: wojownik (senshi)."
+    },
+    { "type": "describes", "from": "t1-w0418", "to": "t1-w0377", "why": "Uroczy (kawaii) często opisuje: kot (neko)." },
+    {
+      "type": "describes",
+      "from": "t1-w0418",
+      "to": "t1-w0281",
+      "why": "Uroczy (kawaii) często opisuje: niemowlę (akachan)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0417",
+      "to": "t1-w0095",
+      "why": "Piękny (utsukushii) często opisuje kwiat (hana)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0450",
+      "to": "t1-w0095",
+      "why": "Piękny (kirei na) często opisuje: kwiat (hana)."
+    },
+    { "type": "describes", "from": "t1-w0450", "to": "t1-w0086", "why": "Piękny (kirei na) często opisuje: oko (me)." },
+    {
+      "type": "describes",
+      "from": "t1-w0427",
+      "to": "t1-w0365",
+      "why": "Spokojny (shizuka na) często opisuje: las (mori)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0427",
+      "to": "t1-w0066",
+      "why": "Spokojny (shizuka na) często opisuje: noc (yoru)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0434",
+      "to": "t1-w0468",
+      "why": "Niebezpieczny (kiken na) często opisuje: potwór (monsutaa)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0434",
+      "to": "t1-w0356",
+      "why": "Niebezpieczny (kiken na) często opisuje: burza (arashi)."
+    },
+    { "type": "describes", "from": "t1-w0421", "to": "t1-w0606", "why": "Ciekawy (omoshiroi) często opisuje: anime." },
+    { "type": "describes", "from": "t1-w0421", "to": "t1-w0607", "why": "Ciekawy (omoshiroi) często opisuje: manga." },
+    {
+      "type": "describes",
+      "from": "t1-w0421",
+      "to": "t1-w0083",
+      "why": "Ciekawy (omoshiroi) często opisuje: książka (hon)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0423",
+      "to": "t1-w0073",
+      "why": "Trudny (muzukashii) to częste określenie japońskiego (nihongo) w ustach uczących się."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0432",
+      "to": "t1-w0251",
+      "why": "Ważny (taisetsu na) często opisuje: rodzina (kazoku)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0432",
+      "to": "t1-w0055",
+      "why": "Ważny (taisetsu na) często opisuje: przyjaciel (tomodachi)."
+    },
+    {
+      "type": "describes",
+      "from": "t1-w0432",
+      "to": "t1-w0051",
+      "why": "Ważny (taisetsu na) często opisuje: człowiek (hito)."
+    },
+    { "type": "used-with", "from": "t1-w0180", "to": "t1-w0201", "why": "Pałeczkami (ohashi) je się ryż (gohan)." },
+    { "type": "used-with", "from": "t1-w0178", "to": "t1-w0204", "why": "Łyżką (supuun) je się zupę (suupu)." },
+    { "type": "used-with", "from": "t1-w0176", "to": "t1-w0062", "why": "Ze szklanki (koppu) pije się wodę (mizu)." },
+    { "type": "used-with", "from": "t1-w0164", "to": "t1-w0157", "why": "Kluczem (kagi) otwiera się drzwi (doa)." },
+    { "type": "used-with", "from": "t1-w0164", "to": "t1-w0191", "why": "Klucz (kagi) pasuje do zamka (jou)." },
+    { "type": "used-with", "from": "t1-w0167", "to": "t1-w0166", "why": "Krzesło (isu) stoi przy stole (teburu)." },
+    { "type": "used-with", "from": "t1-w0170", "to": "t1-w0168", "why": "Poduszka (makura) leży na łóżku (beddo)." },
+    { "type": "used-with", "from": "t1-w0171", "to": "t1-w0168", "why": "Kołdra (futon) leży na łóżku (beddo)." },
+    { "type": "used-with", "from": "t1-w0221", "to": "t1-w0210", "why": "Sushi macza się w sosie sojowym (shouyu)." },
+    { "type": "used-with", "from": "t1-w0222", "to": "t1-w0202", "why": "Masłem (bataa) smaruje się chleb (pan)." },
+    {
+      "type": "used-with",
+      "from": "t1-w0219",
+      "to": "t1-w0220",
+      "why": "Sól (shio) i pieprz (koshou) stoją razem na stole."
+    },
+    {
+      "type": "used-with",
+      "from": "t1-w0233",
+      "to": "t1-w0234",
+      "why": "Zamówienie (chuumon) składa się z menu (menyu)."
+    },
+    {
+      "type": "used-with",
+      "from": "t1-w0081",
+      "to": "t1-w0589",
+      "why": "Moshi moshi mówi się, odbierając telefon (denwa)."
+    },
+    {
+      "type": "used-with",
+      "from": "t1-w0070",
+      "to": "t1-w0288",
+      "why": "Imię (namae) i nazwisko (myouji) podaje się razem."
+    },
+    { "type": "used-with", "from": "t1-w0199", "to": "t1-w0062", "why": "Z wodociągu (suidou) płynie woda (mizu)." },
+    { "type": "used-with", "from": "t1-w0165", "to": "t1-w0200", "why": "Lampa (ranpu) daje światło (akari)." },
+    {
+      "type": "used-with",
+      "from": "t1-w0465",
+      "to": "t1-w0466",
+      "why": "Miecz (ken) i tarcza (tate) to komplet wojownika."
+    },
+    { "type": "used-with", "from": "t1-w0489", "to": "t1-w0488", "why": "Katana to broń samuraja." },
+    {
+      "type": "used-with",
+      "from": "t1-w0459",
+      "to": "t1-w0280",
+      "why": "Mag (mahou tsukai) posługuje się magią (mahou)."
+    },
+    { "type": "used-with", "from": "t1-w0109", "to": "t1-w0185", "why": "Myje się (arau) mydłem (sekken)." },
+    { "type": "used-with", "from": "t1-w0538", "to": "t1-w0304", "why": "Ohayou mówi się rano (asa)." },
+    { "type": "used-with", "from": "t1-w0539", "to": "t1-w0306", "why": "Konbanwa mówi się wieczorem (yoru)." },
+    { "type": "used-with", "from": "t1-w0540", "to": "t1-w0019", "why": "Oyasumi mówi się przed snem (neru)." },
+    {
+      "type": "used-with",
+      "from": "t1-w0583",
+      "to": "t1-w0007",
+      "why": "Itadakimasu mówi się, zanim zacznie się jeść (taberu)."
+    },
+    {
+      "type": "used-with",
+      "from": "t1-w0585",
+      "to": "t1-w0027",
+      "why": "Ittekimasu mówi się, wychodząc (deru) z domu."
+    },
+    {
+      "type": "used-with",
+      "from": "t1-w0587",
+      "to": "t1-w0025",
+      "why": "Tadaima mówi się po powrocie (kaeru) do domu."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0012",
+      "to": "t1-w0013",
+      "why": "Podobne brzmienie: kiku (słuchać) i kaku (pisać)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0267",
+      "to": "t1-w0268",
+      "why": "Podobne brzmienie: oji (wujek) i oba (ciocia)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0255",
+      "to": "t1-w0257",
+      "why": "Podobne brzmienie: ani (starszy brat) i ane (starsza siostra)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0259",
+      "to": "t1-w0260",
+      "why": "Podobne brzmienie: sofu (dziadek) i sobo (babcia)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0261",
+      "to": "t1-w0262",
+      "why": "Podobne brzmienie: musuko (syn) i musume (córka)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0256",
+      "to": "t1-w0258",
+      "why": "Podobne brzmienie: otouto (młodszy brat) i imouto (młodsza siostra)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0028",
+      "to": "t1-w0016",
+      "why": "Podobne brzmienie: akeru (otworzyć) i ageru (dać)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0143",
+      "to": "t1-w0031",
+      "why": "Podobne brzmienie: kasu (pożyczyć) i kesu (wyłączyć)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0020",
+      "to": "t1-w0126",
+      "why": "Podobne brzmienie: okiru (wstać) i okuru (wysłać)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0015",
+      "to": "t1-w0042",
+      "why": "Podobne brzmienie: motsu (trzymać) i matsu (poczekać)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0110",
+      "to": "t1-w0030",
+      "why": "Podobne brzmienie: tsukuru (budować) i tsukeru (włączyć)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0129",
+      "to": "t1-w0131",
+      "why": "Podobne brzmienie: kotaeru (odpowiedzieć) i kotowaru (odmówić)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0378",
+      "to": "t1-w0381",
+      "why": "Podobne brzmienie: tori (ptak) i tora (tygrys)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0459",
+      "to": "t1-w0453",
+      "why": "Podobne brzmienie: mahou (magia) i maou (król demonów)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0474",
+      "to": "t1-w0278",
+      "why": "Podobne brzmienie: tensei (reinkarnacja) i tenshi (anioł)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0455",
+      "to": "t1-w0056",
+      "why": "Podobne brzmienie: senshi (wojownik) i sensei (nauczyciel)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0075",
+      "to": "t1-w0077",
+      "why": "Podobne brzmienie: machi (miasto) i michi (droga)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0211",
+      "to": "t1-w0217",
+      "why": "Podobne brzmienie: tamago (jajko) i tamanegi (cebula)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0216",
+      "to": "t1-w0245",
+      "why": "Podobne brzmienie: ninjin (marchew) i ninniku (czosnek)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0207",
+      "to": "t1-w0223",
+      "why": "Podobne brzmienie: gyuuniku (wołowina) i gyuunyuu (mleko)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0189",
+      "to": "t1-w0351",
+      "why": "Podobne brzmienie: denki (prąd) i tenki (pogoda)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0081",
+      "to": "t1-w0079",
+      "why": "Podobne brzmienie: denwa (telefon) i densha (pociąg)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0189",
+      "to": "t1-w0081",
+      "why": "Podobne brzmienie: denki (prąd) i denwa (telefon)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0212",
+      "to": "t1-w0407",
+      "why": "Podobne brzmienie: yasai (warzywa) i yasui (tani)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0407",
+      "to": "t1-w0424",
+      "why": "Podobne brzmienie: yasui (tani) i yasashii (łatwy)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0414",
+      "to": "t1-w0408",
+      "why": "Podobne brzmienie: atatakai (ciepły) i atarashii (nowy)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0423",
+      "to": "t1-w0512",
+      "why": "Podobne brzmienie: muzukashii (trudny) i hazukashii (jestem nieśmiały)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0571",
+      "to": "t1-w0569",
+      "why": "Podobne brzmienie: dare (kto) i dore (który)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0092",
+      "to": "t1-w0492",
+      "why": "Podobne brzmienie: yama (góra) i yami (ciemność)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0372",
+      "to": "t1-w0050",
+      "why": "Podobne brzmienie: hoshi (gwiazda) i hoshii (chcieć) różnią się tylko długością „i”."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0307",
+      "to": "t1-w0334",
+      "why": "Podobne brzmienie: kyou (dzisiaj) i kyuu (dziewięć) różnią się jedną samogłoską."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0373",
+      "to": "t1-w0047",
+      "why": "Podobne brzmienie: tsuki (księżyc) i suki (lubić)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0450",
+      "to": "t1-w0049",
+      "why": "Podobne brzmienie, przeciwny wydźwięk: kirei (piękny) i kirai (nie znosić)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0498",
+      "to": "t1-w0499",
+      "why": "Archetypy na -dere różnią się tylko pierwszym członem: tsundere i kuudere."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0498",
+      "to": "t1-w0500",
+      "why": "Archetypy na -dere różnią się tylko pierwszym członem: tsundere i yandere."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0499",
+      "to": "t1-w0500",
+      "why": "Archetypy na -dere różnią się tylko pierwszym członem: kuudere i yandere."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0001",
+      "to": "t1-w0002",
+      "why": "Oba znaczą „być”: aru o rzeczach, iru o istotach żywych."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0010",
+      "to": "t1-w0011",
+      "why": "Rozumieć (wakaru) i wiedzieć (shiru) łatwo zamienić miejscami."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0034",
+      "to": "t1-w0035",
+      "why": "Oba znaczą „uczyć się”: narau od kogoś, benkyou suru samodzielnie nad materiałem."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0415",
+      "to": "t1-w0241",
+      "why": "Oba znaczą „zimny”: samui o pogodzie, tsumetai o rzeczach w dotyku."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0417",
+      "to": "t1-w0450",
+      "why": "Oba znaczą „piękny”: utsukushii jest bardziej podniosłe, kirei na codzienne."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0575",
+      "to": "t1-w0576",
+      "why": "Oba pytają „ile”: ikutsu o liczbę, ikura o cenę."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0547",
+      "to": "t1-w0548",
+      "why": "Obie partykuły wskazują cel ruchu: ni punkt dojścia, e kierunek."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0547",
+      "to": "t1-w0549",
+      "why": "Obie partykuły łączą się z miejscem: ni gdzie coś jest, de gdzie coś się dzieje."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0555",
+      "to": "t1-w0556",
+      "why": "Obie stoją na końcu zdania: ne szuka zgody, yo podkreśla informację."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0535",
+      "to": "t1-w0536",
+      "why": "Oba znaczą „przepraszam”: sumimasen także przy zaczepianiu, gomen nasai za winę."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0543",
+      "to": "t1-w0599",
+      "why": "To samo „rozumiem”: wakarimashita grzecznie, wakatta potocznie."
+    },
+    { "type": "confusable", "from": "t1-w0542", "to": "t1-w0604", "why": "Oba znaczą potoczne „na razie”." },
+    {
+      "type": "confusable",
+      "from": "t1-w0503",
+      "to": "t1-w0502",
+      "why": "Oba wyznają uczucie: suki desu łagodniej, aishiteru dużo mocniej."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0521",
+      "to": "t1-w0447",
+      "why": "Zazdrość o ukochaną osobę (yakimochi) a zazdrość o to, co ktoś ma (urayamashii)."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0372",
+      "to": "t1-w0394",
+      "why": "Gwiazda (hoshi) a planeta (wakusei): dwa różne ciała niebieskie."
+    },
+    {
+      "type": "confusable",
+      "from": "t1-w0242",
+      "to": "t1-w0201",
+      "why": "Oba znaczą „ryż”: kome surowy, gohan ugotowany."
+    }
+  ],
+  "corrections": [
+    {
+      "id": "t1-w0149",
+      "original": "tameshiru",
+      "proposed": "tamesu",
+      "reason": "JMdict nie zna czasownika „tameshiru”; „próbować” to tamesu (試す), czasownik grupy G1, a nie G2 jak w dokumencie.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Formy -masu, -te i -ta wychodzą takie same (tameshimasu, tameshite, tameshita), ale przeczenie nie: tameshinai zamiast tamesanai. Ćwiczenia odmiany tego hasła trzeba wstrzymać do decyzji autora, bo grupa w dokumencie zostaje G2.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0166",
+      "original": "teburu",
+      "proposed": "teeburu",
+      "reason": "Stół to teeburu (テーブル) z długim „e”; zapisu „teburu” JMdict nie zna.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta długie „e”.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0177",
+      "original": "houcho",
+      "proposed": "houchou",
+      "reason": "Nóż kuchenny to houchou (包丁) z długim „o” na końcu; zapisu „houcho” JMdict nie zna.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta długie „o”.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0233",
+      "original": "menyu",
+      "proposed": "menyuu",
+      "reason": "Menu to menyuu (メニュー) z długim „u”; zapisu „menyu” JMdict nie zna. Ten sam zapis jest w zdaniu t1-s0035.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta długie „u”. Zdanie t1-s0035 zawiera ten sam zapis i ta warstwa go nie obejmuje.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0250",
+      "original": "kukki",
+      "proposed": "kukkii",
+      "reason": "Ciasteczko to kukkii (クッキー) z długim „i”; „kukki” JMdict zna tylko jako rzadkie słowo o innym znaczeniu. Tej propozycji nie ma jeszcze w proposals.json.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta długie „i”.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0311",
+      "original": "konshu",
+      "proposed": "konshuu",
+      "reason": "Ten tydzień to konshuu (今週) z długim „u”; zapisu „konshu” JMdict nie zna.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta długie „u”.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0313",
+      "original": "senshu",
+      "proposed": "senshuu",
+      "reason": "Zeszły tydzień to senshuu (先週) z długim „u”. Krótkie „senshu” to w JMdict inne słowa, między innymi zawodnik.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta długie „u”, żeby nie uczyć słowa o innym znaczeniu.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0374",
+      "original": "uchu",
+      "proposed": "uchuu",
+      "reason": "Wszechświat to uchuu (宇宙) z długim „u”; zapisu „uchu” JMdict nie zna.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta długie „u”.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0464",
+      "original": "kuesto",
+      "proposed": "kuesuto",
+      "reason": "Quest to kuesuto (クエスト); w zapisie autora brakuje samogłoski po „s”, więc nie da się go zapisać kaną.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach. Bez poprawki lektor dostałby tekst z łacińską literą w środku (くえsと).",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0582",
+      "original": "dozo yoroshiku",
+      "proposed": "douzo yoroshiku",
+      "reason": "Zwrot brzmi douzo yoroshiku (どうぞよろしく) z długim „o”; zapisu „dozo” JMdict nie zna.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta długie „o”.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0602",
+      "original": "honto ni",
+      "proposed": "hontou ni",
+      "reason": "Pełna forma to hontou ni (本当に). Krótkie „honto ni” JMdict podaje jako drugi odczyt tego samego słowa, częsty w mowie potocznej, więc zapis autora może być zamierzony.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach. Lektor czyta zapis autora, bo to żywa forma potoczna, a nie literówka.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": false }
+    },
+    {
+      "id": "t1-w0603",
+      "original": "gambate kudasai",
+      "proposed": "ganbatte kudasai",
+      "reason": "Forma -te od ganbaru to ganbatte (頑張って) z podwojonym „t”. JMdict potwierdza samo „ganbatte”; cały zwrot z kudasai nie jest w nim osobnym hasłem.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach. Bez poprawki lektor dostałby tekst z łacińską literą w środku (がmばて) i bez podwojenia.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    },
+    {
+      "id": "t1-w0604",
+      "original": "matta ne",
+      "proposed": "mata ne",
+      "reason": "Pożegnanie to mata ne (またね). „Matta” z podwojonym „t” to czas przeszły od matsu (czekałem); zwrotu „matta ne” JMdict nie zna.",
+      "verification": "narzędzie",
+      "exerciseImpact": "Odpowiedź jest uznawana w obu zapisach, a lektor czyta bez podwojenia.",
+      "applied": { "shownAsNote": true, "acceptedInAnswers": true, "usedForSpeech": true }
+    }
+  ]
+}
