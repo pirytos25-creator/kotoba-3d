@@ -1,4 +1,6 @@
 * text=auto eol=lf
+# Windows czyta pliki .bat poprawnie tylko z końcami linii CRLF.
+*.bat text eol=crlf
 *.docx binary
 *.pdf binary
 *.glb binary
