@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type RefObject } from 'react';
 import { Vector3 } from 'three';
+import { SIGN_DEEDS } from '../../content/base/clock.ts';
 import { BASE_PROPERTIES } from '../../content/base/properties.ts';
 import type { Sense } from '../../lexicon/lexicon.ts';
 import type { Entity } from '../../sim/types.ts';
@@ -75,6 +76,21 @@ function WordCard() {
   const ref = useRef<HTMLDivElement>(null);
   const entity = sim?.entity(selected ?? undefined) ?? null;
   const verbs = useVerbs(entity);
+  // Kamień leży na tacy: kliknięcie w tacę zwykle trafia w niego, więc jego karta ma też przyciski tacy.
+  const host = entity?.anchor ? (sim?.entity(entity.anchor.host) ?? null) : null;
+  const signer = entity && SIGN_DEEDS[entity.kind] ? entity : host && SIGN_DEEDS[host.kind] ? host : null;
+  const deeds = signer ? (SIGN_DEEDS[signer.kind] ?? []) : [];
+  const signs = deeds.length > 0 && signer && (
+    <ul className="verbs" aria-label="Co zmienia ten znak">
+      {deeds.map((sign, index) => (
+        <li key={sign.label}>
+          <button type="button" onClick={() => useApp.getState().useSign(signer.id, index)}>
+            <span>{sign.label}</span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
   // Pełna lista czynności jest rozwinięta tylko dla rzeczy, przy której gracz o nią poprosił.
   const [allFor, setAllFor] = useState<string | null>(null);
   const all = allFor !== null && allFor === selected;
@@ -83,10 +99,11 @@ function WordCard() {
   // W trakcie pytania świat nie podpowiada: bez nazwy, bez cech, czynności tylko po polsku.
   if (exam !== 'off') {
     const act = sim.has(entity, 'actor');
-    if (exam === 'sentence' || verbs.length === 0) return null;
+    if (exam === 'sentence' || (verbs.length === 0 && !signs)) return null;
     return (
       <div className="anchor" ref={ref}>
         <div className="word" role="group" aria-label="Wskazana rzecz">
+          {signs}
           <ul className="verbs" aria-label={act ? 'Co ta postać może zrobić' : 'Co można z tym zrobić'}>
             {verbs.map((v) => (
               <li key={v.action}>
@@ -111,8 +128,9 @@ function WordCard() {
     const adjective = lexicon.get(property.adjective);
     return adjective && entity.state[property.key] === property.value ? [adjective] : [];
   });
+  const gate = sim.scene.gates?.find((g) => g.entity === entity.id);
   const gateVerb = sim
-    .spec(sim.scene.gate?.action ?? '')
+    .spec(gate?.action ?? '')
     ?.verbs.map((id) => lexicon.get(id))
     .find(Boolean);
   const listen = (word: Sense | null = sense) => (word ? useApp.getState().hear(word) : Promise.resolve());
@@ -162,11 +180,12 @@ function WordCard() {
             ))}
           </ul>
         )}
-        {sim.scene.gate?.entity === entity.id && (
+        {signs}
+        {gate && (
           <ul className="verbs" aria-label="Przejście dalej">
             <li>
-              <button type="button" onClick={() => useApp.getState().passGate()}>
-                {gateVerb && <b>{gateVerb.base}</b>} <span>{sim.scene.gate.label}</span>
+              <button type="button" onClick={() => useApp.getState().passGate(gate.entity)}>
+                {gateVerb && <b>{gateVerb.base}</b>} <span>{gate.label}</span>
               </button>
             </li>
           </ul>

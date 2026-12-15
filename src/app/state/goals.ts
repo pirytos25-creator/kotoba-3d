@@ -51,7 +51,12 @@ export function holds(goal: WorldGoal, sim: Simulation): boolean {
       );
     }
     case 'count':
-      return sim.entities().filter((e) => e.kind === goal.kind).length === goal.count;
+      return (
+        sim.entities().filter((e) => e.kind === goal.kind && (!goal.host || e.anchor?.host === goal.host)).length ===
+        goal.count
+      );
+    case 'calendar':
+      return sim.world.env.weekday === goal.weekday;
     case 'clock': {
       const minute = sim.world.env.minute;
       return [goal.minute, ...(goal.alsoMinute === undefined ? [] : [goal.alsoMinute])].some(
@@ -91,10 +96,12 @@ export function checkGoal(goal: WorldGoal, deed: Deed, sim: Simulation, baseline
     }
     case 'count':
     case 'clock':
+    case 'calendar':
       if (deed.type !== 'declared') return 'open';
       return holds(goal, sim) ? 'met' : 'missed';
   }
 }
 
 /** Czy cel rozstrzyga dopiero zgłoszenie gracza, a nie samo zdarzenie w świecie. */
-export const needsDeclaration = (goal: WorldGoal): boolean => goal.type === 'clock' || goal.type === 'count';
+export const needsDeclaration = (goal: WorldGoal): boolean =>
+  goal.type === 'clock' || goal.type === 'count' || goal.type === 'calendar';

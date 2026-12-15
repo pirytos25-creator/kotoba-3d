@@ -6,7 +6,11 @@ import { writeFileSync } from 'node:fs';
 import { chromium } from '@playwright/test';
 import { preview } from 'vite';
 
-const PLACES: Record<string, string> = { mieszkanie: '&place=home', miasto: '&place=town' };
+const PLACES: Record<string, string> = {
+  mieszkanie: '&place=home',
+  miasto: '&place=town',
+  'zegar nieba': '&place=clock',
+};
 // Poziomy jakości to te same, które gracz wybiera w menu „Obraz i dźwięk”.
 const SETTINGS: Record<string, string> = {
   'jakość: sama dobiera (domyślna)': '',

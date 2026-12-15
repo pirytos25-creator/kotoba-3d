@@ -19,6 +19,9 @@ import {
   modelAnswer,
   type GenerateInput,
 } from '../../src/learning/exercises.ts';
+import { holds } from '../../src/app/state/goals.ts';
+import { direct } from '../../src/content/base/director.ts';
+import { BASE_SKY_WORDS } from '../../src/content/base/sky.ts';
 import { sceneFacts } from '../../src/learning/facts.ts';
 import { judge } from '../../src/learning/grading.ts';
 import { recordAnswer, recordExercise } from '../../src/learning/memory.ts';
@@ -26,8 +29,9 @@ import { createReviewScheduler, type ReviewScheduler } from '../../src/learning/
 import { inScope, sectionKey } from '../../src/learning/scope.ts';
 import { foldPolish, type Lexicon, type Sense } from '../../src/lexicon/lexicon.ts';
 import type { Description, SentenceEngine, Token } from '../../src/semantics/contract.ts';
-import { after, homeFacts, NOW, practised, scopeOf, senseOf } from './learning-helpers.ts';
-import { curriculum1, curriculumBoth, lexicon1, lexiconBoth, makeHome } from './world.ts';
+import { after, clockFacts, homeFacts, NOW, practised, scopeOf, senseOf } from './learning-helpers.ts';
+import { curriculum1, curriculumBoth, lexicon1, lexiconBoth, makeClock, makeHome } from './world.ts';
+import { doDeed, layStones } from '../../src/content/base/director.ts';
 
 let scheduler: ReviewScheduler;
 beforeAll(async () => {
@@ -38,6 +42,9 @@ const T1 = scopeOf([1]);
 // Oba tomy załadowane, zakres ograniczony do Tomu I: najostrzejsza próba szczelności.
 const factory = createExerciseFactory({ lexicon: lexiconBoth, curriculum: curriculumBoth });
 const home = homeFacts(lexiconBoth, T1);
+const clock = clockFacts(lexiconBoth, T1);
+/** Liczyć kamienie można tylko tam, gdzie stoi taca; resztę zadań ćwiczy się w mieszkaniu. */
+const placeOf = (mechanic: Mechanic | undefined) => (mechanic === 'quantity-manifestation' ? clock : home);
 const NOT_IMPLEMENTED = MECHANICS.filter((m) => !IMPLEMENTED.includes(m));
 
 // Jedna pusta pamięć dla wszystkich wywołań: fabryka rozpoznaje tę samą sytuację po tożsamości obiektów.
@@ -56,7 +63,13 @@ const make = (extra: Partial<GenerateInput> & { seed: string | number }): Exerci
 /** Kilka zadań tej samej mechaniki z kolejnych ziaren. */
 const several = (mechanic: Mechanic, count: number, extra: Partial<GenerateInput> = {}): Exercise[] =>
   Array.from({ length: count }, (_, i) =>
-    make({ mechanic, seed: `ziarno-${i}`, level: SUPPORT_LEVELS[i % 4] ?? 'recall', ...extra }),
+    make({
+      mechanic,
+      facts: placeOf(mechanic).facts,
+      seed: `ziarno-${i}`,
+      level: SUPPORT_LEVELS[i % 4] ?? 'recall',
+      ...extra,
+    }),
   ).flatMap((e) => e ?? []);
 
 // Niezależne od generatora miary „to samo słowo” i „to samo znaczenie”.
@@ -144,7 +157,7 @@ describe('dostępność mechanik', () => {
     }
   });
 
-  it('w mieszkaniu próbnym, z głosem i z historią gracza, każda zaimplementowana mechanika daje zadanie', () => {
+  it('w swoim miejscu, z głosem i z historią gracza, każda zaimplementowana mechanika daje zadanie', () => {
     const samui = senseOf(lexiconBoth, 'samui');
     const atsui = senseOf(lexiconBoth, 'atsui', 'Gorący');
     let memory: Memory = practised({}, senseOf(lexiconBoth, 'hon'), scheduler, { times: 2 });
@@ -161,10 +174,14 @@ describe('dostępność mechanik', () => {
       NOW,
       scheduler,
     );
-    const available = factory.available(T1, memory, home.facts, NOW, { speech: true });
+    const available = {
+      home: factory.available(T1, memory, home.facts, NOW, { speech: true }),
+      clock: factory.available(T1, memory, clock.facts, NOW, { speech: true }),
+    };
     const needsAnnotations: Mechanic[] = lexiconBoth.relations.length === 0 ? ['semantic-association'] : [];
     for (const mechanic of IMPLEMENTED)
-      if (!needsAnnotations.includes(mechanic)) expect(available[mechanic], mechanic).toBe(true);
+      if (!needsAnnotations.includes(mechanic))
+        expect(available[placeOf(mechanic) === clock ? 'clock' : 'home'][mechanic], mechanic).toBe(true);
   });
 
   it('bez sceny zostają mechaniki słownikowe i zdaniowe; bez głosu nie ma zadań słuchowych', () => {
@@ -253,6 +270,26 @@ describe('każde wygenerowane zadanie jest uczciwe', () => {
       { numRuns: 400 },
     );
     expect(made).toBeGreaterThan(150);
+  });
+
+  it('przy zegarze nieba wszystkie rodziny zadań też są uczciwe i zostają w Tomie I', () => {
+    const seen = new Set<Mechanic>();
+    fc.assert(
+      fc.property(
+        fc.integer({ min: 0, max: 100000 }),
+        fc.constantFrom(...IMPLEMENTED),
+        fc.constantFrom(...SUPPORT_LEVELS),
+        (seed, mechanic, level) => {
+          const exercise = make({ seed, mechanic, level, facts: clock.facts });
+          if (!exercise) return;
+          seen.add(exercise.mechanic);
+          checkExercise(exercise, lexiconBoth, T1);
+        },
+      ),
+      { numRuns: 400 },
+    );
+    for (const mechanic of ['calendar', 'quantity-manifestation', 'environment-description'] as const)
+      expect(seen, mechanic).toContain(mechanic);
   });
 
   it('z oboma tomami w zakresie zadania też są uczciwe', () => {
@@ -620,6 +657,78 @@ describe('zadania w świecie da się wykonać w prawdziwej symulacji', () => {
   });
 });
 
+describe('zadania przy zegarze nieba', () => {
+  const weekday = (romaji: string): number =>
+    ['getsu youbi', 'ka youbi', 'sui youbi', 'moku youbi', 'kin youbi', 'do youbi', 'nichi youbi'].indexOf(romaji);
+  const OFFSET: Record<string, number> = { ototoi: -2, kinou: -1, kyou: 0, ashita: 1, asatte: 2 };
+
+  it('liczebnik na tacy: cel da się ułożyć przyciskami i na początku nie jest spełniony', () => {
+    const exercises = several('quantity-manifestation', 40);
+    expect(new Set(exercises.map((e) => e.prompt.text)).size).toBeGreaterThan(4);
+    for (const exercise of exercises) {
+      if (exercise.kind !== 'world' || exercise.goal.type !== 'count') throw new Error('to powinno być liczenie');
+      const { sim } = makeClock();
+      const label = `${exercise.prompt.text}`;
+      expect(exercise.goal.count, label).toBeLessThanOrEqual(10);
+      expect(holds(exercise.goal, sim), `${label}: już spełnione`).toBe(false);
+      layStones(sim, exercise.goal.count);
+      expect(holds(exercise.goal, sim), label).toBe(true);
+    }
+    // Bez tacy nie ma czego układać: zadanie nie powstaje.
+    expect(make({ mechanic: 'quantity-manifestation', seed: 1, facts: home.facts })).toBeNull();
+  });
+
+  it('krąg dni: wskazany dzień i ustawiony dzień zgadzają się ze słowem, w każdym dniu tygodnia', () => {
+    const kinds = new Set<string>();
+    for (let today = 0; today < 7; today++) {
+      const { sim } = makeClock();
+      doDeed(sim, { type: 'env', env: { weekday: today } });
+      direct(sim);
+      const facts = sceneFacts(sim, { lexicon: lexiconBoth, scope: T1, sky: BASE_SKY_WORDS });
+      for (const exercise of several('calendar', 40, { facts })) {
+        if (exercise.kind !== 'world') continue;
+        kinds.add(exercise.goal.type);
+        const text = exercise.prompt.text ?? '';
+        if (exercise.goal.type === 'select') {
+          const days = exercise.goal.entities.filter((id) => /^day-\d$/.test(id));
+          expect(days, text).toEqual([`day-${(today + OFFSET[text]! + 7) % 7}`]);
+        } else if (exercise.goal.type === 'calendar') {
+          expect(holds(exercise.goal, sim), `${text}: już prawda`).toBe(false);
+          const [, said, day] = /^(\w+) wa (.+) (?:desu|deshita)\.$/.exec(text)!;
+          expect((exercise.goal.weekday + OFFSET[said!.toLowerCase()]! + 7) % 7, text).toBe(weekday(day!));
+          const solved = makeClock().sim;
+          doDeed(solved, { type: 'env', env: { weekday: exercise.goal.weekday } });
+          expect(holds(exercise.goal, solved), text).toBe(true);
+        } else throw new Error(`nieoczekiwany cel ${exercise.goal.type}`);
+      }
+    }
+    expect([...kinds].sort()).toEqual(['calendar', 'select']);
+  });
+
+  it('opis otoczenia pyta tylko o to, co świat teraz pokazuje', () => {
+    for (const [minute, month, weather] of [
+      [480, 4, 'clear'],
+      [780, 1, 'snow'],
+      [1200, 10, 'rain'],
+      [1030, 7, 'fog'],
+    ] as const) {
+      const { sim } = makeClock();
+      sim.setEnvironment({ minute, month, weather });
+      const facts = sceneFacts(sim, { lexicon: lexiconBoth, scope: T1, sky: BASE_SKY_WORDS });
+      const exercises = several('environment-description', 40, { facts });
+      expect(exercises.length).toBeGreaterThan(10);
+      for (const exercise of exercises) {
+        const word = BASE_SKY_WORDS.find(
+          (w) => w.holds(sim.world.env) && exercise.targets.includes(lexiconBoth.get(w.sense)?.canonicalId ?? ''),
+        );
+        expect(word, exercise.prompt.text ?? exercise.instruction).toBeDefined();
+        // O siedemnastej jedni powiedzą „dzień”, inni „wieczór”: gra o to nie pyta.
+        if (minute === 1030) expect(word?.group).not.toBe('time');
+      }
+    }
+  });
+});
+
 describe('silnik zdań jako opcjonalne źródło', () => {
   const hon = senseOf(lexiconBoth, 'hon');
   const yomu = senseOf(lexiconBoth, 'yomu');
@@ -693,6 +802,7 @@ describe('silnik zdań jako opcjonalne źródło', () => {
     },
     describe: () => null,
     describeState: () => [],
+    describeSky: () => [],
     suggest: () => suggestions,
   });
   const context = { actor: 'resident', selected: null, focusRoom: null, history: [] };

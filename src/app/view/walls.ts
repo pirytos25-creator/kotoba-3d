@@ -60,6 +60,7 @@ const GROUND_COLOR: Record<Ground, string> = {
   paving: '#c9c2b4',
   soil: '#9a7654',
   gravel: '#aaa59b',
+  raked: '#d6cfbf',
 };
 
 /** Rozrzut bez losowości: ten sam wzór przy każdym uruchomieniu. */
@@ -103,6 +104,9 @@ function floorOf(room: Room, out: Shape): void {
           line(0.03, Math.min(mat, z1 - z), x, z + Math.min(mat, z1 - z) / 2, '#3f5a45');
       break;
     }
+    case 'raked':
+      for (let z = z0 + 0.22; z < z1 - 0.1; z += 0.22) line(w - 0.2, 0.05, cx, z, '#c3bbaa');
+      break;
     case 'deck':
       for (let x = x0 + 0.14; x < x1 - 0.02; x += 0.14) line(0.008, d - 0.02, x, cz, '#8d8a80');
       break;

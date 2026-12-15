@@ -12,6 +12,7 @@ import { buildIndex } from './lexical.ts';
  *   lexical.ts    indeks form: hasła, odmiana, słowa strukturalne, błędne formy
  *   grammar.ts    tokeny → frazy, orzeczenia, ramy; nazwane błędy języka
  *   execute.ts    rama → scena: wykonanie, sprawdzenie, odpowiedź
+ *   time.ts       zegar i niebo: pytania, stwierdzenia i polecenia z porą
  *   generate.ts   świat → zdanie
  */
 export function createSentenceEngine(options: EngineOptions): SentenceEngine {
@@ -21,6 +22,7 @@ export function createSentenceEngine(options: EngineOptions): SentenceEngine {
     index,
     situational: new Map((options.situational ?? []).map((s) => [s.verb, s.shownIn])),
     properties: options.properties ?? [],
+    sky: options.sky ?? [],
   };
   const read = (text: string) => analyze(text, index, inactive);
   const generator = createGenerator(deps, read);
@@ -29,6 +31,7 @@ export function createSentenceEngine(options: EngineOptions): SentenceEngine {
     run: (text, sim, context, runOptions = {}) => execute(read(text), sim, context, runOptions, deps),
     describe: generator.describe,
     describeState: generator.describeState,
+    describeSky: generator.describeSky,
     suggest: generator.suggest,
   };
 }

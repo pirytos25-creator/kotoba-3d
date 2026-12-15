@@ -4,6 +4,7 @@ import type { ActionRequest, Entity } from '../sim/types.ts';
 import type { Context, DescribeForm, Description } from './contract.ts';
 import { isAlive, nounOf, roomNoun, shadowOf, toParse, type Deps } from './execute.ts';
 import type { Analysis } from './grammar.ts';
+import { skySentences } from './time.ts';
 import { valencyOf } from './valency.ts';
 
 /**
@@ -52,7 +53,9 @@ export function createGenerator(deps: Deps, analyzeText: (text: string) => Analy
     }
     if (spec.does.type === 'travel' && spec.does.mode === 'exit') {
       // Wychodzi się „na” miejsce pod gołym niebem (niwa ni deru), a „z” pomieszczenia (daidokoro wo deru).
-      const whole = request.target === sim.scene.gate?.entity ? index.lexemeOf(sim.scene.noun ?? '')?.base : null;
+      const whole = sim.scene.gates?.some((g) => g.entity === request.target)
+        ? index.lexemeOf(sim.scene.noun ?? '')?.base
+        : null;
       const here = sim.entity(request.actor)?.room;
       const to = whole ? null : sim.room(request.room);
       // Wyjście do innego pomieszczenia nie ma naturalnego zdania: po japońsku się tam „wchodzi”.
@@ -85,7 +88,8 @@ export function createGenerator(deps: Deps, analyzeText: (text: string) => Analy
   function describeState(entityId: string, sim: Simulation): Description[] {
     const entity = sim.entity(entityId);
     const noun = entity ? nounOf(sim, index, entity) : null;
-    if (!entity || !noun) return [];
+    // Znak czasu albo liczby nie jest rzeczą, która gdzieś „jest”: mówi o niej niebo (`describeSky`).
+    if (!entity || !noun || sim.has(entity, 'sign')) return [];
     const out: Description[] = [];
     const add = (text: string): void => {
       const description = fromText(text);
@@ -116,6 +120,9 @@ export function createGenerator(deps: Deps, analyzeText: (text: string) => Analy
     return out;
   }
 
+  const describeSky = (sim: Simulation): Description[] =>
+    skySentences(sim.world.env, deps.sky, index).flatMap((text) => fromText(text) ?? []);
+
   function suggest(sim: Simulation, context: Context, limit: number): Description[] {
     const actor = sim.entity(context.actor);
     if (!actor || limit <= 0) return [];
@@ -128,7 +135,7 @@ export function createGenerator(deps: Deps, analyzeText: (text: string) => Analy
     const near = (e: Entity): number => (e.pos[0] - actor.pos[0]) ** 2 + (e.pos[2] - actor.pos[2]) ** 2;
     const things = sim
       .entities()
-      .filter((e) => e.id !== actor.id && sim.visible(e) && nounOf(sim, index, e) !== null)
+      .filter((e) => e.id !== actor.id && sim.visible(e) && !sim.has(e, 'sign') && nounOf(sim, index, e) !== null)
       .sort(
         (a, b) =>
           Number(b.room === context.focusRoom) - Number(a.room === context.focusRoom) ||
@@ -179,5 +186,5 @@ export function createGenerator(deps: Deps, analyzeText: (text: string) => Analy
     return out;
   }
 
-  return { describe, describeState, suggest };
+  return { describe, describeState, describeSky, suggest };
 }

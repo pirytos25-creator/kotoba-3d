@@ -249,14 +249,24 @@ export function analyze(text: string, index: LexIndex, inactive: LexIndex | null
   return A;
 }
 
+/** „Yo” przed „ji” i „nin” to cztery, nie partykuła: „yo ji” pisane osobno znaczy to samo co „yoji”. */
+const shortFour = (raw: RawToken, next: RawToken | undefined): RawToken =>
+  raw.text === 'yo' && !raw.after && (next?.text === 'ji' || next?.text === 'nin')
+    ? { ...raw, readings: [], quantity: { value: 4, counter: null } }
+    : raw;
+
+/** Godziny, które mają własne brzmienie: nie „yon ji” ani „kyuu ji”. */
+const HOUR_FORMS: Readonly<Record<string, string>> = { yon: 'yo ji', shi: 'yo ji', kyuu: 'ku ji' };
+
 function scan(
   A: Analysis,
-  raws: RawToken[],
+  written: RawToken[],
   index: LexIndex,
   inactive: LexIndex | null,
   structural: Issue[],
   parts: string[],
 ): void {
+  const raws = written.map((raw, i) => shortFour(raw, written[i + 1]));
   const items: Item[] = [];
   const els: El[] = [];
   const unsupported = (reason: string) => void (A.unsupported ??= reason);
@@ -635,9 +645,14 @@ function scan(
       !!r?.quantity?.counter &&
       r.readings.length > 0 &&
       r.readings.every((x) => x.lexeme.category === 'counter' || x.lexeme.category === 'numeral');
+    // „Juugofun” i „sanjuppun” to w Tomie II kwadrans i pół godziny; zaraz po godzinie są minutami zegara.
+    const before = raws[i - 1];
+    const clockMinutes =
+      raw.quantity?.counter === 'fun' && (before?.quantity?.counter === 'ji' || before?.text === 'ji') && !before.after;
     const quantityWord =
       raw.quantity !== null &&
       (rs.length === 0 ||
+        clockMinutes ||
         counted(raw) ||
         (rs.every((r) => !r.verb && (r.lexeme.category === 'na-adjective' || r.lexeme.category === 'adverb')) &&
           next?.text !== 'na' &&
@@ -659,7 +674,8 @@ function scan(
         const word = j === i ? (quantityWord ? r.quantity : null) : r.readings.length === 0 ? r.quantity : null;
         if (!lexeme && !word) break;
         const item = push(r, 'numeral', lexeme ? [lexeme] : counted(r) ? distinct(r.readings) : []);
-        if (lexeme) values.push(lexeme.word?.value ?? 0);
+        // Liczebniki Tomu II („juuichi”) są hasłami słownika; ich wartość niesie sam zapis.
+        if (lexeme) values.push(lexeme.word?.value ?? r.quantity?.value ?? 0);
         else if (word) {
           item.token.polish = polishNumber(word.value);
           extra += word.value;
@@ -687,6 +703,15 @@ function scan(
         const lexeme = counterRaw.readings.map((r) => r.lexeme).find((l) => l.category === 'counter' || l.time);
         const item = push(counterRaw, 'counter', lexeme ? [lexeme] : []);
         if (!lexeme) item.token.polish = counter.polish;
+        const proper = counter.forms[0] === 'ji' ? HOUR_FORMS[parts.at(-1)!.raw.text] : undefined;
+        if (proper)
+          A.issues.push({
+            kind: 'spelling',
+            start: parts.at(-1)!.raw.start,
+            end: counterRaw.end,
+            message: `Ta godzina ma własne brzmienie: nie «${parts.at(-1)!.raw.text} ji», tylko «${proper}».`,
+            suggestion: proper,
+          });
         quantity = { value: quantity.value, counter: counter.forms[0] ?? null };
         parts.push(item);
         j++;
@@ -1600,7 +1625,7 @@ function render(clause: Clause): string {
   const object = of('object');
   const extras = nps
     .filter((np) => np.role && np.role !== 'agent' && np.role !== 'object')
-    .map((np) => `(${ROLE_LABEL[np.role!]}: ${nounPolish(np)})`)
+    .map((np) => `(${ROLE_LABEL[np.role === 'topic' && npTime(np) ? 'time' : np.role!]}: ${nounPolish(np)})`)
     .join(' ');
   const adverbs = frame.adverbs
     .map((a) => clause.sentence.find((it) => it.raw.text === a.surface)?.token.polish ?? a.surface)

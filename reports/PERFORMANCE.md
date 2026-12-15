@@ -5,17 +5,24 @@ Pomiar trwa 5 sekund na wariant, w prawdziwym Chrome z oknem, przy pogodzie i po
 
 | Wariant | Klatki/s | 95% klatek szybszych niż | Wywołania rysowania | Trójkąty na klatkę |
 |---|---|---|---|---|
-| mieszkanie: jakość: sama dobiera (domyślna) | 70 | 19 ms | 6 | 66274 |
-| mieszkanie: jakość: niska | 123 | 11 ms | 4 | 66274 |
-| mieszkanie: jakość: średnia | 101 | 12 ms | 6 | 66274 |
-| mieszkanie: jakość: wysoka | 66 | 27 ms | 6 | 66274 |
-| mieszkanie: jakość: najwyższa | 69 | 17 ms | 6 | 66274 |
-| mieszkanie: domyślna bez cieni | 79 | 15 ms | 6 | 66274 |
-| mieszkanie: domyślna bez pogody i pary | 72 | 20 ms | 4 | 66274 |
-| miasto: jakość: sama dobiera (domyślna) | 63 | 20 ms | 6 | 94420 |
-| miasto: jakość: niska | 118 | 13 ms | 4 | 94420 |
-| miasto: jakość: średnia | 86 | 15 ms | 6 | 94420 |
-| miasto: jakość: wysoka | 65 | 19 ms | 6 | 94420 |
-| miasto: jakość: najwyższa | 62 | 22 ms | 6 | 94420 |
-| miasto: domyślna bez cieni | 68 | 17 ms | 6 | 94420 |
-| miasto: domyślna bez pogody i pary | 65 | 25 ms | 4 | 94420 |
+| mieszkanie: jakość: sama dobiera (domyślna) | 68 | 19 ms | 6 | 66274 |
+| mieszkanie: jakość: niska | 109 | 14 ms | 4 | 66274 |
+| mieszkanie: jakość: średnia | 91 | 14 ms | 6 | 66274 |
+| mieszkanie: jakość: wysoka | 68 | 19 ms | 6 | 66274 |
+| mieszkanie: jakość: najwyższa | 67 | 19 ms | 6 | 66274 |
+| mieszkanie: domyślna bez cieni | 73 | 17 ms | 6 | 66274 |
+| mieszkanie: domyślna bez pogody i pary | 60 | 19 ms | 4 | 66274 |
+| miasto: jakość: sama dobiera (domyślna) | 62 | 21 ms | 6 | 94420 |
+| miasto: jakość: niska | 106 | 13 ms | 4 | 94420 |
+| miasto: jakość: średnia | 83 | 15 ms | 6 | 94420 |
+| miasto: jakość: wysoka | 62 | 21 ms | 6 | 94420 |
+| miasto: jakość: najwyższa | 62 | 20 ms | 6 | 94420 |
+| miasto: domyślna bez cieni | 68 | 18 ms | 6 | 94420 |
+| miasto: domyślna bez pogody i pary | 65 | 20 ms | 4 | 94420 |
+| zegar nieba: jakość: sama dobiera (domyślna) | 76 | 16 ms | 6 | 48512 |
+| zegar nieba: jakość: niska | 113 | 14 ms | 4 | 48512 |
+| zegar nieba: jakość: średnia | 98 | 14 ms | 6 | 48512 |
+| zegar nieba: jakość: wysoka | 76 | 17 ms | 6 | 48512 |
+| zegar nieba: jakość: najwyższa | 76 | 16 ms | 6 | 48512 |
+| zegar nieba: domyślna bez cieni | 81 | 16 ms | 6 | 48512 |
+| zegar nieba: domyślna bez pogody i pary | 77 | 18 ms | 4 | 48512 |

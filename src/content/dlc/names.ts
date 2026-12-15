@@ -30,4 +30,18 @@ export const DLC_NAMES: Readonly<Record<string, ExtraNames>> = {
       bridge: [w('t2-w0140', 'hashi')],
     },
   },
+  clock: {
+    kinds: {
+      dial: [w('t2-w0415', 'tokei')],
+      'month-6': [w('t2-w0798', 'rokugatsu')],
+      'month-7': [w('t2-w0799', 'shichigatsu')],
+      'month-8': [w('t2-w0800', 'hachigatsu')],
+      'month-9': [w('t2-w0801', 'kugatsu')],
+      'month-10': [w('t2-w0802', 'juugatsu')],
+      'month-11': [w('t2-w0803', 'juuichigatsu')],
+      'month-12': [w('t2-w0804', 'juunigatsu')],
+      'last-month': [w('t2-w0812', 'sengetsu')],
+      'next-month': [w('t2-w0813', 'raigetsu')],
+    },
+  },
 };

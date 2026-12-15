@@ -311,11 +311,14 @@ function CameraRig({ view, centre }: { view: WorldView; centre: Vector3 }) {
       if (!r) return;
       distance = Math.min(Math.max(fit(r * 2.4 + 0.5, r * 2 + 0.6), 2.2), 9);
     } else {
-      point.copy(centre).setY(0.5);
       const w = (view.bounds[2] - view.bounds[0]) / 2;
       const d = (view.bounds[3] - view.bounds[1]) / 2;
+      // Głębokie miejsce ma bliższy brzeg dużo większy od dalszego, więc kamera celuje trochę przed środek.
+      const deep = Math.max(0, d - w);
+      point.copy(centre).setY(0.5);
+      point.z += deep * 0.45;
       // Szerokie miejsce leży w kadrze ukosem, więc potrzebuje więcej wysokości niż sama głębokość.
-      distance = fit(Math.hypot(w, d) * 0.9, d * 0.75 + 1.6 + Math.max(0, w - d) * 0.25);
+      distance = fit(Math.hypot(w, d) * 0.9, d * 0.75 + 1.6 + Math.max(0, w - d) * 0.25 + deep * 0.2);
     }
     if (aside && target.kind !== 'entity') distance *= 1.12;
     if (below) distance *= 1.15;
@@ -323,10 +326,11 @@ function CameraRig({ view, centre }: { view: WorldView; centre: Vector3 }) {
     if (!started.current) {
       started.current = true;
       const sinPolar = Math.sin(START.polar);
+      const azimuth = app.sim?.scene.view?.azimuth ?? START.azimuth;
       void c.setLookAt(
-        point.x + distance * sinPolar * Math.sin(START.azimuth),
+        point.x + distance * sinPolar * Math.sin(azimuth),
         point.y + distance * Math.cos(START.polar),
-        point.z + distance * sinPolar * Math.cos(START.azimuth),
+        point.z + distance * sinPolar * Math.cos(azimuth),
         point.x,
         point.y,
         point.z,
@@ -372,6 +376,9 @@ function Pointer({ view }: { view: WorldView }) {
     /** Rzecz pod wskaźnikiem w chwili naciśnięcia, jeśli da się ją przenieść. */
     candidate: null as string | null,
     dragging: null as string | null,
+    /** Niesiona rzecz jest wskazówką: zamiast się przenosić, obraca czas. */
+    turning: false,
+    turned: false,
     drop: null as Drop | null,
     /** Wskaźnik przytrzymany na czas niesienia rzeczy. */
     held: null as number | null,
@@ -397,6 +404,7 @@ function Pointer({ view }: { view: WorldView }) {
       s.pressed = false;
       s.candidate = null;
       s.dragging = null;
+      s.turning = false;
       s.drop = null;
       view.ghost = null;
       if (s.held !== null && element.hasPointerCapture(s.held)) element.releasePointerCapture(s.held);
@@ -424,7 +432,10 @@ function Pointer({ view }: { view: WorldView }) {
       const app = useApp.getState();
       const hit = pickNow();
       const entity = app.sim?.entity(hit?.entity ?? undefined);
-      s.candidate = entity && app.sim?.has(entity, 'portable') && entity.anchor?.relation !== 'held' ? entity.id : null;
+      s.turning = Boolean(entity && app.sim?.has(entity, 'clock-hand') && !app.sim.clockHeld);
+      const portable = entity && app.sim?.has(entity, 'portable') && entity.anchor?.relation !== 'held';
+      s.candidate = entity && (portable || s.turning) ? entity.id : null;
+      s.turned = false;
       // Kamera nie może się obracać, kiedy gracz trzyma rzecz.
       const c = controls();
       if (s.candidate && c) c.enabled = false;
@@ -438,9 +449,11 @@ function Pointer({ view }: { view: WorldView }) {
     const up = (event: PointerEvent) => {
       const dragged = s.dragging;
       const drop = s.drop;
+      const turning = s.turning;
       const quick =
         Math.hypot(event.clientX - s.downX, event.clientY - s.downY) <= 6 && performance.now() - s.downAt <= 600;
       release();
+      if (dragged && turning) return;
       if (dragged) {
         useApp.getState().drop(dragged, drop);
         return;
@@ -487,6 +500,20 @@ function Pointer({ view }: { view: WorldView }) {
     raycaster.setFromCamera(s.ndc, camera);
     const app = useApp.getState();
     const sim = app.sim;
+    if (s.dragging && s.turning && sim) {
+      // Wskaźnik pokazuje miejsce na tarczy, a wskazówka obraca się w jego stronę.
+      const axis = sim.entity(s.dragging)?.pos;
+      const { origin, direction } = raycaster.ray;
+      const reach = axis && direction.y < -0.01 ? (axis[1] - origin.y) / direction.y : 0;
+      if (!axis || reach <= 0) return;
+      const x = origin.x + direction.x * reach - axis[0];
+      const z = origin.z + direction.z * reach - axis[2];
+      // Tuż przy osi najmniejszy ruch obracałby zegar o pół doby.
+      if (Math.hypot(x, z) < 0.25) return;
+      app.turnHand(s.dragging, (Math.atan2(x, -z) / (2 * Math.PI) + 1) % 1, !s.turned);
+      s.turned = true;
+      return;
+    }
     if (s.dragging && sim) {
       const hit = view.pick(raycaster, camera, s.dragging);
       s.drop = hit ? dropAt(sim, hit) : null;
@@ -502,7 +529,8 @@ function Pointer({ view }: { view: WorldView }) {
     const hit = view.pick(raycaster, camera);
     app.hover(hit?.entity ?? null);
     const entity = sim?.entity(hit?.entity ?? undefined);
-    gl.domElement.style.cursor = !entity ? 'grab' : sim?.has(entity, 'portable') ? 'grab' : 'pointer';
+    const movable = !entity || sim?.has(entity, 'portable') || sim?.has(entity, 'clock-hand');
+    gl.domElement.style.cursor = movable ? 'grab' : 'pointer';
   });
   return null;
 }

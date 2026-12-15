@@ -17,6 +17,7 @@ import { speakJapanese } from '../../speech/speech.ts';
 import { needsDeclaration } from '../state/goals.ts';
 import { useLearning } from '../state/learning.ts';
 import { useApp } from '../state/store.ts';
+import { useSimVersion } from './Labels.tsx';
 
 const LENGTHS: ReadonlyArray<{ minutes: SessionLength; label: string }> = [
   { minutes: 3, label: '3' },
@@ -298,12 +299,11 @@ const two = (value: number): string => String(value).padStart(2, '0');
 
 function Clock() {
   const sim = useApp((s) => s.sim);
-  const [minute, setMinute] = useState(() => sim?.world.env.minute ?? 0);
+  // Godzinę zmienia suwak albo wskazówka obrócona w świecie: oba czytają ten sam zegar.
+  useSimVersion();
   if (!sim) return null;
-  const change = (value: number) => {
-    setMinute(value);
-    sim.setEnvironment({ minute: value });
-  };
+  const minute = Math.floor(sim.world.env.minute);
+  const change = (value: number) => sim.setEnvironment({ minute: value });
   return (
     <p className="lesson-clock">
       <label htmlFor="lesson-clock">Zegar świata</label>
@@ -335,9 +335,13 @@ function InWorld({ exercise }: { exercise: WorldExercise }) {
         ? 'Wskaż tę rzecz w świecie.'
         : goal.type === 'clock'
           ? 'Przesuń zegar i potwierdź.'
-          : goal.type === 'place'
-            ? 'Przenieś rzecz w świecie.'
-            : 'Zrób to w świecie: wskaż rzecz i wybierz czynność.';
+          : goal.type === 'calendar'
+            ? 'Wskaż w ogrodzie dzień, ustaw go na jego karcie i potwierdź.'
+            : goal.type === 'count'
+              ? 'Zmień liczbę kamieni na tacy i potwierdź.'
+              : goal.type === 'place'
+                ? 'Przenieś rzecz w świecie.'
+                : 'Zrób to w świecie: wskaż rzecz i wybierz czynność.';
   return (
     <div className="lesson-world">
       <p className="lesson-meta">

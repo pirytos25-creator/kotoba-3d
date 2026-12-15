@@ -5,7 +5,9 @@ import { sceneFacts } from '../../src/learning/facts.ts';
 import { recordAnswer } from '../../src/learning/memory.ts';
 import type { ReviewScheduler } from '../../src/learning/scheduler.ts';
 import type { Simulation } from '../../src/sim/simulation.ts';
-import { makeHome } from './world.ts';
+import { BASE_SKY_WORDS } from '../../src/content/base/sky.ts';
+import { direct } from '../../src/content/base/director.ts';
+import { makeClock, makeHome } from './world.ts';
 
 /** Wspólne narzędzia testów silnika nauki. Czas jest stały: testy nie czytają zegara. */
 
@@ -25,7 +27,14 @@ export const scopeOf = (volumes: readonly VolumeNumber[], extra: Partial<Scope> 
 /** Fakty o mieszkaniu próbnym, odczytane z prawdziwej symulacji. */
 export function homeFacts(lexicon: Lexicon, scope: Pick<Scope, 'volumes'>): { sim: Simulation; facts: SceneFacts } {
   const { sim } = makeHome();
-  return { sim, facts: sceneFacts(sim, { lexicon, scope }) };
+  return { sim, facts: sceneFacts(sim, { lexicon, scope, sky: BASE_SKY_WORDS }) };
+}
+
+/** Fakty o zegarze nieba: krąg dni ze świecącym „dziś” i taca do liczenia. */
+export function clockFacts(lexicon: Lexicon, scope: Pick<Scope, 'volumes'>): { sim: Simulation; facts: SceneFacts } {
+  const { sim } = makeClock();
+  direct(sim);
+  return { sim, facts: sceneFacts(sim, { lexicon, scope, sky: BASE_SKY_WORDS }) };
 }
 
 /** Hasło po zapisie; opcjonalnie po polskim znaczeniu, gdy zapis ma kilka znaczeń. */

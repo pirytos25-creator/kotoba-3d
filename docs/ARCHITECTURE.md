@@ -48,7 +48,9 @@ learning ← app            storage ← app
 | `src/semantics/contract.ts` | `Token`, `Frame`, `Parse`, `Outcome`, `Run`, `SentenceEngine`                                    |
 | `src/learning/contract.ts`  | `Scope`, `MemoryRecord`, `Exercise`, `Answer`, `Verdict`, `SceneFacts`, lista 40 rodzin mechanik |
 
-Miejsca łączy pole `gate` w `SceneDef`: która czynność na której rzeczy prowadzi do którego miejsca i w jakim pokoju postać się tam pojawia. Przejście wykonuje `passGate` w `src/app/state/store.ts`, tak samo dla kliknięcia i dla zdania.
+Miejsca łączy pole `gate` w `SceneDef`: która czynność na której rzeczy prowadzi do którego miejsca i w jakim pokoju postać się tam pojawia. Przejście wykonuje `passGate` w `src/app/state/store.ts`, tak samo dla kliknięcia i dla zdania. Opcjonalne `noun` bramy to hasło miejsca po drugiej stronie: „Machi ni itte kudasai” idzie przez próg, a nie do rzeczy w tej scenie o tej samej nazwie.
+
+Niebo i zegar świata są jedne dla wszystkich miejsc (`Environment` w `src/sim/types.ts`). Słowa, które je opisują, leżą w `src/content/base/sky.ts` (`BASE_SKY_WORDS`: `holds` mówi, czy słowo jest teraz prawdą, `patch` ustawia świat). Z nich korzystają przełączniki nieba, silnik zdań (`src/semantics/time.ts`: godzina, dzień, miesiąc, pogoda, polecenia z porą) i zadania o otoczeniu (`src/learning/builders-time.ts`). Zmiana czasu ma własny krok cofania (`checkpointSky`), oddzielny od rzeczy i postaci; polecenie z porą („hachi ji ni okite”) cofa się jednym krokiem razem z czynnością (`leap`). Reżyser otoczenia (`src/content/base/director.ts`) sam przestawia znaki dni i miesięcy, słońce, księżyc i światła, bez wpisu do historii cofania. Czas nauki (powtórki FSRS) liczy prawdziwy zegar, nigdy zegar świata.
 
 ## Zasady, których kod sam nie wymusi
 

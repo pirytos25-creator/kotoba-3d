@@ -538,7 +538,16 @@ export const HOME_SCENE: SceneDef = {
   id: 'home',
   title: 'Mieszkanie',
   noun: w('t1-w0058', 'ie'),
-  gate: { entity: 'door-entrance', action: 'exit', to: 'town', arrive: 'garden', label: 'wyjść na zewnątrz' },
+  gates: [
+    {
+      entity: 'door-entrance',
+      action: 'exit',
+      to: 'town',
+      arrive: 'garden',
+      label: 'wyjść na zewnątrz',
+      noun: w('t1-w0075', 'machi'),
+    },
+  ],
   rooms: ROOMS,
   entities: ENTITIES,
   home: 'living',

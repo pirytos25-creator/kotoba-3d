@@ -98,6 +98,9 @@ const pivot = new Matrix4();
 const unpivot = new Matrix4();
 const color = new Color();
 const white = new Color(1, 1, 1);
+const spot = new Vector3();
+/** Najkrótsza droga po tarczy o obwodzie `round`. */
+const around = (delta: number, round: number): number => delta - round * Math.round(delta / round);
 const UP = new Vector3(0, 1, 0);
 const pose: Pose = { pos: new Vector3(), rot: new Euler(), scale: new Vector3(1, 1, 1) };
 
@@ -132,6 +135,8 @@ export class WorldView {
   private readonly walls: WallView[] = [];
   private readonly materials: Material[] = [];
   private seenVersion = -1;
+  /** Wskazania zegara świata pokazywane teraz, wygładzone względem symulacji. */
+  private readonly clock = { minute: 0, weekday: 0, month: 1, markMinute: -1 };
   private time = 0;
   readonly bounds: [number, number, number, number];
 
@@ -227,13 +232,14 @@ export class WorldView {
         })),
         pos: new Vector3(...entity.pos),
         yaw: entity.yaw,
-        values: {},
+        values: model.clock ? { ...this.clock } : {},
         joints: rig ? new Float32Array(JOINTS) : null,
         jointTarget: rig ? new Float32Array(JOINTS) : null,
         rigOut: rig ? model.parts.map(() => new Matrix4()) : null,
         wall: this.walls.find((w) => w.segment.attached.includes(entity.id)) ?? null,
         visible: true,
-        live: Boolean(rig) || model.parts.some((part) => part.pose || part.tint),
+        // Zegar świata rusza się tylko razem z czasem; reszta części ruchomych oddycha w każdej klatce.
+        live: Boolean(rig) || (!model.clock && model.parts.some((part) => part.pose || part.tint)),
         settled: false,
         highlight: 0,
         seed: hash(entity.id),
@@ -253,10 +259,25 @@ export class WorldView {
     return seat ? entity.pos[1] - floorY : 1;
   }
 
+  /** Wskazania zegara świata doganiają symulację najkrótszą drogą po tarczy. Zwraca true, gdy są w ruchu. */
+  private turnClock(dt: number): boolean {
+    const { minute, weekday, month, mark, flow } = this.sim.world.env;
+    const now = this.clock;
+    const before = { ...now };
+    const left = around(minute - now.minute, 1440);
+    if (dt === 0 || !this.motion || Math.abs(left) < Math.max(0.004, flow * 0.05)) now.minute = minute;
+    else now.minute = (now.minute + left * (1 - Math.exp(-dt * 5)) + 1440) % 1440;
+    now.weekday = weekday;
+    now.month = month;
+    now.markMinute = mark ? mark.minute : -1;
+    return (Object.keys(before) as Array<keyof typeof before>).some((key) => before[key] !== now[key]);
+  }
+
   /** Przelicza obraz na chwilę późniejszą o `dt` sekund. */
   update(dt: number, camera: Camera | null): void {
     this.time += dt;
     const sim = this.sim;
+    const ticking = this.turnClock(dt);
     const changed = sim.version !== this.seenVersion;
     this.seenVersion = sim.version;
     const ease = (rate: number) => (dt <= 0 ? 1 : 1 - Math.exp(-dt * rate));
@@ -287,11 +308,16 @@ export class WorldView {
         view.id === this.selected || view.id === this.marked ? 1 : view.id === this.hovered ? 0.55 : 0;
       const highlighting = Math.abs(view.highlight - highlightTarget) > 0.001;
       const held = entity.anchor?.relation === 'held';
-      if (!changed && !view.live && view.settled && !wallMoving && !highlighting && !held && !carried && dt !== 0)
-        continue;
+      const ticks = ticking && view.model.clock === true;
+      if (ticks) {
+        Object.assign(view.values, this.clock);
+        moved = true;
+      }
+      const still = view.settled && !view.live && !ticks && !wallMoving && !highlighting && !held && !carried;
+      if (still && !changed && dt !== 0) continue;
 
       // widoczność
-      const visible = !entity.gone && sim.visible(entity);
+      const visible = !entity.gone && (sim.visible(entity) || view.model.lingers === true);
       if (visible !== view.visible || changed || dt === 0) {
         view.visible = visible;
         for (const part of view.parts) {
@@ -315,7 +341,8 @@ export class WorldView {
       p.set(...entity.pos);
       if (carried && this.ghost && ghostHost) p.add(this.ghost.pos).sub(s.set(...ghostHost.pos));
       const gap = view.pos.distanceTo(p);
-      if (direct || gap > 3.5 || gap < 0.0008) view.pos.copy(p);
+      // Latarnia dnia przechodzi do sąsiedniego dnia po łuku kręgu; dalsze przenosiny są skokiem.
+      if (direct || gap > 4 || gap < 0.0008) view.pos.copy(p);
       else view.pos.lerp(p, ease(11));
       const turn = wrap(entity.yaw - view.yaw);
       if (dt === 0 || !this.motion || Math.abs(turn) < 0.002) view.yaw = entity.yaw;
@@ -479,6 +506,7 @@ export class WorldView {
         }
       }
     }
+    chosen = this.handNear(best.point, chosen) ?? chosen;
     void camera;
     const point: Vec3 = [best.point.x, best.point.y, best.point.z];
     return { entity: chosen, room: this.sim.roomAt(point)?.id ?? null, point };
@@ -488,11 +516,15 @@ export class WorldView {
   labelPoint(id: string, out: Vector3): boolean {
     const view = this.views.get(id);
     const entity = this.sim.entity(id);
-    if (!view || !entity || !view.visible) return false;
+    if (!view || !entity || !this.isVisible(id)) return false;
     const size = this.sim.archetype(entity).size;
     const lying = entity.state.posture === 'lie';
     const sitting = entity.state.posture === 'sit';
     out.copy(view.pos);
+    if (view.model.spot) {
+      view.model.spot(view.values, spot.set(0, 0, 0));
+      out.add(spot);
+    }
     out.y += view.joints ? (lying ? 0.45 : sitting ? size[1] * 0.62 : size[1]) + 0.12 : size[1] + 0.06;
     return true;
   }
@@ -504,6 +536,10 @@ export class WorldView {
     if (!view || !entity) return 0;
     const size = this.sim.archetype(entity).size;
     out.copy(view.pos);
+    if (view.model.spot) {
+      view.model.spot(view.values, spot.set(0, 0, 0));
+      out.add(spot);
+    }
     out.y += size[1] / 2;
     return Math.max(size[0], size[1], size[2]) / 2;
   }
@@ -514,7 +550,31 @@ export class WorldView {
 
   isVisible(id: string): boolean {
     const view = this.views.get(id);
-    return Boolean(view?.visible) && (view?.wall ? view.wall.factor > 0.35 : true);
+    const entity = this.sim.entity(id);
+    // Zachodzące słońce jeszcze widać, ale w świecie już go nie ma: nie da się go nazwać ani wskazać.
+    if (!view?.visible || !entity || (view.model.lingers && !this.sim.visible(entity))) return false;
+    return view.wall ? view.wall.factor > 0.35 : true;
+  }
+
+  /** Wskazówka jest wąska jak patyczek: na telefonie łapie się ją także tuż obok, na tarczy. */
+  private handNear(point: Vector3, chosen: string | null): string | null {
+    const hit = chosen ? this.sim.entity(chosen) : null;
+    if (!hit || this.sim.has(hit, 'clock-hand')) return null;
+    let near = 0.17;
+    let found: string | null = null;
+    for (const view of this.views.values()) {
+      const entity = view.model.spot ? this.sim.entity(view.id) : null;
+      if (!entity || !this.sim.has(entity, 'clock-hand') || Math.abs(point.y - view.pos.y) > 0.4) continue;
+      view.model.spot?.(view.values, spot.set(0, 0, 0));
+      const x = point.x - view.pos.x;
+      const z = point.z - view.pos.z;
+      const t = Math.min(1, Math.max(0, (x * spot.x + z * spot.z) / (spot.x ** 2 + spot.z ** 2)));
+      const away = Math.hypot(x - spot.x * t, z - spot.z * t);
+      if (away >= near) continue;
+      near = away;
+      found = view.id;
+    }
+    return found;
   }
 
   /** Rzeczy, które teraz świecą: z nich obraz wybiera kilka najbliższych na prawdziwe światła. */

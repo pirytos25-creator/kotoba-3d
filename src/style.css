@@ -224,6 +224,14 @@ button {
 .skywords {
   margin-top: 0.1rem;
 }
+/* Rozwinięte niebo nie wchodzi pod pole zdania: to, co się nie mieści, przewija się w miejscu. */
+.skywords:has(.sky-group) {
+  max-height: calc(100dvh - 22rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 217 160 / 0.45) transparent;
+}
 .clock {
   min-height: 1.9rem;
   font-size: 0.95rem;
@@ -236,6 +244,29 @@ button {
 }
 .clock-time {
   font-variant-numeric: tabular-nums;
+}
+.timeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-top: 0.1rem;
+  max-width: 27rem;
+}
+.timeline button {
+  min-height: 2.2rem;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  border-bottom: 1px solid transparent;
+}
+.timeline button:hover,
+.timeline button[aria-pressed='true'] {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.timeline-mark {
+  display: flex;
+  flex-basis: 100%;
+  gap: 1rem;
 }
 .sky-group {
   display: flex;
@@ -757,6 +788,12 @@ button {
   }
   .rooms li {
     flex: none;
+  }
+  .timeline {
+    gap: 0 0.8rem;
+  }
+  .timeline button {
+    font-size: 0.8rem;
   }
   .line {
     min-height: 3.6rem;

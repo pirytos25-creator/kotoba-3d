@@ -33,13 +33,13 @@ import { contextVariation, particleSelection, sentenceAssembly, sourceSentence }
 import {
   adaptiveContrast,
   audioIdentification,
-  calendar,
   conjugation,
   homonym,
   openRecall,
   reverseTranslation,
   semanticAssociation,
 } from './builders-word.ts';
+import { calendar, environmentDescription, quantityManifestation } from './builders-time.ts';
 import { outsideVolumes, prepare, type Base, type Builder, type World } from './exercise-kit.ts';
 import { judge } from './grading.ts';
 import { hashSeed, mulberry32, shuffle } from './random.ts';
@@ -61,6 +61,7 @@ const BUILDERS: Partial<Record<Mechanic, Builder>> = {
   'property-transformation': propertyTransformation,
   'spatial-reconstruction': spatialReconstruction,
   'spatial-description': spatialDescription,
+  'quantity-manifestation': quantityManifestation,
   'quantity-recognition': quantityRecognition,
   clock,
   calendar,
@@ -75,6 +76,7 @@ const BUILDERS: Partial<Record<Mechanic, Builder>> = {
   'multi-step': multiStep,
   'open-recall': openRecall,
   'reverse-translation': reverseTranslation,
+  'environment-description': environmentDescription,
   'source-sentence': sourceSentence,
   'context-variation': contextVariation,
   'adaptive-contrast': adaptiveContrast,
@@ -157,6 +159,7 @@ function goalEntities(goal: WorldGoal): readonly string[] {
       return [goal.entity, goal.host];
     case 'count':
     case 'clock':
+    case 'calendar':
       return [];
   }
 }

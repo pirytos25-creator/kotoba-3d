@@ -1,4 +1,6 @@
 import type { Archetype } from '../../sim/types.ts';
+import { CLOCK } from './clock.ts';
+import { CLOCK_SIGNS } from './clock-signs.ts';
 import { loadGlb } from './glb.ts';
 import { FOOD } from './food.ts';
 import { KITCHEN } from './kitchen.ts';
@@ -16,6 +18,8 @@ export const BUILDERS: Readonly<Record<string, Builder>> = {
   ...ROOMS,
   ...ANIMALS,
   ...TOWN,
+  ...CLOCK,
+  ...CLOCK_SIGNS,
   person,
 };
 

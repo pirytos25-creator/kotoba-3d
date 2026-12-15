@@ -1,5 +1,6 @@
 import type { Lexicon } from '../lexicon/lexicon.ts';
 import type { ActionSpec } from '../sim/actions.ts';
+import type { SkyFact } from '../semantics/contract.ts';
 import type { Simulation } from '../sim/simulation.ts';
 import type { Entity } from '../sim/types.ts';
 import type { SceneFacts, Scope } from './contract.ts';
@@ -16,6 +17,8 @@ export interface FactsOptions {
   place?: string;
   /** Postać, z której punktu widzenia liczy się wykonalność. Domyślnie pierwsza postać sceny. */
   actor?: string;
+  /** Słowa nieba i zegara. Bez nich nie powstają zadania o pogodzie i porze dnia. */
+  sky?: readonly SkyFact[];
 }
 
 /**
@@ -125,6 +128,17 @@ function possible(sim: Simulation, spec: ActionSpec, actor: Entity | null): bool
   }
 }
 
+/** Taca do liczenia i rzeczy, które mogą na niej leżeć, także te jeszcze nie położone. */
+function tallyOf(sim: Simulation): SceneFacts['tally'] {
+  const host = sim.entities().find((e) => sim.has(e, 'tally'));
+  if (!host) return undefined;
+  const counted = Object.values(sim.world.entities).filter((e) => e.anchor?.host === host.id && sim.has(e, 'portable'));
+  const kind = counted[0]?.kind;
+  if (!kind) return undefined;
+  const same = counted.filter((e) => e.kind === kind);
+  return { host: host.id, kind, count: same.filter((e) => !e.gone).length, max: same.length };
+}
+
 export function sceneFacts(sim: Simulation, options: FactsOptions): SceneFacts {
   const { lexicon, scope } = options;
   const allowed = (id: string): boolean => {
@@ -161,5 +175,21 @@ export function sceneFacts(sim: Simulation, options: FactsOptions): SceneFacts {
       });
   }
 
-  return { place: options.place ?? sim.scene.id, things, actions, actors: sim.actors().map((a) => a.id) };
+  const { env } = sim.world;
+  const tally = tallyOf(sim);
+  const words = (options.sky ?? []).filter((w) => allowed(w.sense));
+  return {
+    place: options.place ?? sim.scene.id,
+    things,
+    actions,
+    actors: sim.actors().map((a) => a.id),
+    ...(tally && { tally }),
+    ...(words.length > 0 && {
+      sky: {
+        minute: env.minute,
+        month: env.month,
+        words: words.map((word) => ({ sense: word.sense, group: word.group, now: word.holds(env) })),
+      },
+    }),
+  };
 }

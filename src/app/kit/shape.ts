@@ -38,6 +38,8 @@ export interface Opt {
   shade?: number;
   /** Rozciągnięcie bryły wzdłuż jej osi (po obrocie liczy się układ bryły). */
   scale?: V3;
+  /** Jaką część obwodu ma pierścień (radiany); brak = cały. */
+  arc?: number;
 }
 
 interface Buffers {
@@ -167,7 +169,7 @@ export class Shape {
 
   /** Pierścień leżący poziomo: `at` to środek. */
   ring(radius: number, tube: number, hex: string, at: V3 = [0, 0, 0], opt: Opt = {}): this {
-    const geometry = new TorusGeometry(radius, tube, 6, opt.seg ?? 16);
+    const geometry = new TorusGeometry(radius, tube, 6, opt.seg ?? 16, opt.arc ?? Math.PI * 2);
     matrix.compose(
       v.set(at[0], at[1], at[2]),
       quat.setFromEuler(euler.set((opt.rot?.[0] ?? 0) + Math.PI / 2, opt.rot?.[1] ?? 0, opt.rot?.[2] ?? 0)),

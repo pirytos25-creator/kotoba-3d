@@ -440,7 +440,10 @@ export const TOWN_SCENE: SceneDef = {
   id: 'town',
   title: 'Miasto',
   noun: w('t1-w0075', 'machi'),
-  gate: { entity: 'house', action: 'enter', to: 'home', arrive: 'hall', label: 'wejść do środka' },
+  gates: [
+    { entity: 'house', action: 'enter', to: 'home', arrive: 'hall', label: 'wejść do środka' },
+    { entity: 'mountain', action: 'enter', to: 'clock', arrive: 'numbers', label: 'wejść na górę, do zegara nieba' },
+  ],
   rooms: ROOMS,
   entities: ENTITIES,
   home: 'garden',

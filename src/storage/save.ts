@@ -36,7 +36,15 @@ const worldSchema = z.object({
   scene: z.string(),
   entities: z.record(z.string(), entitySchema),
   env: z.object({
-    minute: z.number().min(0).max(1439),
+    mark: z
+      .object({
+        minute: z.number().min(0).lt(1440),
+        weekday: z.number().int().min(0).max(6),
+        month: z.number().int().min(1).max(12),
+      })
+      .nullable()
+      .default(null),
+    minute: z.number().min(0).lt(1440),
     weekday: z.number().int().min(0).max(6),
     month: z.number().int().min(1).max(12),
     weather: z.enum(WEATHERS),

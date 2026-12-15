@@ -100,9 +100,16 @@ export interface PlanInput {
 
 /** Mechaniki niezależne od sceny, według ćwiczonej umiejętności. */
 const BY_SKILL: Record<Skill, readonly Mechanic[]> = {
-  recognition: ['reverse-translation', 'particle-selection', 'semantic-association', 'homonym', 'calendar'],
+  recognition: [
+    'reverse-translation',
+    'particle-selection',
+    'semantic-association',
+    'homonym',
+    'calendar',
+    'environment-description',
+  ],
   recall: ['open-recall', 'calendar'],
-  production: ['sentence-assembly', 'source-sentence', 'conjugation'],
+  production: ['sentence-assembly', 'source-sentence', 'conjugation', 'environment-description'],
   listening: ['audio-identification'],
   context: ['context-variation', 'source-sentence'],
 };
@@ -114,6 +121,7 @@ const IN_SCENE: Record<Skill, readonly Mechanic[]> = {
     'action-identification',
     'action-execution',
     'property-transformation',
+    'quantity-manifestation',
     'quantity-recognition',
     'clock',
   ],

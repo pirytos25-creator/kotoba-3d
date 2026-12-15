@@ -28,7 +28,7 @@ interface World {
 }
 
 /** Świeże miejsce świata; `tom2` dokłada nazwy rzeczy z rozszerzenia, tak jak robi to gra. */
-function makePlace(id: 'home' | 'town', tom2 = false): World {
+function makePlace(id: 'home' | 'town' | 'clock', tom2 = false): World {
   const place = BASE_PLACES.find((p) => p.id === id);
   if (!place) throw new Error(`Brak miejsca ${id}`);
   const bus = createEventBus();
@@ -40,3 +40,4 @@ function makePlace(id: 'home' | 'town', tom2 = false): World {
 }
 export const makeHome = (tom2 = false): World => makePlace('home', tom2);
 export const makeTown = (tom2 = false): World => makePlace('town', tom2);
+export const makeClock = (tom2 = false): World => makePlace('clock', tom2);

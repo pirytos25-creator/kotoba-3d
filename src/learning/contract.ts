@@ -1,4 +1,5 @@
 import type { VolumeNumber } from '../data/schema.ts';
+import type { SkyFact } from '../semantics/contract.ts';
 import type { StateValue } from '../sim/types.ts';
 import type { Card, Grade } from './scheduler.ts';
 
@@ -148,6 +149,14 @@ export interface SceneFacts {
     direct?: boolean;
   }>;
   actors: readonly string[];
+  /** Taca do liczenia: ile rzeczy tego wzorca na niej leży i ile najwięcej się zmieści. */
+  tally?: { host: string; kind: string; count: number; max: number };
+  /** Niebo i zegar świata: słowa, które je opisują, i to, które są teraz prawdą. */
+  sky?: {
+    minute: number;
+    month: number;
+    words: ReadonlyArray<{ sense: string; group: SkyFact['group']; now: boolean }>;
+  };
 }
 
 /** Warunek zaliczenia zadania wykonywanego w świecie. Sprawdza go aplikacja na stanie symulacji. */
@@ -156,7 +165,10 @@ export type WorldGoal =
   | { type: 'state'; entities: readonly string[]; key: string; value: StateValue }
   | { type: 'action'; action: string; objects: readonly string[] }
   | { type: 'place'; entity: string; relation: 'on' | 'in' | 'under' | 'beside'; host: string }
-  | { type: 'count'; kind: string; count: number }
+  /** `host`: liczą się tylko rzeczy leżące na tej jednej. */
+  | { type: 'count'; kind: string; count: number; host?: string }
+  /** Dzień tygodnia świata: 0 = poniedziałek. */
+  | { type: 'calendar'; weekday: number }
   | {
       type: 'clock';
       minute: number;

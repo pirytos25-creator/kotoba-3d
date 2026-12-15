@@ -5,7 +5,10 @@ import { Shape } from '../kit/shape.ts';
 export type Look = Readonly<Record<string, string | number | boolean>>;
 export type State = Readonly<Record<string, StateValue>>;
 
-/** Wygładzone wartości stanu: open i on płyną od 0 do 1, zamiast przeskakiwać. */
+/**
+ * Wygładzone wartości stanu: open i on płyną od 0 do 1, zamiast przeskakiwać. Modele zegara świata
+ * (`clock: true`) dostają też minute, weekday i month oraz zapamiętaną chwilę: markMinute (−1 = brak).
+ */
 export type Values = Readonly<Record<string, number>>;
 
 export interface Pose {
@@ -33,6 +36,12 @@ export interface ModelDef {
   steam?: Vec3;
   /** Ile światła daje rzecz, gdy świeci: kolor i zasięg w metrach. */
   light?: { color: string; reach: number; height: number };
+  /** Model pokazuje czas świata, więc przelicza się, gdy wskazówki są w ruchu. */
+  clock?: boolean;
+  /** Gdzie rzecz naprawdę jest teraz, względem swojego punktu w świecie: koniec wskazówki, słońce na łuku. */
+  spot?: (v: Values, out: Vector3) => void;
+  /** Rzecz sama znika i wraca (słońce za horyzontem), więc obraz nie gasi jej od razu. */
+  lingers?: boolean;
 }
 
 export type Builder = (size: Vec3, look: Look) => ModelDef;

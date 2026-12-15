@@ -5,7 +5,7 @@ import { failureText } from '../sim/messages.ts';
 import { Simulation } from '../sim/simulation.ts';
 import { holds } from '../sim/spatial.ts';
 import type { ActionRequest, Entity, Failure, RequestResult, Trait } from '../sim/types.ts';
-import type { Context, Issue, Outcome, Parse, PropertySpec, Role, Run, Token } from './contract.ts';
+import type { Context, Issue, Outcome, Parse, PropertySpec, Role, Run, SkyFact, Token } from './contract.ts';
 import {
   agreement,
   isExistence,
@@ -20,6 +20,7 @@ import {
 } from './grammar.ts';
 import type { LexIndex, Lexeme } from './lexical.ts';
 import { countedForm } from './structural.ts';
+import { appointment, claimOf, clockText, skyActs, weigh, whenOf } from './time.ts';
 
 /**
  * Rama → świat. Tu zdanie spotyka scenę: rzeczowniki dostają rzeczy, czasownik dostaje czynność,
@@ -31,6 +32,7 @@ export interface Deps {
   index: LexIndex;
   situational: ReadonlyMap<string, string>;
   properties: readonly PropertySpec[];
+  sky: readonly SkyFact[];
 }
 
 type Verdict = { outcome: Outcome; feedback: string };
@@ -336,6 +338,20 @@ export function execute(
           }
         }
       }
+      // „Machi ni itte”: cel nazywa sąsiednie miejsce świata, więc droga prowadzi przez próg, a nie do
+      // rzeczy w tej scenie o tej samej nazwie (miniaturowe miasteczko przy zegarze).
+      const away =
+        spec.does.type === 'travel' && targetNP && targetNP.particle !== 'wo' && targetNP.particle !== 'kara'
+          ? world.scene.gates?.find((g) => g.noun && npLexemes(targetNP).some((l) => l.ids.includes(g.noun!)))
+          : undefined;
+      const through = away && world.spec(away.action);
+      if (away && through) {
+        const room = world.entity(away.entity)?.room;
+        return {
+          request: { action: away.action, actor, verb: found.verb, target: away.entity, ...(room && { room }) },
+          spec: through,
+        };
+      }
       // „Daidokoro wo dete”, „ofuro kara dete”: rzeczownik mówi, skąd wyjść, a nie dokąd.
       const leaves =
         spec.does.type === 'travel' &&
@@ -344,8 +360,9 @@ export function execute(
         (targetNP.particle === 'wo' || targetNP.particle === 'kara');
       if (leaves) {
         // „Ie wo dete”: wychodzi się z całego miejsca, przez jego próg.
-        const { noun: whole, gate } = world.scene;
-        if (gate?.action === spec.key && whole && npLexemes(targetNP).some((l) => l.ids.includes(whole))) {
+        const { noun: whole, gates } = world.scene;
+        const gate = gates?.find((g) => g.action === spec.key);
+        if (gate && whole && npLexemes(targetNP).some((l) => l.ids.includes(whole))) {
           request.target = gate.entity;
           return { request, spec };
         }
@@ -534,7 +551,7 @@ export function execute(
             ? sim.has(e, 'actor')
             : used === 'iru'
               ? animateEntity(e)
-              : !animateEntity(e) && (place !== undefined || sim.visible(e)),
+              : !animateEntity(e) && !sim.has(e, 'sign') && (place !== undefined || sim.visible(e)),
         );
       const list = named(place ? here(all) : who ? all : all.filter((e) => e.room === room));
       if (!list.length)
@@ -604,7 +621,39 @@ export function execute(
   const propertyFor = (ids: readonly string[]): PropertySpec | undefined =>
     deps.properties.find((p) => ids.includes(p.adjective));
 
+  /** Zdanie o godzinie, dniu, miesiącu albo pogodzie. null: zdanie mówi o czymś innym. */
+  const checkTime = (clause: Clause): Verdict | null => {
+    const f = clause.frame;
+    const agent = role(clause, 'agent');
+    const complement = clause.pred.complement;
+    const when = whenOf(agent);
+    if (f.type !== 'identity' || !complement || !when) return null;
+    const claim = claimOf(complement, clause.nps, when, deps.sky);
+    if (!claim) return null;
+    // „Ima” to i salon, i teraz. Przy słowie o czasie znaczy „teraz”.
+    const now = agent?.head.options.find((l) => l.time);
+    if (agent && now && agent.head.options.length > 1) resolve(agent.head, now);
+    const past = f.tense === 'past';
+    if (past !== (when.scope !== 'now' && when.offset < 0)) {
+      if (past)
+        return understood(
+          `Rozumiem: ${clause.polish}. „Deshita” mówi o tym, co już minęło, a świat pokazuje teraz tylko obecną chwilę.`,
+        );
+      // „Kinou wa getsu youbi desu” mówi się potocznie o dacie: zdanie jest zrozumiałe, więc gra je sprawdza.
+    }
+    const reply = weigh(claim, when, sim.world.env, { sky: deps.sky, index });
+    if (reply.answer) return answer(reply.answer.romaji, reply.answer.polish);
+    if (reply.value === null) return understood(`Rozumiem: ${clause.polish}. ${reply.because}`);
+    if (f.question === true)
+      return reply.value
+        ? answer('Hai, sou desu.', `Tak. ${reply.because}`)
+        : answer('Iie, chigaimasu.', `Nie. ${reply.because}`);
+    return truth(reply.value, clause, reply.because);
+  };
+
   const checkDescription = (clause: Clause): Verdict => {
+    const timely = checkTime(clause);
+    if (timely) return timely;
     const f = clause.frame;
     const agent = role(clause, 'agent');
     const complement = clause.pred.complement;
@@ -710,6 +759,13 @@ export function execute(
     const f = clause.frame;
     const keys = actionKeys(clause);
     const idle = understood(`Rozumiem: ${clause.polish}. To zdanie niczego nie uruchamia.`);
+    if (f.modality === 'plain' && f.aspect === 'progressive' && f.tense === 'nonpast') {
+      const now = skyActs(clause.pred.lexeme?.base ?? '', role(clause, 'agent'), sim.world.env, deps.sky);
+      const because = now ? 'Widać to teraz na niebie.' : 'Na niebie tego teraz nie ma.';
+      if (now !== null && f.question === true)
+        return now ? answer('Hai, sou desu.', `Tak. ${because}`) : answer('Iie, chigaimasu.', `Nie. ${because}`);
+      if (now !== null && f.question === false) return truth(now, clause, because);
+    }
     if (f.question !== false && f.modality !== 'permission') return idle;
     if (f.modality === 'desire' && f.polarity === 'affirmative' && f.tense === 'nonpast' && clause.pred.lexeme?.group) {
       const skip = new Set([...clause.pred.tail, ...(role(clause, 'agent')?.items ?? [])]);
@@ -800,6 +856,20 @@ export function execute(
 
   // ───────────── wykonanie ─────────────
 
+  /**
+   * Polecenie z porą („Hachi ji ni okite kudasai”) przenosi świat na tę porę razem z czynnością.
+   * W trakcie zadania zegar świata stoi i zdanie go nie rusza.
+   */
+  const keepTime = (world: Simulation, nps: readonly NP[], verdict: Verdict): Verdict => {
+    const { status } = verdict.outcome;
+    if (world.clockHeld || (status !== 'executed' && status !== 'already')) return verdict;
+    const patch = appointment(nps, world.world.env, deps.sky);
+    if (!patch) return verdict;
+    world.leap(patch, status === 'executed');
+    const { env } = world.world;
+    return { ...verdict, feedback: `${verdict.feedback} Na zegarze świata jest ${clockText(env.minute)}.` };
+  };
+
   const clauses = A.clauses;
   const finish = (verdict: Verdict): Run => (verdict === stop || A.issues.length ? languageError() : done(verdict));
 
@@ -824,6 +894,11 @@ export function execute(
         else sim.request(request, options.queue ? { queue: true } : {});
       }
     }
+    if (!options.dryRun && moved)
+      keepTime(sim, clauses.find((c) => c.nps.some((np) => np.role === 'time'))?.nps ?? [], {
+        outcome: { status: 'executed', requests },
+        feedback: '',
+      });
     const labels = requests.map((r) => sim.spec(r.action)?.label ?? r.action).join(', potem ');
     return finish({
       outcome: { status: moved ? 'executed' : 'already', requests },
@@ -839,7 +914,8 @@ export function execute(
     const built = plan(main, world);
     if (!('request' in built)) return finish(built);
     if (A.issues.length) return languageError();
-    return finish(verdictOf(world, world.request(built.request, options.queue ? { queue: true } : {}), main));
+    const result = world.request(built.request, options.queue ? { queue: true } : {});
+    return finish(keepTime(world, main.nps, verdictOf(world, result, main)));
   }
   const f = main.frame;
   if (f.type === 'existence') return finish(checkExistence(main));

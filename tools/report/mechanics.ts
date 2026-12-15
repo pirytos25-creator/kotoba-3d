@@ -1,12 +1,13 @@
 /**
  * Które rodziny zadań gra naprawdę potrafi dziś ułożyć i dla ilu haseł Tomu I. Raport niczego nie
- * deklaruje: dla każdej rodziny i każdego hasła prosi prawdziwą fabrykę zadań o zadanie w obu
- * miejscach świata i liczy, ile razy je dostał. Uruchom: npm run report:mechanics
+ * deklaruje: dla każdej rodziny i każdego hasła prosi prawdziwą fabrykę zadań o zadanie w każdym
+ * miejscu świata i liczy, ile razy je dostał. Uruchom: npm run report:mechanics
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { BASE_ACTIONS, BASE_SITUATIONAL } from '../../src/content/base/actions.ts';
 import { BASE_PLACES } from '../../src/content/base/places.ts';
 import { BASE_PROPERTIES } from '../../src/content/base/properties.ts';
+import { BASE_SKY_WORDS } from '../../src/content/base/sky.ts';
 import { buildCurriculum } from '../../src/data/curriculum.ts';
 import { volumeSchema } from '../../src/data/schema.ts';
 import { MECHANICS, SUPPORT_LEVELS, type Mechanic, type Memory, type Scope } from '../../src/learning/contract.ts';
@@ -64,7 +65,12 @@ const LABEL: Record<Mechanic, string> = {
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 const curriculum = buildCurriculum([volumeSchema.parse(read('data/generated/tom-1.json'))]);
 const lexicon = buildLexicon(curriculum, [annotationFileSchema.parse(read('data/annotations/tom-1.json'))]);
-const engine = createSentenceEngine({ lexicon, situational: BASE_SITUATIONAL, properties: BASE_PROPERTIES });
+const engine = createSentenceEngine({
+  lexicon,
+  situational: BASE_SITUATIONAL,
+  properties: BASE_PROPERTIES,
+  sky: BASE_SKY_WORDS,
+});
 const factory = createExerciseFactory({ lexicon, curriculum, engine });
 const scope: Scope = { volumes: [1], sections: [], topics: [], customSet: null, status: 'all' };
 const now = new Date('2026-12-14T09:00:00.000Z');
@@ -80,7 +86,7 @@ const places = BASE_PLACES.map((place) => {
     id: place.id,
     title: place.scene.title,
     sim,
-    facts: sceneFacts(sim, { lexicon, scope, place: place.id, actor: 'resident' }),
+    facts: sceneFacts(sim, { lexicon, scope, place: place.id, actor: 'resident', sky: BASE_SKY_WORDS }),
     world: { sim, context: { actor: 'resident', selected: null, focusRoom: null, history: [] } },
   };
 });
@@ -131,8 +137,8 @@ writeFileSync(
     '',
     `Zaplanowanych rodzin: ${MECHANICS.length}. Zbudowanych: ${IMPLEMENTED.length}. Niezbudowanych: ${missing.length}.`,
     `Haseł Tomu I bez powtórek: ${senses.length}. Przynajmniej jedno zadanie da się ułożyć dla ${reachable.size} z nich.`,
-    'Liczby pochodzą z prawdziwej fabryki zadań: dla każdej rodziny i każdego hasła raport prosi o zadanie w obu',
-    'miejscach świata, z włączonym lektorem. Fabryka sama odrzuca zadania, które jej kontrola uznała za niespójne',
+    'Liczby pochodzą z prawdziwej fabryki zadań: dla każdej rodziny i każdego hasła raport prosi o zadanie w każdym',
+    'miejscu świata, z włączonym lektorem, przy pogodzie i porze dnia ze startu gry. Fabryka sama odrzuca zadania, które jej kontrola uznała za niespójne',
     '(cel spoza zakresu, brak poprawnej odpowiedzi), więc policzone są tylko zadania spójne. Zadanie liczy się dla',
     'hasła tylko wtedy, gdy to hasło jest jego celem. Pamięć gracza jest w tym pomiarze pusta, dlatego rodziny,',
     'które potrzebują historii (znane słowo w nowym miejscu, para z własnych pomyłek), pokazują tu zero.',

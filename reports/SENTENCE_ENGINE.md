@@ -9,7 +9,7 @@ Słownik: z adnotacjami (`data/annotations`). Scena próby: mieszkanie (`HOME_SC
 ## Tom I (słownik: sam Tom I)
 
 Zdań: **110**. Zrozumianych (`parse.status = ok`): **106** (96.4%).
-Wykonywanych w mieszkaniu: **14**. Sprawdzanych ze stanem świata albo z odpowiedzią: **10**.
+Wykonywanych w mieszkaniu: **14**. Sprawdzanych ze stanem świata albo z odpowiedzią: **13**.
 
 | Wynik analizy | Zdań |
 | --- | ---: |
@@ -24,10 +24,10 @@ Wykonywanych w mieszkaniu: **14**. Sprawdzanych ze stanem świata albo z odpowie
 | --- | ---: |
 | wykonuje w mieszkaniu (`executed`) | 12 |
 | wykonuje (świat już jest w tym stanie) (`already`) | 2 |
-| sprawdza: prawda (`true`) | 2 |
-| sprawdza: fałsz (`false`) | 6 |
-| odpowiada na pytanie (`answered`) | 2 |
-| rozumie, nic do wykonania (`understood`) | 57 |
+| sprawdza: prawda (`true`) | 3 |
+| sprawdza: fałsz (`false`) | 7 |
+| odpowiada na pytanie (`answered`) | 3 |
+| rozumie, nic do wykonania (`understood`) | 54 |
 | rozumie, czasownik ma osobną sytuację (`situational`) | 5 |
 | rozumie, w mieszkaniu niewykonalne (`not-executable`) | 20 |
 | konstrukcja nieobsługiwana (`unsupported`) | 4 |
@@ -63,7 +63,7 @@ Wykonywanych w mieszkaniu: **14**. Sprawdzanych ze stanem świata albo z odpowie
 ## Tom II (słownik: oba tomy)
 
 Zdań: **322**. Zrozumianych (`parse.status = ok`): **249** (77.3%).
-Wykonywanych w mieszkaniu: **4**. Sprawdzanych ze stanem świata albo z odpowiedzią: **31**.
+Wykonywanych w mieszkaniu: **4**. Sprawdzanych ze stanem świata albo z odpowiedzią: **33**.
 
 | Wynik analizy | Zdań |
 | --- | ---: |
@@ -79,9 +79,9 @@ Wykonywanych w mieszkaniu: **4**. Sprawdzanych ze stanem świata albo z odpowied
 | wykonuje w mieszkaniu (`executed`) | 3 |
 | wykonuje (świat już jest w tym stanie) (`already`) | 1 |
 | sprawdza: prawda (`true`) | 2 |
-| sprawdza: fałsz (`false`) | 27 |
-| odpowiada na pytanie (`answered`) | 2 |
-| rozumie, nic do wykonania (`understood`) | 133 |
+| sprawdza: fałsz (`false`) | 28 |
+| odpowiada na pytanie (`answered`) | 3 |
+| rozumie, nic do wykonania (`understood`) | 131 |
 | rozumie, czasownik ma osobną sytuację (`situational`) | 9 |
 | rozumie, w mieszkaniu niewykonalne (`not-executable`) | 72 |
 | zgłasza błąd języka (`language-error`) | 58 |

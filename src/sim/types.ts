@@ -43,6 +43,9 @@ export const TRAITS = [
   'ticket',
   'ingredient', // surowy składnik: do gotowania, nie do zjedzenia wprost
   'dusk-light', // światło, które świat sam zapala po zmroku (latarnia)
+  'sign', // znak pojęcia (dzień tygodnia, liczba): nazywa czas albo ilość, a nie przedmiot
+  'clock-hand', // wskazówka zegara świata: da się nią obrócić
+  'tally', // taca do liczenia: leży na niej tyle rzeczy, ile powie gracz
 ] as const;
 export type Trait = (typeof TRAITS)[number];
 
@@ -99,6 +102,8 @@ export interface EntityInit {
   on?: string;
   in?: string;
   state?: Record<string, StateValue>;
+  /** Rzecz znana scenie, ale na początku nieobecna (kolejne kamienie do liczenia). */
+  gone?: boolean;
 }
 
 export interface Doorway {
@@ -125,6 +130,8 @@ export interface Room {
   outdoor?: boolean;
   /** Nawierzchnia: brak oznacza deski. Czyta ją tylko warstwa obrazu. */
   ground?: Ground;
+  /** Część miejsca, której nie ma w spisie na ekranie: służy drogom postaci. */
+  quiet?: boolean;
   /** Balustrada wokół miejsca na zewnątrz (balkon). */
   railing?: boolean;
 }
@@ -142,6 +149,7 @@ export const GROUNDS = [
   'paving',
   'soil',
   'gravel',
+  'raked', // żwir zagrabiony w równe linie (ogród kamienny)
 ] as const;
 export type Ground = (typeof GROUNDS)[number];
 
@@ -150,9 +158,16 @@ export type Weather = (typeof WEATHERS)[number];
 export const SEASONS = ['spring', 'summer', 'autumn', 'winter'] as const;
 export type Season = (typeof SEASONS)[number];
 
+/** Chwila odłożona do porównania. */
+export interface Moment {
+  minute: number;
+  weekday: number;
+  month: number;
+}
+
 /** Czas i pogoda symulacji. Nie ma nic wspólnego z prawdziwym czasem powtórek. */
 export interface Environment {
-  /** Minuty od północy, 0–1439. */
+  /** Minuty od północy, od 0 do 1440 (bez końca przedziału). Ułamek to sekundy. */
   minute: number;
   /** 0 = poniedziałek. */
   weekday: number;
@@ -163,6 +178,20 @@ export interface Environment {
   wind: number;
   /** Ile minut świata mija w sekundzie; 0 = czas stoi. */
   flow: number;
+  /** Chwila zapamiętana przez gracza: na tarczy widać ją jako blade wskazówki. */
+  mark: Moment | null;
+}
+
+/** Próg do innego miejsca świata: rzecz, przez którą się przechodzi, i pokój po drugiej stronie. */
+export interface Gate {
+  entity: string;
+  /** Czynność, która prowadzi przez próg. */
+  action: string;
+  to: string;
+  arrive: string;
+  label: string;
+  /** Hasło miejsca po drugiej stronie progu: „machi ni itte” prowadzi przez ten próg. */
+  noun?: string;
 }
 
 export interface SceneDef {
@@ -175,10 +204,11 @@ export interface SceneDef {
   env?: Partial<Environment>;
   /** Pokój, w którym „wraca się do domu”. */
   home?: string;
-  /** Próg do innego miejsca świata: rzecz, przez którą się przechodzi, i pokój po drugiej stronie. */
-  gate?: { entity: string; action: string; to: string; arrive: string; label: string };
+  gates?: readonly Gate[];
   /** Wysokość ścian wnętrza; brak oznacza scenę bez ścian. */
   wallHeight?: number;
+  /** Z której strony kamera wita gracza (radiany od południa na wschód); brak = ukos wspólny dla świata. */
+  view?: { azimuth: number };
 }
 
 export interface ActionRequest {
@@ -227,4 +257,12 @@ export type RequestResult =
   | { ok: true; outcome: 'started' | 'queued' | 'already'; action: string; request: ActionRequest }
   | { ok: false; failure: Failure; request: ActionRequest };
 
-export const DEFAULT_ENV: Environment = { minute: 9 * 60, weekday: 1, month: 4, weather: 'clear', wind: 0.2, flow: 0 };
+export const DEFAULT_ENV: Environment = {
+  minute: 9 * 60,
+  weekday: 1,
+  month: 4,
+  weather: 'clear',
+  wind: 0.2,
+  flow: 0,
+  mark: null,
+};

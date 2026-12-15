@@ -2,12 +2,13 @@ import type { Environment } from '../../sim/types.ts';
 import { w } from '../ref.ts';
 
 /**
- * Słowa Tomu I, które są stanem nieba: pora dnia, pogoda i pora roku.
+ * Słowa Tomu I, które są stanem nieba i zegara świata: pora dnia, dzień tygodnia, miesiąc, pora roku,
+ * pogoda i tempo, w jakim płynie czas.
  * Kliknięcie słowa ustawia świat, a `holds` mówi, czy słowo opisuje świat w tej chwili.
  */
 export interface SkyWord {
   sense: string;
-  group: 'time' | 'weather' | 'wind' | 'season' | 'sky';
+  group: 'time' | 'flow' | 'weekday' | 'month' | 'season' | 'weather' | 'wind' | 'sky';
   patch: Partial<Environment>;
   /** Co ustawia ponowne kliknięcie słowa, które już opisuje świat (wiatr da się uciszyć). */
   off?: Partial<Environment>;
@@ -15,6 +16,26 @@ export interface SkyWord {
 }
 
 const hour = (env: Environment): number => env.minute / 60;
+/** Ile minut świata mija w sekundzie, gdy czas płynie powoli i gdy płynie szybko. */
+export const FLOW = { slow: 0.25, fast: 15 } as const;
+
+const WEEKDAYS: readonly string[] = [
+  w('t1-w0339', 'getsu youbi'),
+  w('t1-w0340', 'ka youbi'),
+  w('t1-w0341', 'sui youbi'),
+  w('t1-w0342', 'moku youbi'),
+  w('t1-w0343', 'kin youbi'),
+  w('t1-w0344', 'do youbi'),
+  w('t1-w0345', 'nichi youbi'),
+];
+const MONTHS: readonly string[] = [
+  w('t1-w0346', 'ichigatsu'),
+  w('t1-w0347', 'nigatsu'),
+  w('t1-w0348', 'sangatsu'),
+  w('t1-w0349', 'shigatsu'),
+  w('t1-w0350', 'gogatsu'),
+];
+
 const season = (env: Environment): number => Math.floor(((((env.month + 9) % 12) + 12) % 12) / 3);
 
 export const BASE_SKY_WORDS: readonly SkyWord[] = [
@@ -43,6 +64,33 @@ export const BASE_SKY_WORDS: readonly SkyWord[] = [
     patch: { minute: 23 * 60 + 30 },
     holds: (e) => hour(e) >= 22 || hour(e) < 5,
   },
+  // Czas płynie powoli albo szybko; ponowne kliknięcie go zatrzymuje.
+  {
+    sense: w('t1-w0325', 'yukkuri'),
+    group: 'flow',
+    patch: { flow: FLOW.slow },
+    off: { flow: 0 },
+    holds: (e) => e.flow > 0 && e.flow < 2,
+  },
+  {
+    sense: w('t1-w0324', 'hayaku'),
+    group: 'flow',
+    patch: { flow: FLOW.fast },
+    off: { flow: 0 },
+    holds: (e) => e.flow >= 2,
+  },
+  ...WEEKDAYS.map((sense, weekday): SkyWord => ({
+    sense,
+    group: 'weekday',
+    patch: { weekday },
+    holds: (e) => e.weekday === weekday,
+  })),
+  ...MONTHS.map((sense, i): SkyWord => ({
+    sense,
+    group: 'month',
+    patch: { month: i + 1 },
+    holds: (e) => e.month === i + 1,
+  })),
   { sense: w('t1-w0352', 'hare'), group: 'weather', patch: { weather: 'clear' }, holds: (e) => e.weather === 'clear' },
   {
     sense: w('t1-w0353', 'kumori'),

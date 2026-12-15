@@ -33,6 +33,21 @@ export interface SimulationOptions {
   saved?: WorldState | null;
 }
 
+/** Jeden krok cofania: albo rzeczy i postacie, albo samo niebo i zegar. */
+type Undo = { world: string; env?: Environment } | { env: Environment };
+
+/** Co zmienić w rzeczy, gdy układa ją świat, a nie postać ani ręka gracza. */
+export interface Placement {
+  id: string;
+  gone?: boolean;
+  pos?: Vec3;
+  room?: string;
+  on?: string;
+}
+
+/** Najkrótsza droga między dwoma wskazaniami tarczy o obwodzie `round`. */
+const shortest = (delta: number, round: number): number => delta - round * Math.round(delta / round);
+
 const clone = <T>(value: T): T => JSON.parse(JSON.stringify(value)) as T;
 const dist2 = (a: Vec3, b: Vec3): number => (a[0] - b[0]) ** 2 + (a[2] - b[2]) ** 2;
 
@@ -61,7 +76,9 @@ export class Simulation {
   private readonly rooms = new Map<string, Room>();
   private readonly bus: EventBus;
   private readonly initial: string;
-  private history: string[] = [];
+  private history: Undo[] = [];
+  /** Zegar stoi na czas pytania: lekcja nie może zmieniać się pod ręką gracza. */
+  clockHeld = false;
   private readonly listeners = new Set<() => void>();
   /** Opisy z treści podstawowej, zanim rozszerzenie dopisało swoje nazwy. */
   private readonly baseKinds: readonly Archetype[];
@@ -269,7 +286,7 @@ export class Simulation {
       yaw: init.yaw ?? 0,
       anchor: null,
       state: { ...kind.state, ...init.state },
-      gone: false,
+      gone: init.gone ?? false,
     };
     this.world.entities[entity.id] = entity;
     const hostId = init.on ?? init.in;
@@ -283,14 +300,38 @@ export class Simulation {
     return entity;
   }
 
+  /**
+   * Łączy rzecz ze sceny z jej zapisem. Dom, drzewo i zegar stoją tam, gdzie stawia je scena;
+   * zapis pamięta miejsce tylko tego, co się rusza.
+   */
+  private recall(fresh: Entity, saved: Entity): Entity {
+    const moves = this.has(fresh, 'portable') || this.has(fresh, 'actor');
+    const { pos, yaw, room, anchor } = moves ? saved : fresh;
+    return { ...fresh, ...saved, pos, yaw, room, anchor, state: { ...fresh.state, ...saved.state } };
+  }
+
+  /** Rzecz leżąca na czymś, co scena przestawiła od czasu zapisu, przenosi się razem z tym. */
+  private follow(saved: WorldState, entities: Record<string, Entity>): void {
+    for (const entity of Object.values(entities)) {
+      const { anchor } = entity;
+      if (!anchor || anchor.relation === 'held' || saved.entities[entity.id] === undefined) continue;
+      const before = saved.entities[anchor.host];
+      const now = entities[anchor.host];
+      if (!before || !now || this.has(now, 'portable') || this.has(now, 'actor')) continue;
+      const [dx, dy, dz] = now.pos.map((value, i) => value - before.pos[i]!) as Vec3;
+      if (dx || dy || dz) entity.pos = [entity.pos[0] + dx, entity.pos[1] + dy, entity.pos[2] + dz];
+    }
+  }
+
   private adopt(saved: WorldState): void {
     const fresh = this.world;
     for (const [id, entity] of Object.entries(saved.entities)) {
       const current = fresh.entities[id];
       // Zapis sprzed zmiany sceny może mieć rzecz innego rodzaju pod tym samym identyfikatorem.
-      if (current?.kind === entity.kind && this.kinds.has(entity.kind))
-        fresh.entities[id] = { ...current, ...entity, state: { ...current.state, ...entity.state } };
+      if (current?.kind !== entity.kind || !this.kinds.has(entity.kind)) continue;
+      fresh.entities[id] = this.recall(current, entity);
     }
+    this.follow(saved, fresh.entities);
     fresh.env = { ...fresh.env, ...saved.env };
     // Czynność przerwana zamknięciem karty nie jest wznawiana: postacie stają tam, gdzie były.
     for (const actor of this.actors()) {
@@ -304,7 +345,27 @@ export class Simulation {
 
   /** Zapamiętuje stan sprzed zmiany, żeby dało się ją cofnąć. */
   checkpoint(): void {
-    this.history.push(JSON.stringify(this.world));
+    this.remember({ world: JSON.stringify(this.world) });
+  }
+
+  /** Zapamiętuje samo niebo i zegar: cofnięcie godziny nie może cofać tego, co zrobiły postacie. */
+  checkpointSky(): void {
+    this.remember({ env: { ...this.world.env } });
+  }
+
+  /**
+   * Przenosi świat na porę, o której mówiło polecenie. `joined`: zmiana należy do czynności, która
+   * właśnie się zaczęła, więc jedno cofnięcie zdejmuje obie.
+   */
+  leap(patch: Partial<Environment>, joined: boolean): void {
+    const last = this.history.at(-1);
+    if (joined && last && 'world' in last) last.env ??= { ...this.world.env };
+    else this.checkpointSky();
+    this.setEnvironment(patch);
+  }
+
+  private remember(step: Undo): void {
+    this.history.push(step);
     if (this.history.length > HISTORY_LIMIT) this.history.shift();
   }
 
@@ -315,10 +376,14 @@ export class Simulation {
   undo(): boolean {
     const previous = this.history.pop();
     if (!previous) return false;
-    const env = this.world.env;
-    this.world = JSON.parse(previous) as WorldState;
-    // Cofnięcie dotyczy rzeczy i postaci. Pora dnia i pogoda zostają takie, jakie ustawił gracz.
-    this.world.env = env;
+    if (!('world' in previous)) this.world.env = previous.env;
+    else {
+      // Cofnięcie czynności dotyczy rzeczy i postaci. Pora dnia i pogoda mają własne kroki,
+      // chyba że polecenie samo przestawiło zegar („o ósmej wstań”).
+      const env = previous.env ?? this.world.env;
+      this.world = JSON.parse(previous.world) as WorldState;
+      this.world.env = env;
+    }
     this.touch();
     return true;
   }
@@ -373,13 +438,14 @@ export class Simulation {
     for (const [id, fresh] of Object.entries(initial.entities)) {
       const old = saved.entities[id];
       const usable = old?.kind === fresh.kind && this.rooms.has(old.room);
-      entities[id] = usable ? { ...fresh, ...clone(old), state: { ...fresh.state, ...old.state } } : fresh;
+      entities[id] = usable ? this.recall(fresh, clone(old)) : fresh;
     }
     // Zakotwiczenie do rzeczy, która zniknęła albo wróciła na początek, traci sens.
     for (const entity of Object.values(entities)) {
       const host = entity.anchor ? entities[entity.anchor.host] : undefined;
       if (entity.anchor && !host) Object.assign(entity, initial.entities[entity.id]);
     }
+    this.follow(saved, entities);
     this.world = {
       scene: this.scene.id,
       entities,
@@ -444,6 +510,65 @@ export class Simulation {
     this.world.env = { ...this.world.env, ...patch };
     this.world.env.minute = ((this.world.env.minute % 1440) + 1440) % 1440;
     this.touch();
+  }
+
+  /** Przesuwa zegar o podaną liczbę minut w dowolną stronę; przez północ zmienia się też dzień. */
+  shiftTime(minutes: number): void {
+    const env = this.world.env;
+    const total = env.minute + minutes;
+    const days = Math.floor(total / 1440);
+    this.world.env = { ...env, minute: total - days * 1440, weekday: (((env.weekday + days) % 7) + 7) % 7 };
+    this.touch();
+  }
+
+  /** Odkłada bieżącą chwilę do porównania; `null` ją zdejmuje. */
+  markMoment(on: boolean): void {
+    const { minute, weekday, month } = this.world.env;
+    this.setEnvironment({ mark: on ? { minute, weekday, month } : null });
+  }
+
+  /** Zamienia bieżącą chwilę z zapamiętaną: dwa razy wraca do punktu wyjścia. */
+  swapMoments(): boolean {
+    const { minute, weekday, month, mark } = this.world.env;
+    if (!mark) return false;
+    this.setEnvironment({ ...mark, mark: { minute, weekday, month } });
+    return true;
+  }
+
+  /**
+   * Obraca wskazówkę w stronę `turn` (ułamek obrotu od dwunastej, zgodnie z ruchem zegara).
+   * Zegar idzie krótszą drogą, więc minutowa przeprowadzona przez dwunastkę zmienia godzinę.
+   */
+  turnHand(hand: 'hour' | 'minute' | 'second', turn: number): void {
+    const round = { hour: 720, minute: 60, second: 1 }[hand];
+    const step = { hour: 5, minute: 1, second: 1 / 60 }[hand];
+    const now = this.world.env.minute;
+    const goal = now + shortest(turn * round - (now % round), round);
+    const delta = Math.round(goal / step) * step - now;
+    if (Math.abs(delta) > 1e-6) this.shiftTime(delta);
+  }
+
+  /** Układa rzeczy tak, jak chce świat (reżyser, taca do liczenia). Nie zapisuje kroku cofania. */
+  arrange(changes: readonly Placement[]): void {
+    let changed = false;
+    for (const change of changes) {
+      const entity = this.world.entities[change.id];
+      if (!entity) continue;
+      const before = JSON.stringify(entity);
+      if (change.on !== undefined || change.pos) this.release(entity);
+      if (change.on !== undefined) {
+        const host = this.world.entities[change.on];
+        if (host) {
+          entity.anchor = { relation: 'on', host: host.id };
+          entity.room = host.room;
+        }
+      }
+      if (change.pos) entity.pos = [...change.pos];
+      if (change.room !== undefined) entity.room = change.room;
+      if (change.gone !== undefined) entity.gone = change.gone;
+      changed ||= JSON.stringify(entity) !== before;
+    }
+    if (changed) this.touch();
   }
 
   // ───────────── czynności ─────────────
@@ -711,7 +836,7 @@ export class Simulation {
   /** Przesuwa czas o dt sekund. */
   step(dt: number): void {
     const env = this.world.env;
-    if (env.flow > 0) {
+    if (env.flow > 0 && !this.clockHeld) {
       const before = Math.floor(env.minute);
       env.minute += env.flow * dt;
       if (env.minute >= 1440) {

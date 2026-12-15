@@ -1,18 +1,18 @@
 # Pokrycie słownictwa Tomu I przez świat
 
-Hasła bez powtórek: 596. Swój obraz w świecie ma 250 (42%): rzecz: 129, miejsce: 13, czynność: 53, czynność sytuacyjna: 15, niebo: 20, cecha: 20.
+Hasła bez powtórek: 596. Swój obraz w świecie ma 289 (48%): rzecz: 168, miejsce: 13, czynność: 53, czynność sytuacyjna: 15, niebo: 20, cecha: 20.
 Pozostałe hasła są w słowniku i w silniku zdań, ale nie mają jeszcze rzeczy, miejsca ani czynności w scenie.
 Raport liczy sam kod: miejsca z `BASE_PLACES`, rejestr czynności, słowa nieba i cechy. Nie ocenia jakości obrazu.
 
 | Dział | Hasła | Z obrazem | Bez obrazu |
 |---|---|---|---|
 | 1. 50 Najwazniejszych Czasownikow | 50 | 43 | 7 |
-| 2. 50 Najwazniejszych Rzeczownikow | 50 | 31 | 19 |
+| 2. 50 Najwazniejszych Rzeczownikow | 50 | 33 | 17 |
 | 3. 50 Kolejnych Czasownikow (Akcja, emocje, komunikacja) | 49 | 25 | 24 |
 | 4. Dom i Przestrzen | 50 | 44 | 6 |
 | 5. Jedzenie i Picie | 50 | 43 | 7 |
 | 6. Rodzina, Ludzie i Relacje | 49 | 15 | 34 |
-| 7. Czas, Liczby i Dni Tygodnia | 50 | 3 | 47 |
+| 7. Czas, Liczby i Dni Tygodnia | 50 | 40 | 10 |
 | 8. Natura, Pogoda i Zwierzeta | 44 | 30 | 14 |
 | 9. Przymiotniki | 48 | 15 | 33 |
 | 10. Anime: Fantasy, Isekai i Akcja | 46 | 0 | 46 |
@@ -27,7 +27,7 @@ aru (być (rzeczy)), iru (być (żywi)), suru (robić), suki (lubić), aisuru (k
 
 ### 2. 50 Najwazniejszych Rzeczownikow
 
-shigoto (praca), tabemono (jedzenie), jikan (czas), hi (dzień), toshi (rok), basho (miejsce), mono (rzecz), namae (imię), kotoba (język), nihon (japonia), nihongo (japoński), kuni (kraj), kokoro (serce/umysł), koe (głos), me (oko), te (ręka), atama (głowa), chikara (moc/siła), kao (twarz)
+shigoto (praca), tabemono (jedzenie), jikan (czas), basho (miejsce), mono (rzecz), namae (imię), kotoba (język), nihon (japonia), nihongo (japoński), kuni (kraj), kokoro (serce/umysł), koe (głos), me (oko), te (ręka), atama (głowa), chikara (moc/siła), kao (twarz)
 
 ### 3. 50 Kolejnych Czasownikow (Akcja, emocje, komunikacja)
 
@@ -47,7 +47,7 @@ kazoku (rodzina), ryoushin (rodzice), musuko (syn), musume (córka), otto (mąż
 
 ### 7. Czas, Liczby i Dni Tygodnia
 
-byou (sekunda), fun (minuta), jikan (godzina), kyou (dzisiaj), ashita (jutro), kinou (wczoraj), asatte (pojutrze), konshu (ten tydzień), raishuu (przyszły tydz.), senshu (zeszły tydz.), kongetsu (ten miesiąc), kotoshi (ten rok), rainen (przyszły rok), kyonen (zeszły rok), itsumo (zawsze), tokidoki (czasem), kesshite (nigdy), ima (teraz), ato de (potem), mae ni (wcześniej), hayaku (szybko), yukkuri (powoli), ichi (jeden), ni (dwa), san (trzy), yon (cztery), go (pięć), roku (sześć), nana (siedem), hachi (osiem), kyuu (dziewięć), juu (dziesięć), hyaku (sto), sen (tysiąc), man (10 tysięcy), getsu youbi (poniedziałek), ka youbi (wtorek), sui youbi (środa), moku youbi (czwartek), kin youbi (piątek), do youbi (sobota), nichi youbi (niedziela), ichigatsu (styczeń), nigatsu (luty), sangatsu (marzec), shigatsu (kwiecień), gogatsu (maj)
+raishuu (przyszły tydz.), senshu (zeszły tydz.), rainen (przyszły rok), kyonen (zeszły rok), itsumo (zawsze), tokidoki (czasem), kesshite (nigdy), ima (teraz), ato de (potem), mae ni (wcześniej)
 
 ### 8. Natura, Pogoda i Zwierzeta
 

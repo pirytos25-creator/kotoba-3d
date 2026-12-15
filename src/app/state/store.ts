@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { BASE_ACTIONS, BASE_SITUATIONAL } from '../../content/base/actions.ts';
-import { direct } from '../../content/base/director.ts';
+import { SIGN_DEEDS } from '../../content/base/clock.ts';
+import { attend, direct, doDeed } from '../../content/base/director.ts';
 import { buildManifest, type Manifestation, type Spot } from '../../content/base/manifest.ts';
 import { BASE_PLACES } from '../../content/base/places.ts';
 import { BASE_PROPERTIES } from '../../content/base/properties.ts';
@@ -18,6 +19,7 @@ import { Simulation } from '../../sim/simulation.ts';
 import type { ActionRequest, Entity, Vec3 } from '../../sim/types.ts';
 import { buildModels } from '../models/index.ts';
 import type { ModelDef } from '../models/types.ts';
+import { clockText } from '../view/atmosphere.ts';
 import { startSoundscape, type Soundscape } from '../sound/soundscape.ts';
 import { hasWebGL, QUALITIES, renderOf, type CustomRender, type Quality, type Render } from './quality.ts';
 
@@ -103,7 +105,19 @@ export interface AppState {
   /** Przenosi do innego miejsca świata; niebo idzie razem z nami. */
   travel(place: string): void;
   /** Przejście przez próg tego miejsca (drzwi domu): postać podchodzi, a świat zmienia się, gdy dojdzie. */
-  passGate(): void;
+  passGate(entity: string): void;
+  /** Przycisk na karcie znaku (dzień, miesiąc, liczba, wskazówka): zmienia zegar świata albo tacę. */
+  useSign(entity: string, index: number): void;
+  /** Przesuwa zegar świata o podaną liczbę minut. */
+  shiftTime(minutes: number): void;
+  /** Wskazówka obracana ręką; `turn` to ułamek obrotu od dwunastej. Cały obrót to jeden krok cofania. */
+  turnHand(id: string, turn: number, first: boolean): void;
+  /** Tempo czasu: ile minut świata mija w sekundzie; 0 zatrzymuje zegar. */
+  setFlow(flow: number): void;
+  /** Odkłada bieżącą chwilę do porównania albo ją zdejmuje. */
+  markMoment(on: boolean): void;
+  /** Przełącza świat między bieżącą a zapamiętaną chwilą. */
+  swapMoments(): void;
   select(id: string | null): void;
   hover(id: string | null): void;
   mark(id: string | null): void;
@@ -148,6 +162,16 @@ async function loadAnnotations(volumes: readonly VolumeNumber[]): Promise<Annota
   return files;
 }
 
+/** Dni tygodnia po polsku, od poniedziałku. */
+export const WEEKDAYS = ['poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota', 'niedziela'] as const;
+
+/** Wskazówki, które gracz może obracać. */
+const HANDS: Readonly<Record<string, 'hour' | 'minute' | 'second'>> = {
+  'hour-hand': 'hour',
+  'minute-hand': 'minute',
+  'second-hand': 'second',
+};
+
 let nonce = 0;
 
 /** Dłuższy tekst nie jest zdaniem, które da się powiedzieć. */
@@ -181,6 +205,7 @@ async function loadLanguage(volumes: readonly VolumeNumber[]): Promise<Language>
       lexicon: Lexicon;
       situational: typeof BASE_SITUATIONAL;
       properties: typeof BASE_PROPERTIES;
+      sky: typeof BASE_SKY_WORDS;
     }) => SentenceEngine;
   }>('../../semantics/engine.ts');
   const loadEngine = engines['../../semantics/engine.ts'];
@@ -189,6 +214,7 @@ async function loadLanguage(volumes: readonly VolumeNumber[]): Promise<Language>
       lexicon,
       situational: BASE_SITUATIONAL,
       properties: BASE_PROPERTIES,
+      sky: BASE_SKY_WORDS,
     });
   return { curriculum, lexicon, manifest, engine, extra };
 }
@@ -268,7 +294,7 @@ export const useApp = create<AppState>((set, get) => ({
           models: models.value,
         };
       });
-      for (const place of Object.values(places)) direct(place.sim);
+      for (const place of Object.values(places)) attend(place.sim);
       const start = places[get().place] ? get().place : Object.keys(places)[0];
       const here = start ? places[start] : undefined;
       if (!start || !here) throw new Error('Żadnego miejsca świata nie udało się zbudować.');
@@ -278,9 +304,10 @@ export const useApp = create<AppState>((set, get) => ({
       bus.on('ActionCompleted', ({ request }) => {
         // W trakcie pytania świat stoi w miejscu: przejście zabrałoby rzeczy, o które pyta lekcja.
         const { sim, exam, actor, places: all } = get();
-        const gate = sim?.scene.gate;
-        if (!gate || exam !== 'off' || request.actor !== actor || request.target !== gate.entity) return;
-        if (request.action !== gate.action && !(gate.action === 'enter' && request.action === 'return')) return;
+        const gate = sim?.scene.gates?.find((g) => g.entity === request.target);
+        if (!gate || exam !== 'off' || request.actor !== actor) return;
+        // „Ie ni kaette” też prowadzi przez próg domu.
+        if (request.action !== gate.action && !(gate.to === 'home' && request.action === 'return')) return;
         // Zdanie, które tu przyprowadziło, zostaje na ekranie, ale nie jest czytane drugi raz.
         const line = get().line;
         all[gate.to]?.sim.arrive('resident', gate.arrive);
@@ -357,8 +384,8 @@ export const useApp = create<AppState>((set, get) => ({
     const next = places[place];
     if (!next || next.sim === sim) return;
     if (sim) {
-      const { minute, weekday, month, weather, wind } = sim.world.env;
-      next.sim.setEnvironment({ minute, weekday, month, weather, wind });
+      // Niebo i zegar są wspólne dla całego świata: także tempo, w jakim płynie czas.
+      next.sim.setEnvironment({ ...sim.world.env });
     }
     direct(next.sim);
     set((s) => ({
@@ -378,9 +405,68 @@ export const useApp = create<AppState>((set, get) => ({
     bus.emit({ type: 'PlaceEntered', place });
   },
 
-  passGate() {
-    const gate = get().sim?.scene.gate;
+  passGate(entity) {
+    const gate = get().sim?.scene.gates?.find((g) => g.entity === entity);
     if (gate) get().act(gate.action, null, null, gate.entity);
+  },
+
+  useSign(id, index) {
+    const { sim, lexicon } = get();
+    const entity = sim?.entity(id);
+    const sign = entity && SIGN_DEEDS[entity.kind]?.[index];
+    if (!sim || !lexicon || !entity || !sign) return;
+    const changed = doDeed(sim, sign.deed);
+    const sense = senseOf(sim, lexicon, entity);
+    const env = sim.world.env;
+    if (get().exam !== 'off') return;
+    set({
+      line: {
+        tone: changed ? 'done' : 'info',
+        romaji: sense?.base ?? null,
+        polish: !changed
+          ? 'Tak już jest.'
+          : sign.deed.type === 'minutes'
+            ? `Na zegarze świata jest teraz ${clockText(Math.floor(env.minute))}, ${WEEKDAYS[env.weekday]}.`
+            : (sense?.polish ?? sim.archetype(entity).label ?? ''),
+        tokens: [],
+        speak: sense?.speechText ?? null,
+        nonce: ++nonce,
+      },
+    });
+  },
+
+  shiftTime(minutes) {
+    const { sim } = get();
+    if (sim) doDeed(sim, { type: 'minutes', by: minutes });
+  },
+
+  turnHand(id, turn, first) {
+    const { sim } = get();
+    const hand = HANDS[sim?.entity(id)?.kind ?? ''];
+    if (!sim || !hand) return;
+    if (first) sim.checkpointSky();
+    sim.turnHand(hand, turn);
+  },
+
+  setFlow(flow) {
+    const { sim } = get();
+    if (!sim || sim.world.env.flow === flow) return;
+    sim.checkpointSky();
+    sim.setEnvironment({ flow });
+  },
+
+  markMoment(on) {
+    const { sim } = get();
+    if (!sim) return;
+    sim.checkpointSky();
+    sim.markMoment(on);
+  },
+
+  swapMoments() {
+    const { sim } = get();
+    if (!sim?.world.env.mark) return;
+    sim.checkpointSky();
+    sim.swapMoments();
   },
 
   select(id) {
@@ -406,6 +492,9 @@ export const useApp = create<AppState>((set, get) => ({
 
   setExam(exam) {
     if (exam !== get().exam) set({ exam });
+    // Na czas pytania zegar stoi: inaczej odpowiedź zmieniałaby się w trakcie czytania.
+    const { sim } = get();
+    if (sim) sim.clockHeld = exam !== 'off';
   },
 
   lookAt(target) {
@@ -546,9 +635,8 @@ export const useApp = create<AppState>((set, get) => ({
     if (!sim || !word || !sense) return;
     const change = word.holds(sim.world.env) ? word.off : word.patch;
     if (change && Object.keys(change).length) {
-      sim.checkpoint();
+      sim.checkpointSky();
       sim.setEnvironment(change);
-      direct(sim);
     }
     bus.emit({ type: 'VocabularyDiscovered', sense: sense.id, context: 'sky' });
     set({
@@ -591,17 +679,19 @@ export const useApp = create<AppState>((set, get) => ({
 
   undo() {
     const { sim } = get();
-    if (sim?.undo())
-      set({
-        line: {
-          tone: 'info',
-          romaji: null,
-          polish: 'Cofnięto ostatnią zmianę.',
-          tokens: [],
-          speak: null,
-          nonce: ++nonce,
-        },
-      });
+    if (!sim?.undo()) return;
+    // Cofnięte rzeczy mogą pamiętać inną porę: otoczenie wraca do tej, która jest na zegarze.
+    direct(sim);
+    set({
+      line: {
+        tone: 'info',
+        romaji: null,
+        polish: 'Cofnięto ostatnią zmianę.',
+        tokens: [],
+        speak: null,
+        nonce: ++nonce,
+      },
+    });
   },
 
   context() {

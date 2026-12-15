@@ -1,6 +1,6 @@
 import type { Lexicon } from '../lexicon/lexicon.ts';
 import type { Simulation } from '../sim/simulation.ts';
-import type { ActionRequest, Failure, StateValue } from '../sim/types.ts';
+import type { ActionRequest, Environment, Failure, StateValue } from '../sim/types.ts';
 
 /**
  * Kontrakt silnika zdań. Ta sama rama znaczeniowa służy w obie strony:
@@ -234,6 +234,8 @@ export interface SentenceEngine {
   describe(request: ActionRequest, sim: Simulation, form: DescribeForm): Description | null;
   /** Zdanie opisujące stan rzeczy („mado wa aite imasu”). */
   describeState(entity: string, sim: Simulation): Description[];
+  /** Zdania o zegarze i niebie świata w tej chwili: godzina, dzień, miesiąc, pora dnia, pogoda. */
+  describeSky(sim: Simulation): Description[];
   /** Zdania, które w tej chwili da się wykonać w scenie, do podpowiedzi i ćwiczeń. */
   suggest(sim: Simulation, context: Context, limit: number): Description[];
 }
@@ -247,11 +249,21 @@ export interface EngineOptions {
    * Wartość czyta się z entity.state[key], a gdy jej tam nie ma, z wzorca (state, potem look).
    */
   properties?: ReadonlyArray<PropertySpec>;
+  /** Słowa, które opisują niebo i zegar świata. Bez nich silnik zna tylko godzinę i numer miesiąca. */
+  sky?: ReadonlyArray<SkyFact>;
   /**
    * Pole opcjonalne: słownik wyłączonych tomów. Służy wyłącznie do nazwania słowa „other-volume”
    * zamiast „unknown-word”; słowo z tego słownika nigdy nie staje się hasłem tokenu.
    */
   inactive?: Lexicon;
+}
+
+/** Słowo o czasie albo pogodzie: kiedy jest prawdą i co w świecie ustawia. */
+export interface SkyFact {
+  sense: string;
+  group: 'time' | 'flow' | 'weekday' | 'month' | 'season' | 'weather' | 'wind' | 'sky';
+  patch: Partial<Environment>;
+  holds(env: Environment): boolean;
 }
 
 /**

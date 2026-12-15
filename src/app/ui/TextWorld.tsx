@@ -1,9 +1,17 @@
 import { useEffect } from 'react';
-import type { Entity } from '../../sim/types.ts';
+import type { Entity, Environment } from '../../sim/types.ts';
 import { useLearning } from '../state/learning.ts';
 import { senseOf, useApp } from '../state/store.ts';
 import { useSimVersion } from './Labels.tsx';
 
+const WEATHER: Readonly<Record<Environment['weather'], string>> = {
+  clear: 'słonecznie',
+  cloudy: 'pochmurno',
+  rain: 'pada deszcz',
+  snow: 'pada śnieg',
+  fog: 'mgła',
+  storm: 'burza z piorunami',
+};
 const RELATION: Record<string, string> = { on: 'na', in: 'w', held: 'w ręce' };
 
 /**
@@ -74,6 +82,7 @@ export function TextWorld() {
           ? 'Tryb bez obrazu 3D. Świat działa tak samo: wskaż rzecz na liście albo napisz zdanie.'
           : 'Ta przeglądarka nie narysuje sceny 3D, więc świat jest pokazany listą. Działa tak samo: wskaż rzecz albo napisz zdanie.'}
       </p>
+      <p className="textworld-note">Niebo: {WEATHER[sim.world.env.weather]}.</p>
       {rooms.map((room) => {
         const here = things.filter((entity) => entity.room === room.id);
         if (here.length === 0) return null;

@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { BASE_PLACES } from '../../content/base/places.ts';
-import { BASE_SKY_WORDS } from '../../content/base/sky.ts';
+import { CLOCK_SCENE } from '../../content/base/clock.ts';
+import { BASE_SKY_WORDS, FLOW } from '../../content/base/sky.ts';
 import type { Token } from '../../semantics/contract.ts';
 import { useLearning } from '../state/learning.ts';
 import { QUALITY_LABEL, SHARPNESS, type Quality } from '../state/quality.ts';
-import { MAX_SENTENCE, senseOf, useApp } from '../state/store.ts';
+import { MAX_SENTENCE, senseOf, useApp, WEEKDAYS } from '../state/store.ts';
 import { clockText } from '../view/atmosphere.ts';
 import { useSimVersion } from './Labels.tsx';
 
@@ -20,6 +21,9 @@ const KIND_LABEL: Partial<Record<Token['kind'], string>> = {
 
 const SKY_GROUPS = [
   ['time', 'Pora dnia'],
+  ['flow', 'Tempo czasu'],
+  ['weekday', 'Dzień tygodnia'],
+  ['month', 'Miesiąc'],
   ['weather', 'Pogoda'],
   ['wind', 'Wiatr'],
   ['season', 'Pora roku'],
@@ -27,12 +31,58 @@ const SKY_GROUPS = [
 ] as const;
 
 /** W skrócie przy zegarze widać porę, pogodę i porę roku; resztę odsłania rozwinięcie. */
-const SUMMARY = new Set(['time', 'weather', 'season']);
+const SUMMARY = new Set(['time', 'weather', 'season', 'weekday']);
+
+/** Sterowanie zegarem świata: przewijanie, zatrzymanie i porównanie dwóch chwil. Każdy krok da się cofnąć. */
+function TimeControls() {
+  const sim = useApp((s) => s.sim);
+  const app = useApp.getState;
+  useSimVersion();
+  if (!sim) return null;
+  const { flow, mark } = sim.world.env;
+  const step = (label: string, title: string, minutes: number) => (
+    <li>
+      <button type="button" aria-label={title} title={title} onClick={() => app().shiftTime(minutes)}>
+        {label}
+      </button>
+    </li>
+  );
+  return (
+    <ul className="timeline" aria-label="Zegar świata">
+      {step('− dzień', 'Cofnij o dzień', -1440)}
+      {step('− godzina', 'Cofnij o godzinę', -60)}
+      <li>
+        <button type="button" aria-pressed={flow > 0} onClick={() => app().setFlow(flow > 0 ? 0 : FLOW.slow)}>
+          {flow > 0 ? 'zatrzymaj czas' : 'niech czas płynie'}
+        </button>
+      </li>
+      {step('+ godzina', 'Godzinę później', 60)}
+      {step('+ dzień', 'Dzień później', 1440)}
+      <li className="timeline-mark">
+        {mark ? (
+          <>
+            <button type="button" onClick={() => app().swapMoments()}>
+              porównaj z: {clockText(Math.floor(mark.minute))}, {WEEKDAYS[mark.weekday]}
+            </button>
+            <button type="button" aria-label="Zapomnij zapamiętaną chwilę" onClick={() => app().markMoment(false)}>
+              zapomnij
+            </button>
+          </>
+        ) : (
+          <button type="button" onClick={() => app().markMoment(true)}>
+            zapamiętaj tę chwilę
+          </button>
+        )}
+      </li>
+    </ul>
+  );
+}
 
 /** Zegar i niebo: słowa pory dnia, pogody i pory roku są tu przełącznikami świata. */
 function SkyWords() {
   const sim = useApp((s) => s.sim);
   const lexicon = useApp((s) => s.lexicon);
+  const place = useApp((s) => s.place);
   const [open, setOpen] = useState(false);
   useSimVersion();
   if (!sim || !lexicon) return null;
@@ -50,8 +100,9 @@ function SkyWords() {
           .map((w) => (
             <span key={w.sense.id}> · {w.sense.base}</span>
           ))}
-        <span className="visually-hidden"> — zmień porę dnia, pogodę albo porę roku</span>
+        <span className="visually-hidden"> — zmień porę dnia, dzień, miesiąc albo pogodę</span>
       </button>
+      {(open || place === CLOCK_SCENE.id) && <TimeControls />}
       {open &&
         SKY_GROUPS.map(([group, label]) => (
           <ul key={group} className="sky-group" aria-label={label}>
@@ -89,6 +140,7 @@ function Place() {
       </header>
     );
   const current = sim.room(room ?? undefined);
+  const rooms = sim.roomList().filter((r) => !r.quiet);
   const titled = sim.scene.noun ? lexicon.get(sim.scene.noun) : undefined;
   return (
     <header className="place">
@@ -123,7 +175,7 @@ function Place() {
               całość
             </button>
           </li>
-          {sim.roomList().map((r) => {
+          {rooms.map((r) => {
             const sense = r.noun ? lexicon.get(r.noun) : undefined;
             return (
               <li key={r.id}>

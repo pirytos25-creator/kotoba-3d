@@ -12,6 +12,7 @@ import {
 } from '../../learning/contract.ts';
 import { absorb, initialEvidenceState, type EvidenceState } from '../../learning/evidence.ts';
 import { createExerciseFactory, type ExerciseFactory } from '../../learning/exercises.ts';
+import { BASE_SKY_WORDS } from '../../content/base/sky.ts';
 import { sceneFacts } from '../../learning/facts.ts';
 import { judge } from '../../learning/grading.ts';
 import { manualRate, recordExercise } from '../../learning/memory.ts';
@@ -107,6 +108,8 @@ let baseline: Baseline = { anchors: {} };
 let processFloor = 0;
 let lessons = 0;
 let saveTimer: ReturnType<typeof setTimeout> | null = null;
+/** Od kiedy zapis czeka na swoją kolej. */
+let savePending = 0;
 
 const storage = (): Storage | null => {
   try {
@@ -134,7 +137,9 @@ const PRACTICE_ORDER: readonly Mechanic[] = [
   'object-naming',
   'reverse-action',
   'spatial-description',
+  'quantity-manifestation',
   'quantity-recognition',
+  'environment-description',
   'clock',
   'calendar',
   'sentence-assembly',
@@ -166,7 +171,7 @@ export const useLearning = create<LearningState>((set, get) => {
     return {
       scope,
       memory: get().memory,
-      facts: sceneFacts(sim, { lexicon, scope, place: app.place, actor: app.actor }),
+      facts: sceneFacts(sim, { lexicon, scope, place: app.place, actor: app.actor, sky: BASE_SKY_WORDS }),
       now: new Date(),
       speech: get().speech,
       world: { sim, context: app.context() },
@@ -287,8 +292,14 @@ export const useLearning = create<LearningState>((set, get) => {
   };
 
   const scheduleSave = () => {
+    // Gdy czas świata płynie, zmiany przychodzą bez przerwy: zapis nie może czekać na ciszę w nieskończoność.
+    if (saveTimer && Date.now() - savePending > 8000) return;
     if (saveTimer) clearTimeout(saveTimer);
-    saveTimer = setTimeout(() => get().save(), 1500);
+    else savePending = Date.now();
+    saveTimer = setTimeout(() => {
+      saveTimer = null;
+      get().save();
+    }, 1500);
   };
 
   const currentSave = (): Save => {

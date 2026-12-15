@@ -8,6 +8,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { BASE_ACTIONS, BASE_SITUATIONAL } from '../../src/content/base/actions.ts';
 import { HOME_ARCHETYPES, HOME_SCENE } from '../../src/content/base/home.ts';
 import { BASE_PROPERTIES } from '../../src/content/base/properties.ts';
+import { BASE_SKY_WORDS } from '../../src/content/base/sky.ts';
 import { buildCurriculum } from '../../src/data/curriculum.ts';
 import { volumeSchema, type Sentence, type Volume } from '../../src/data/schema.ts';
 import { annotationFileSchema, type AnnotationFile } from '../../src/lexicon/annotations.ts';
@@ -51,7 +52,7 @@ const tom2 = volume(2);
 const annotated = existsSync('data/annotations/tom-1.json');
 const lexicon1 = buildLexicon(buildCurriculum([tom1]), annotations(1));
 const lexiconBoth = buildLexicon(buildCurriculum([tom1, tom2]), [...annotations(1), ...annotations(2)]);
-const options = { situational: BASE_SITUATIONAL, properties: BASE_PROPERTIES };
+const options = { situational: BASE_SITUATIONAL, properties: BASE_PROPERTIES, sky: BASE_SKY_WORDS };
 const engine1 = createSentenceEngine({ lexicon: lexicon1, ...options });
 const engineBoth = createSentenceEngine({ lexicon: lexiconBoth, ...options });
 const sim = new Simulation({
